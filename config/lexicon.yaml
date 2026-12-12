@@ -1,0 +1,50 @@
+baseline:
+  id: refactor_family
+  description: "Família morfológica refactor no texto do desenvolvedor."
+  pattern: "\\brefactor\\w*\\b"
+
+# Candidatos para a P1. Não são filtros validados: serão avaliados contra anotação humana.
+# Verbos genéricos (fix/change/improve) não entram isoladamente na união principal.
+candidate_families:
+  operations:
+    description: "Operações estruturais nomeadas ou quase nomeadas."
+    patterns:
+      extract: "\\bextract(?:ing|ed)?\\b"
+      inline: "\\binlin(?:e|ing|ed)\\b"
+      move: "\\bmov(?:e|ing|ed)\\b"
+      rename: "\\brenam(?:e|ing|ed)\\b"
+      split: "\\bsplitt?(?:ing)?\\b"
+      merge: "\\bmerg(?:e|ing|ed)\\b"
+      encapsulate: "\\bencapsulat(?:e|ing|ed|ion)\\b"
+      modularize: "\\bmodulariz(?:e|ing|ed|ation)\\b"
+  restructuring:
+    description: "Expressões de reestruturação, decomposição e separação de responsabilidades."
+    patterns:
+      restructure: "\\brestructur(?:e|ing|ed)\\b"
+      reorganize: "\\breorganiz(?:e|ing|ed|ation)\\b"
+      decompose: "\\bdecompos(?:e|ing|ed|ition)\\b"
+      separate_concerns: "\\bseparat(?:e|ing|ed)\\s+(?:the\\s+)?responsibilit(?:y|ies|ies)\\b|\\bseparation of concerns\\b"
+      factor_out: "\\bfactor(?:ing)?\\s+out\\b"
+      decouple: "\\bdecoupl(?:e|ing|ed)\\b"
+  cleanup_simplification:
+    description: "Limpeza, simplificação e remoção de duplicação/complexidade."
+    patterns:
+      cleanup: "\\bclean[ -]?up\\b|\\bcleanup\\b"
+      simplify: "\\bsimplif(?:y|ies|ying|ied|ication)\\b"
+      remove_duplication: "\\b(?:remove|eliminate|get rid of)\\s+(?:code\\s+)?duplicat(?:e|ion|ed)\\b|\\bdeduplicat(?:e|ing|ion)\\b"
+      reduce_complexity: "\\breduc(?:e|ing|ed)\\s+(?:the\\s+)?complexity\\b"
+      improve_readability: "\\bimprov(?:e|ing|ed)\\s+(?:the\\s+)?readabilit\\w*\\b"
+      improve_maintainability: "\\bimprov(?:e|ing|ed)\\s+(?:the\\s+)?maintainabilit\\w*\\b"
+  generic_contrast:
+    description: "Verbos genéricos. Avaliar como controle de ruído, não incluir no candidato principal."
+    include_in_union: false
+    patterns:
+      add: "\\badd(?:s|ed|ing)?\\b"
+      change: "\\bchang(?:e|es|ed|ing)\\b"
+      create: "\\bcreat(?:e|es|ed|ing|ion)\\b"
+      fix: "\\bfix(?:es|ed|ing)?\\b"
+      improve: "\\bimprov(?:e|es|ed|ing|ement)\\b"
+      modify: "\\bmodif(?:y|ies|ied|ying|ication)\\b"
+      update: "\\bupdat(?:e|es|ed|ing)\\b"
+      remove: "\\bremov(?:e|es|ed|ing|al)\\b"
+      replace: "\\breplac(?:e|es|ed|ing|ement)\\b"

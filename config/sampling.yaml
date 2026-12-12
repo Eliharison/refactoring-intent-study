@@ -1,0 +1,15 @@
+# Valores pequenos para PILOTO, não para a amostra inferencial final.
+# Defina o tamanho final após medir prevalência e custo de anotação no piloto.
+seed: 20261110
+pilot:
+  A: 30
+  B: 40
+  C: 30
+labels:
+  refactoring_intent: [explicit, implicit, mixed, no, unclear]
+  intent_specificity: [operation_and_target, operation_only, goal_only, generic_refactor, unspecified]
+  intent_author: [developer, assistant, both, none]
+  operation_family: [extract, inline, move, rename, split, merge, simplify, restructure, other, unspecified]
+  target_entity_type: [method, function, class, field, variable, file, module, multiple, unknown]
+  behavior_constraint: [preserve, alter, unspecified]
+  confidence: [high, medium, low]

@@ -1,0 +1,61 @@
+[
+  {
+    "Type": "GitHub Commit",
+    "URL": "https://github.com/example/repo/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "RepoName": "example/repo",
+    "RepoLanguage": "Java",
+    "Sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "Message": "Refactor order service",
+    "CommitAt": "2023-08-31T10:00:00Z",
+    "ChatgptSharing": [
+      {
+        "URL": "https://chat.openai.com/share/11111111-1111-4111-8111-111111111111",
+        "DateOfConversation": "2023-08-31T09:00:00Z",
+        "DateOfAccess": "2023-08-31T11:00:00Z",
+        "Status": 200,
+        "Model": "GPT-4",
+        "NumberOfPrompts": 2,
+        "Conversations": [
+          {"Prompt": "Please refactor processOrder without behavior changes.", "Answer": "Extract validateOrder().", "ListOfCode": []},
+          {"Prompt": "Can you show the final method?", "Answer": "Here is the method.", "ListOfCode": []}
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "GitHub Issue",
+    "URL": "https://github.com/example/repo/issues/42",
+    "RepoName": "example/repo",
+    "RepoLanguage": "Java",
+    "Title": "Improve readability",
+    "ChatgptSharing": [
+      {
+        "URL": "https://chatgpt.com/share/22222222-2222-4222-8222-222222222222",
+        "DateOfConversation": "2023-08-30T09:00:00Z",
+        "Status": 200,
+        "Model": "GPT-3.5",
+        "Conversations": [
+          {"Prompt": "How can I simplify this long method and remove duplicated code?", "Answer": "You can extract a helper method.", "ListOfCode": []}
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "GitHub Pull Request",
+    "URL": "https://github.com/example/other/pull/7",
+    "RepoName": "example/other",
+    "RepoLanguage": "Python",
+    "Title": "Add endpoint",
+    "ChatgptSharing": [
+      {
+        "URL": "https://chat.openai.com/share/33333333-3333-4333-8333-333333333333",
+        "DateOfConversation": "2023-08-29T09:00:00Z",
+        "Status": 200,
+        "Model": "GPT-4",
+        "Conversations": [
+          {"Prompt": "Add a new endpoint for exporting reports.", "Answer": "Here is the endpoint code.", "ListOfCode": []}
+        ]
+      }
+    ]
+  }
+]

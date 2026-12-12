@@ -1,0 +1,11 @@
+# Baseline histórico de replicação: DevGPT v9 (Zenodo, 2023-11-09).
+# Não troque o snapshot sem atualizar DOI/checksum e registrar a alteração no estudo.
+name: DevGPT
+version: v9
+zenodo_record: "10086809"
+doi: "10.5281/zenodo.10086809"
+file_name: "DevGPT.zip"
+file_url: "https://zenodo.org/records/10086809/files/DevGPT.zip?download=1"
+expected_md5: "8aef14da58427ddc990d05450d98e4a2"
+expected_metadata_prompts_answers: 17913
+expected_metadata_code_snippets: 11751

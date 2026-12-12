@@ -1,0 +1,58 @@
+# =====================================================================
+# .gitignore — Padrão Open Science (MSR / IEEE) + Blindagem Duplo-Cega
+# =====================================================================
+
+# Python & Ambientes Virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dados Brutos e Clones Externos da Auditoria (Não redistribuir no Git)
+data/raw/
+*.zip
+*.tar.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# Derivados pesados (reconstruíveis via `refstudy`, exceto manifestos leves)
+data/derived/*.jsonl
+data/derived/*.csv
+!data/manifests/*.json
+
+# SEGURANÇA METODOLÓGICA: Chave de descegamento e rascunhos privados
+data/annotations/p2_unblinding_key.csv
+data/annotations/*_key.csv
+data/annotations/*_gabarito*.csv
+
+# Logs de execução local e saídas pesadas do detector
+outputs/logs/
+outputs/refactoring_miner/
+
+# Documentos de rascunho interno / notas de sessão de IA
+docs/parecer-metodologico.md
+docs/roteiro-seminario.md
+archive_notes/
+
+# Sistema Operacional e IDEs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

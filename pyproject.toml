@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refactoring-intent-study"
+version = "0.1.0"
+description = "Reproducible research pipeline for DevGPT refactoring-intent study (P1/P2)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Research prototype; see README.md" }
+authors = [{ name = "Research project" }]
+dependencies = [
+  "requests==2.32.5",
+  "PyYAML==6.0.3",
+  "ijson==3.6.0",
+  "tqdm==4.67.3"
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2"]
+
+[project.scripts]
+refstudy = "refactoring_intent_study.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
