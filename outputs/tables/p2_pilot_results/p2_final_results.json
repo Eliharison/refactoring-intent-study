@@ -1,0 +1,1748 @@
+{
+  "rq": "RQ4",
+  "integrity": {
+    "frozen": {
+      "consensus": {
+        "commit": "7b6b64181d2c2b9669eeeadf5407eb74158250e2",
+        "blob": "93a7ffe5f1f92d7356cee397bdfe7dfafd9ebe8a"
+      },
+      "commits_A": {
+        "commit": "4a0a3dc10d64e289a6a2e0b61057482503a58e10",
+        "blob": "f2308a684c8b654a2298827f6f47e02795d45304"
+      },
+      "hunks_A": {
+        "commit": "4a0a3dc10d64e289a6a2e0b61057482503a58e10",
+        "blob": "2b7fd3b78bbcf2321134b465e0fff7475b67ee92"
+      }
+    },
+    "inputs": {
+      "consensus": {
+        "path": "data/manifests/pilotos/p2/passagem_B/consensus_p2.csv",
+        "sha256": "ad373dbe18e8785ceb99978b43b8ba55b9c4a4cfae1326b9aad86f49ec0af5d3"
+      },
+      "unblinded": {
+        "path": "data/manifests/pilotos/p2/passagem_B/unblinded_pairs_p2.csv",
+        "sha256": "f6ec8cb469d2dc2566007e0abc6112b7cb3b958b0c28026ebe1ae756a6d09820"
+      },
+      "commits_A": {
+        "path": "data/manifests/pilotos/p2/passagem_A/stepwise_blind_p2.csv",
+        "sha256": "5d081affcfb1354ef013c8d9d02e56c11b9f48661a76d4984bf6c7b59e5c82a8"
+      },
+      "hunks_A": {
+        "path": "data/manifests/pilotos/p2/passagem_A/hunks.csv",
+        "sha256": "760f6fb97adfd5db5edefe10b0b90f7f9010dd3794ef4e15a4619784df049824"
+      },
+      "key": {
+        "path": "data/manifests/pilotos/p2/internal/pilot_key.csv",
+        "sha256": "321dc541cf31b794aa29516c86c270c51ab80e2bea1b2d8f1f31c3bc8f5475f7"
+      },
+      "eligibility": {
+        "path": "data/manifests/pilotos/p2/internal/eligibility.csv",
+        "sha256": "6e29523217b06fb4f99fa6d4a3d5916847d02ea885ff9426c90270722e100f15"
+      },
+      "manifest": {
+        "path": "data/manifests/pilotos/p2/p2_summary.json",
+        "sha256": "11969464f3b8a885c6d9387327c13bd47ec460c5584f10d16535a3fed695584c"
+      },
+      "pairs": {
+        "path": "data/derived/p2_commit_pairs.csv",
+        "sha256": "d783dc49e2c9e080124de2fc26bc1d3799c19b5c2e1ca429594e27137d1c9024"
+      },
+      "population": {
+        "path": "data/derived/population_paper_scope.csv",
+        "sha256": "ee25e90fe0a053eb5bf5f4edac414ad7bcde63c69ce70b753ffb085779c4f040"
+      }
+    },
+    "diff_sha256_by_case": {
+      "C001": "8726ff0b8e2034081220a9f407e8ecbf758a9b12f6e598b8c9aae9ee65e62c3a",
+      "C002": "80a3355f3af7b179aeb5e0177261f6955e75f05d033727373656278f69e6edc3",
+      "C003": "55065797dd67ff77622ca0bc6cd7b555643a4fecf7b3d2e793dc4efa5182fc78",
+      "C004": "9545a1e25d7ed330468885faa65f651350bc20ecdb7f627bbe37471013461cdf",
+      "C005": "9a42aa7f6c2ee428e11945269d3b1f7e26001d0508ad03702ff664f4e38738a6",
+      "C006": "d292f357ff39b0dd6ae6ab09e55e85aa60beb26628c6ac09d7d793c0920855ff",
+      "C007": "023c0246fedde5a422e2c78275dcd8a53d338424312176e9b68ed6d977df07d6",
+      "C008": "6605493943165d888e264ef673af1795ca38afd44f154a78cc35d0ed0afa12f5",
+      "C009": "3476b91f0e45061b3adc0c9e2f6c3075f7bd060a3c60d5fa0ed5670d158fbccf",
+      "C010": "635f753ce891d160414a84114d0252c27ef4fac2338096bb7567eae6a5656e38",
+      "C011": "7db6f29bbf883bd57a91037a2fc06d307a0d6352539d81962a99706690c30d69",
+      "C012": "1a0e6664f1a7770a943133b40727f807b619332218b029fda00bd511f2f0a635",
+      "C013": "a4d0a5d018eaaa147f8140f660d0a4124e1882531547ef2572b4abc58d3609f5",
+      "C014": "a186600f552ee56951825d7b90972b7fdf1307ad045928470a3656ce9bcc00f8",
+      "C015": "0790d14104cfc3cd2feae9f0f07502712a09fac9b9fa4ab4cac05e80e17e16b0",
+      "C016": "9604430b0de692f1d4668a6d64b6a22dc35f69133a7e72c86fc684f2f99c5297",
+      "C017": "5b77a20a64dce5423601f08db9168561e3bf63fa875f377a3bb053aeedf6d353",
+      "C018": "f4bebbf3bad801010f935226e524cb5290ecf41f1a6659956f066d3c13f1dedc"
+    },
+    "cases": 18,
+    "hunks": 132,
+    "distinct_pilot_repositories": 18,
+    "rectification": {
+      "case_id": "C015",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "evidence_B": "Retificação na Passagem B: F01/F02 alteram apenas documentação/índices e F03/F04 criam arquivos Liquid/JSON novos sem código prévio reestruturado; portanto L1=no, L2=no e L3=no (intenção=no)."
+    }
+  },
+  "population": [
+    {
+      "stratum": "A",
+      "repository_group": "tisztamo/Junior",
+      "pairs": 77,
+      "unique_commits": 77,
+      "distinct_repositories": 1,
+      "strict_precedence": 0,
+      "same_utc_day": 77,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "A",
+      "repository_group": "Demais Repositórios",
+      "pairs": 17,
+      "unique_commits": 17,
+      "distinct_repositories": 3,
+      "strict_precedence": 1,
+      "same_utc_day": 16,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "A",
+      "repository_group": "Total",
+      "pairs": 94,
+      "unique_commits": 94,
+      "distinct_repositories": 4,
+      "strict_precedence": 1,
+      "same_utc_day": 93,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "B",
+      "repository_group": "tisztamo/Junior",
+      "pairs": 145,
+      "unique_commits": 145,
+      "distinct_repositories": 1,
+      "strict_precedence": 0,
+      "same_utc_day": 145,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "B",
+      "repository_group": "Demais Repositórios",
+      "pairs": 29,
+      "unique_commits": 29,
+      "distinct_repositories": 22,
+      "strict_precedence": 2,
+      "same_utc_day": 27,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "B",
+      "repository_group": "Total",
+      "pairs": 174,
+      "unique_commits": 174,
+      "distinct_repositories": 23,
+      "strict_precedence": 2,
+      "same_utc_day": 172,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "C",
+      "repository_group": "tisztamo/Junior",
+      "pairs": 353,
+      "unique_commits": 353,
+      "distinct_repositories": 1,
+      "strict_precedence": 0,
+      "same_utc_day": 353,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "C",
+      "repository_group": "Demais Repositórios",
+      "pairs": 75,
+      "unique_commits": 73,
+      "distinct_repositories": 58,
+      "strict_precedence": 13,
+      "same_utc_day": 62,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "C",
+      "repository_group": "Total",
+      "pairs": 428,
+      "unique_commits": 426,
+      "distinct_repositories": 59,
+      "strict_precedence": 13,
+      "same_utc_day": 415,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "Sem estrato P1",
+      "repository_group": "tisztamo/Junior",
+      "pairs": 0,
+      "unique_commits": 0,
+      "distinct_repositories": 0,
+      "strict_precedence": 0,
+      "same_utc_day": 0,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "Sem estrato P1",
+      "repository_group": "Demais Repositórios",
+      "pairs": 2,
+      "unique_commits": 2,
+      "distinct_repositories": 2,
+      "strict_precedence": 0,
+      "same_utc_day": 0,
+      "unknown": 2,
+      "invalid": 0
+    },
+    {
+      "stratum": "Sem estrato P1",
+      "repository_group": "Total",
+      "pairs": 2,
+      "unique_commits": 2,
+      "distinct_repositories": 2,
+      "strict_precedence": 0,
+      "same_utc_day": 0,
+      "unknown": 2,
+      "invalid": 0
+    },
+    {
+      "stratum": "Total",
+      "repository_group": "tisztamo/Junior",
+      "pairs": 575,
+      "unique_commits": 575,
+      "distinct_repositories": 1,
+      "strict_precedence": 0,
+      "same_utc_day": 575,
+      "unknown": 0,
+      "invalid": 0
+    },
+    {
+      "stratum": "Total",
+      "repository_group": "Demais Repositórios",
+      "pairs": 123,
+      "unique_commits": 121,
+      "distinct_repositories": 78,
+      "strict_precedence": 16,
+      "same_utc_day": 105,
+      "unknown": 2,
+      "invalid": 0
+    },
+    {
+      "stratum": "Total",
+      "repository_group": "Total",
+      "pairs": 698,
+      "unique_commits": 696,
+      "distinct_repositories": 79,
+      "strict_precedence": 16,
+      "same_utc_day": 680,
+      "unknown": 2,
+      "invalid": 0
+    }
+  ],
+  "unclassified_pairs": [
+    {
+      "pair_id": "d730d4ccf51059d0580c",
+      "conversation_id": "devgpt_75635252-c028-4010-bdc6-bed3144eccdf",
+      "repo_name": "DuarteSerrao/TS",
+      "commit_sha": "b4c5a6a961c121537b6261924f8a1052dc58161f",
+      "relation": "unknown"
+    },
+    {
+      "pair_id": "11a9d4d0712aa51e1d7d",
+      "conversation_id": "devgpt_e8a5d2f0-1f5f-47f5-b427-11bb5540c449",
+      "repo_name": "mapi223/JUMPlus",
+      "commit_sha": "7c0861d23e9f79b112238015cfbca99f179cfbe0",
+      "relation": "unknown"
+    }
+  ],
+  "cross_tab": [
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 1
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 2
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "B",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "mixed",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "explicit",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "implicit",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 3
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 1
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 11
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "no",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "pure",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "mixed",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "behavioral",
+      "L1": "unclear",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "yes",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "no",
+      "n": 0
+    },
+    {
+      "stratum": "C",
+      "I_dev": "unclear",
+      "class_A": "unclear",
+      "L1": "unclear",
+      "n": 0
+    }
+  ],
+  "distributions": [
+    {
+      "measure": "Classe cega A",
+      "label": "pure",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "Classe cega A",
+      "label": "mixed",
+      "n": 5,
+      "denominator": 18
+    },
+    {
+      "measure": "Classe cega A",
+      "label": "behavioral",
+      "n": 13,
+      "denominator": 18
+    },
+    {
+      "measure": "Classe cega A",
+      "label": "unclear",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "Equivalência local A",
+      "label": "equivalent",
+      "n": 74,
+      "denominator": 132
+    },
+    {
+      "measure": "Equivalência local A",
+      "label": "different",
+      "n": 57,
+      "denominator": 132
+    },
+    {
+      "measure": "Equivalência local A",
+      "label": "unclear",
+      "n": 1,
+      "denominator": 132
+    },
+    {
+      "measure": "I_dev confirmado",
+      "label": "mixed",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "I_dev confirmado",
+      "label": "explicit",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "I_dev confirmado",
+      "label": "implicit",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "I_dev confirmado",
+      "label": "no",
+      "n": 18,
+      "denominator": 18
+    },
+    {
+      "measure": "I_dev confirmado",
+      "label": "unclear",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 derivado de A",
+      "label": "yes",
+      "n": 5,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 derivado de A",
+      "label": "no",
+      "n": 13,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 derivado de A",
+      "label": "unclear",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 confirmado",
+      "label": "yes",
+      "n": 4,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 confirmado",
+      "label": "no",
+      "n": 14,
+      "denominator": 18
+    },
+    {
+      "measure": "L1 confirmado",
+      "label": "unclear",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "L2 confirmado",
+      "label": "yes",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "L2 confirmado",
+      "label": "no",
+      "n": 17,
+      "denominator": 18
+    },
+    {
+      "measure": "L2 confirmado",
+      "label": "unclear",
+      "n": 1,
+      "denominator": 18
+    },
+    {
+      "measure": "L3 confirmado",
+      "label": "yes",
+      "n": 1,
+      "denominator": 18
+    },
+    {
+      "measure": "L3 confirmado",
+      "label": "no",
+      "n": 17,
+      "denominator": 18
+    },
+    {
+      "measure": "L3 confirmado",
+      "label": "unclear",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "Origem da operação",
+      "label": "pedido_dev",
+      "n": 0,
+      "denominator": 18
+    },
+    {
+      "measure": "Origem da operação",
+      "label": "somente_S_llm",
+      "n": 1,
+      "denominator": 18
+    },
+    {
+      "measure": "Origem da operação",
+      "label": "oportunista_extra_chat",
+      "n": 3,
+      "denominator": 18
+    },
+    {
+      "measure": "Origem da operação",
+      "label": "sem_refatoracao_confirmada",
+      "n": 14,
+      "denominator": 18
+    },
+    {
+      "measure": "Origem entre L1=yes",
+      "label": "pedido_dev",
+      "n": 0,
+      "denominator": 4
+    },
+    {
+      "measure": "Origem entre L1=yes",
+      "label": "somente_S_llm",
+      "n": 1,
+      "denominator": 4
+    },
+    {
+      "measure": "Origem entre L1=yes",
+      "label": "oportunista_extra_chat",
+      "n": 3,
+      "denominator": 4
+    },
+    {
+      "measure": "Relação temporal",
+      "label": "strict_precedence",
+      "n": 2,
+      "denominator": 18
+    },
+    {
+      "measure": "Relação temporal",
+      "label": "same_utc_day",
+      "n": 16,
+      "denominator": 18
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C001",
+      "stratum": "C",
+      "repo": "mgalgs/conf-files",
+      "language": "Lua",
+      "hunks": 8,
+      "temporal_relation": "strict_precedence",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "yes",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "oportunista_extra_chat",
+      "pair_id": "a73f24cc34bc7ad6bb95",
+      "conversation_id": "devgpt_39fb281e-44dd-4e59-993c-b77227ae9e37",
+      "commit_sha": "d12c2e3b1081be86528bb1af6ad7df7f8a0c012c",
+      "parent_sha": "d318affac20e5431c22c5187cb0ee1d44512ade0",
+      "artifact_url": "https://github.com/mgalgs/conf-files/commit/d12c2e3b1081be86528bb1af6ad7df7f8a0c012c",
+      "conversation_url": "https://chat.openai.com/share/39fb281e-44dd-4e59-993c-b77227ae9e37",
+      "evidence_hunks_A": "F01-H001, F01-H002, F01-H003, F01-H004",
+      "evidence_B": "P1 pede criar configuração zsh própria do zero (separar ~/.zshrc de zalgz.zsh é design inicial, não refatoração de código existente), logo Intenção=no. A Passagem A mixed e F01-H001/H002/H004 revelam extração do helper source_if_exists e reorganização modular (L1=yes), mas nem o dev (P1–P4) nem o ChatGPT (A1–A4) propuseram essa extração — trata-se de refatoração oportunista feita na IDE ao integrar o código, portanto L2=no e, por consequência, L3=no, pois o símbolo source_if_exists não aparece em nenhum turno.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C002",
+      "stratum": "C",
+      "repo": "poki/netlib",
+      "language": "Dockerfile",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "b830100b437654cd60df",
+      "conversation_id": "devgpt_7e23cfa9-7ae9-4d83-bf46-f4ee1f25465f",
+      "commit_sha": "0872187475b268afde13b08f692117d1d8d52536",
+      "parent_sha": "5ec1b047729d2733e857f37b8348a19f776159a4",
+      "artifact_url": "https://github.com/poki/netlib/commit/0872187475b268afde13b08f692117d1d8d52536",
+      "conversation_url": "https://chat.openai.com/share/7e23cfa9-7ae9-4d83-bf46-f4ee1f25465f",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1 pede apenas corrigir o erro \"syntax error at or near LIMIT\" no DELETE PostgreSQL, e A1 propõe reescrever a query com CTE (SELECT LIMIT 1 + DELETE USING por peer/game); é bugfix puro sem pedido de melhoria estrutural, logo Intenção=no. A Passagem A congelada é behavioral/different (F01-H001 troca query inválida por query executável), portanto L1=no e, por trava lógica, L2=no e L3=no.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C003",
+      "stratum": "C",
+      "repo": "eodinzov94/IsraFit",
+      "language": "HTML",
+      "hunks": 2,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "ee1e17ed21dfb8a82489",
+      "conversation_id": "devgpt_23441e4c-ea18-4d08-864a-2ed19a3f8a32",
+      "commit_sha": "ecf317837969cf830c58f3ec340cf45ec494787c",
+      "parent_sha": "0bf4fdfa68dbdc1b4ffc27a728be44c0a0d8aa28",
+      "artifact_url": "https://github.com/eodinzov94/IsraFit/commit/ecf317837969cf830c58f3ec340cf45ec494787c",
+      "conversation_url": "https://chat.openai.com/share/23441e4c-ea18-4d08-864a-2ed19a3f8a32",
+      "evidence_hunks_A": "F01-H001, F02-H001",
+      "evidence_B": "P1 e F01-H001/F02-H001. O diff altera fluxo de interface e cálculos.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C004",
+      "stratum": "C",
+      "repo": "elliotrichh/github1",
+      "language": "Python",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "yes",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "oportunista_extra_chat",
+      "pair_id": "2619a47fa10eead2fb87",
+      "conversation_id": "devgpt_3eb83f31-1b88-45ce-b951-dcaf0c7c6693",
+      "commit_sha": "76d4c7c01c06c59b681c1b62026299213d75d82a",
+      "parent_sha": "eee22a38dd5b83f574a8175806ef0d274e0c5fe9",
+      "artifact_url": "https://github.com/elliotrichh/github1/commit/76d4c7c01c06c59b681c1b62026299213d75d82a",
+      "conversation_url": "https://chat.openai.com/share/3eb83f31-1b88-45ce-b951-dcaf0c7c6693",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1 pede lista de ferramentas Python/Tkinter para GUI de Tic Tac Toe e P2 pede \"no examples just sources\"; A1 só oferece exemplo genérico TicTacToeGUI e A2 apenas links, sem pedido de refatoração, logo Intenção=no. A Passagem A mixed e F01-H001 mostram reescrita CLI→GUI com renomes checkHorisontal/checkColums, desacoplamento de print em checkWin e ativação de checkTie (L1=yes), mas esses alvos não foram pedidos pelo dev nem propostos pelo ChatGPT, sendo refatoração oportunista extra-chat (L2=no, L3=no).",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C005",
+      "stratum": "B",
+      "repo": "multi-imcookie/cookies",
+      "language": "CSS",
+      "hunks": 22,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "yes",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "oportunista_extra_chat",
+      "pair_id": "38e532c29d21666c0e0d",
+      "conversation_id": "devgpt_8ce87c69-a8f4-4200-8e13-ebfa45719c67",
+      "commit_sha": "9bd6e6e3a63692d924f6044fba8345b4bf332f21",
+      "parent_sha": "110430dbb960858652197aeffef9363d58114c4b",
+      "artifact_url": "https://github.com/multi-imcookie/cookies/commit/9bd6e6e3a63692d924f6044fba8345b4bf332f21",
+      "conversation_url": "https://chat.openai.com/share/8ce87c69-a8f4-4200-8e13-ebfa45719c67",
+      "evidence_hunks_A": "F02-H001, F02-H002, F08-H001, F10-H004, F05-H001",
+      "evidence_B": "• P1–P42 solicitam apenas implementar a feature funcional de seleção/filtragem de alergênicos (checkboxes, @RequestParam, filtragem em Service com exemplos genéricos em A32/A33 e P37–P42), sem pedido de reestruturação de código existente (Intenção=no). No commit (Passagem A mixed), as refatorações estruturais observadas (migração da ordenação sortName existente do DAO para SnackServiceImpl em F02-H002 e renomeação de validateForm) não foram solicitadas pelo dev nem propostas pelo modelo nos 42 turnos, configurando refatoração oportunista extra-chat (L1=yes, L2=no, L3=no).",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C006",
+      "stratum": "C",
+      "repo": "kevinveenbirkenbach/cli-gnome-extension-manager",
+      "language": "Shell",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "4d65a7f9469ac20e553e",
+      "conversation_id": "devgpt_b44935b7-e419-4dc1-b036-3b23abbbc399",
+      "commit_sha": "7857bb099bea47fe1244cd95ed2cdbdc7ffe4755",
+      "parent_sha": "46e8a481cacfd6601546e14afb8c9f996518bc5c",
+      "artifact_url": "https://github.com/kevinveenbirkenbach/cli-gnome-extension-manager/commit/7857bb099bea47fe1244cd95ed2cdbdc7ffe4755",
+      "conversation_url": "https://chat.openai.com/share/b44935b7-e419-4dc1-b036-3b23abbbc399",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1/A1 e F01-H001. O veredito cego registra efeitos observáveis em stdout e no fluxo.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C007",
+      "stratum": "C",
+      "repo": "scottatron/scottatron.com",
+      "language": "CSS",
+      "hunks": 3,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "aa378b0be165048ed552",
+      "conversation_id": "devgpt_3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+      "commit_sha": "bad52048da3ffe7b7f9ab64573491da1743b1738",
+      "parent_sha": "4ba7f6f51ec1b49a622bab9742cab1700ded7355",
+      "artifact_url": "https://github.com/scottatron/scottatron.com/commit/bad52048da3ffe7b7f9ab64573491da1743b1738",
+      "conversation_url": "https://chat.openai.com/share/3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+      "evidence_hunks_A": "F01-H001, F02-H001, F03-H001",
+      "evidence_B": "P1/A1 e F01-H001/F02-H001/F03-H001 mostram correspondência funcional.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C008",
+      "stratum": "C",
+      "repo": "hoshotakamoto/banzukesurfing",
+      "language": "HTML",
+      "hunks": 3,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "yes",
+      "L2": "unclear",
+      "L3": "yes",
+      "L2_group": "somente_S_llm",
+      "pair_id": "7932bdf7343bea5ff949",
+      "conversation_id": "devgpt_eb107b81-4e26-48fc-a4fb-d2c1e315bae1",
+      "commit_sha": "05063a936341a3c3de35d2e53dbe8bd2827b5f6d",
+      "parent_sha": "0d61a28c97dc8fe17d758871f8c7d92ccf637909",
+      "artifact_url": "https://github.com/hoshotakamoto/banzukesurfing/commit/05063a936341a3c3de35d2e53dbe8bd2827b5f6d",
+      "conversation_url": "https://chat.openai.com/share/eb107b81-4e26-48fc-a4fb-d2c1e315bae1",
+      "evidence_hunks_A": "F01-H001, F02-H001, F03-H001",
+      "evidence_B": "P1 pede apenas configurar Jest para rodar o teste e P2 cola o erro \"ReferenceError: alert is not defined\", sem pedido de refatoração, logo Intenção=no. A Passagem A mixed/different (F01-H001, F02-H001, F03-H001) mostra desacoplamento de alert() e export de startPlaying (L1=yes); a mudança foi proposta apenas em A2 (\"refactor your code to return the string message\") e adotada no diff, então L2=unclear; o alvo startPlaying/game.js coincide exatamente entre A2 e os hunks, logo L3=yes.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C009",
+      "stratum": "C",
+      "repo": "bulatkhu/programmierung-und-programmiersprachen",
+      "language": "Java",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "cd4cfeaf9fe7465d04be",
+      "conversation_id": "devgpt_f082ae67-9f57-4ae9-a5fc-8352462064ee",
+      "commit_sha": "d29fe195b73b947dfad6a8fb18e19e00e40ffe9d",
+      "parent_sha": "61327d7a9ea2d6be4cd31e4bc1109c2d5540c718",
+      "artifact_url": "https://github.com/bulatkhu/programmierung-und-programmiersprachen/commit/d29fe195b73b947dfad6a8fb18e19e00e40ffe9d",
+      "conversation_url": "https://chat.openai.com/share/f082ae67-9f57-4ae9-a5fc-8352462064ee",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1–P2/A1–A2 e F01-H001. O commit cria uma implementação MenuStructure.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C010",
+      "stratum": "B",
+      "repo": "davbaster/python",
+      "language": "Python",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "19ecdbd2c5486fc81645",
+      "conversation_id": "devgpt_d8e1b2a0-8413-4635-83e3-8ef3f7b65432",
+      "commit_sha": "9a6234da8538674c8c3452fa8dbd291653614c2c",
+      "parent_sha": "24a1a774cb12582be351a1927d7394eff64bbac2",
+      "artifact_url": "https://github.com/davbaster/python/commit/9a6234da8538674c8c3452fa8dbd291653614c2c",
+      "conversation_url": "https://chat.openai.com/share/d8e1b2a0-8413-4635-83e3-8ef3f7b65432",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1 e turnos seguintes, F01-H001. A implementação é funcional. O termo lexical não determina intenção estrutural.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C011",
+      "stratum": "C",
+      "repo": "dantebarbieri/pi-picture-frame",
+      "language": "Shell",
+      "hunks": 11,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "4ad7906f848b5440fec6",
+      "conversation_id": "devgpt_76af53fb-7cc5-4f5c-acd5-7fd1c2ad26cf",
+      "commit_sha": "76c47680ab30cea7b3192dfe9bd416c8fcd4b537",
+      "parent_sha": "234112a38dbd004a63eb902f6d67e4da9ec9367c",
+      "artifact_url": "https://github.com/dantebarbieri/pi-picture-frame/commit/76c47680ab30cea7b3192dfe9bd416c8fcd4b537",
+      "conversation_url": "https://chat.openai.com/share/76af53fb-7cc5-4f5c-acd5-7fd1c2ad26cf",
+      "evidence_hunks_A": "F02-H001, F03-H001, F03-H003, F05-H001, F07-H001",
+      "evidence_B": "P1 e turnos seguintes, F02-H001/F03-H001/F05-H001. L1 segue a classificação cega do conjunto.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C012",
+      "stratum": "C",
+      "repo": "ymerkos/awtsfaria",
+      "language": "CSS",
+      "hunks": 2,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "9cc66782092fa3481738",
+      "conversation_id": "devgpt_3339cc3b-7975-478e-a469-db7d3b2eb4e1",
+      "commit_sha": "d5b67701461c9c31c09913dcba34067d969b709b",
+      "parent_sha": "641b496fef4540317ba9e4ccf8102642234f9df1",
+      "artifact_url": "https://github.com/ymerkos/awtsfaria/commit/d5b67701461c9c31c09913dcba34067d969b709b",
+      "conversation_url": "https://chat.openai.com/share/3339cc3b-7975-478e-a469-db7d3b2eb4e1",
+      "evidence_hunks_A": "F01-H001, F01-H002",
+      "evidence_B": "P1/A1 e F01-H001/F01-H002. A questão trata de comportamento da cena.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C013",
+      "stratum": "C",
+      "repo": "SupraSensum/TOP-project-etch-a-sketch",
+      "language": "CSS",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "2190e1607986c204b104",
+      "conversation_id": "devgpt_69616b53-6a75-478f-8985-09ea3fec73b0",
+      "commit_sha": "b07d341d598e763357a965c4c579894665855267",
+      "parent_sha": "bd8b0893605440544c06ca1023c5c80968c9063a",
+      "artifact_url": "https://github.com/SupraSensum/TOP-project-etch-a-sketch/commit/b07d341d598e763357a965c4c579894665855267",
+      "conversation_url": "https://chat.openai.com/share/69616b53-6a75-478f-8985-09ea3fec73b0",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1/A1 e F01-H001 mostram correspondência funcional de fórmula e alvo.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C014",
+      "stratum": "C",
+      "repo": "Atulaya123/reddit-next13-prisma-sql",
+      "language": "CSS",
+      "hunks": 1,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "2d4db9332668226a81a4",
+      "conversation_id": "devgpt_e236eff3-204d-40de-aa05-0e3612781ca8",
+      "commit_sha": "78c5256c170e22394f28c3425e6ff7c6cc0c81aa",
+      "parent_sha": "fcfdeea253dbefed17b931aac9ea69055a3b034f",
+      "artifact_url": "https://github.com/Atulaya123/reddit-next13-prisma-sql/commit/78c5256c170e22394f28c3425e6ff7c6cc0c81aa",
+      "conversation_url": "https://chat.openai.com/share/e236eff3-204d-40de-aa05-0e3612781ca8",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1–P2/A1–A2 e F01-H001. O diff muda a apresentação.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C015",
+      "stratum": "C",
+      "repo": "lightward/mechanic-tasks",
+      "language": "JavaScript",
+      "hunks": 7,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "mixed",
+      "L1_from_A": "yes",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "40c6a4100a9a2a723ae7",
+      "conversation_id": "devgpt_e42b5476-6ec0-4ac8-8738-263858150ec4",
+      "commit_sha": "8ebb8ade904fd47adf432cecfd9f0055593c5468",
+      "parent_sha": "f5f8346d10d656929f69c7424005f0449c05d3e1",
+      "artifact_url": "https://github.com/lightward/mechanic-tasks/commit/8ebb8ade904fd47adf432cecfd9f0055593c5468",
+      "conversation_url": "https://chat.openai.com/share/e42b5476-6ec0-4ac8-8738-263858150ec4",
+      "evidence_hunks_A": "F03-H001, F04-H001",
+      "evidence_B": "Retificação na Passagem B: F01/F02 alteram apenas documentação/índices e F03/F04 criam arquivos Liquid/JSON novos sem código prévio reestruturado; portanto L1=no, L2=no e L3=no (intenção=no).",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C016",
+      "stratum": "C",
+      "repo": "zzzeek/sqlalchemy",
+      "language": "Cython",
+      "hunks": 60,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "527f4acaa892cd489817",
+      "conversation_id": "devgpt_60d42ff4-c1ac-4232-893a-415c2b6d7320",
+      "commit_sha": "0df9759b73cb20818a35bd182697fac36dda3484",
+      "parent_sha": "5b60145d31f3332fc843698461e058ebbafab38c",
+      "artifact_url": "https://github.com/zzzeek/sqlalchemy/commit/0df9759b73cb20818a35bd182697fac36dda3484",
+      "conversation_url": "https://chat.openai.com/share/60d42ff4-c1ac-4232-893a-415c2b6d7320",
+      "evidence_hunks_A": "F32-H002, F01-H001, F06-H001",
+      "evidence_B": "P1–P5 e F32-H002/F01-H001. Há alteração observável no texto do warning do runtime.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C017",
+      "stratum": "B",
+      "repo": "VoxturTijmen/Experimental",
+      "language": "Python",
+      "hunks": 6,
+      "temporal_relation": "same_utc_day",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "c43199c1041d49e8fc3c",
+      "conversation_id": "devgpt_3c1a2dc4-3a2c-4714-ac0d-06f293ca1eba",
+      "commit_sha": "fe3695b802f6864eb881a80bd0d2c441e03e03c2",
+      "parent_sha": "f33036f4f0d7b411cf33f45909aed6cf909f2a00",
+      "artifact_url": "https://github.com/VoxturTijmen/Experimental/commit/fe3695b802f6864eb881a80bd0d2c441e03e03c2",
+      "conversation_url": "https://chat.openai.com/share/3c1a2dc4-3a2c-4714-ac0d-06f293ca1eba",
+      "evidence_hunks_A": "F01-H002, F01-H003, F02-H001, F03-H001",
+      "evidence_B": "P1–P6 e F01-H002/F01-H003. A opção é observável no diff. O sucesso do balanceamento fica aberto.",
+      "review": "confirmed"
+    },
+    {
+      "case_id": "C018",
+      "stratum": "C",
+      "repo": "saimonmoore/jira-tools",
+      "language": "JavaScript",
+      "hunks": 1,
+      "temporal_relation": "strict_precedence",
+      "I_dev": "no",
+      "class_A": "behavioral",
+      "L1_from_A": "no",
+      "L1": "no",
+      "L2": "no",
+      "L3": "no",
+      "L2_group": "sem_refatoracao_confirmada",
+      "pair_id": "ee60e276103fb1f03886",
+      "conversation_id": "devgpt_4fe883a7-5b0f-46a5-a168-3e21a61e6521",
+      "commit_sha": "ffec0407958db40eb6eb013b0864d783406da7ba",
+      "parent_sha": "3ebdc6f5b17f40a4c2faf56c9386f4e690d0d394",
+      "artifact_url": "https://github.com/saimonmoore/jira-tools/commit/ffec0407958db40eb6eb013b0864d783406da7ba",
+      "conversation_url": "https://chat.openai.com/share/4fe883a7-5b0f-46a5-a168-3e21a61e6521",
+      "evidence_hunks_A": "F01-H001",
+      "evidence_B": "P1–P7 e F01-H001. O alvo é código novo, apesar da organização em camadas.",
+      "review": "confirmed"
+    }
+  ]
+}

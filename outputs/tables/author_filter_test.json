@@ -1,0 +1,38 @@
+{
+  "description": "Original author spaCy tokenizer and KeywordFilterComponent.check_for_match on published SQLite, candidate prompts only",
+  "prefilter": "case insensitive substring refactor after removing apostrophes; not a full scan through tokenizer",
+  "rows_total_by_type": {
+    "issue": 14267,
+    "pr": 7840,
+    "commit": 7800,
+    "hn": 9220,
+    "discussion": 1693
+  },
+  "candidates_by_type": {
+    "issue": 72,
+    "pr": 36,
+    "commit": 409,
+    "hn": 3
+  },
+  "matching_turns_by_type": {
+    "issue": 72,
+    "pr": 36,
+    "commit": 409,
+    "hn": 3
+  },
+  "matching_unique_sharing_urls_by_type": {
+    "issue": 6,
+    "pr": 2,
+    "commit": 82,
+    "hn": 1
+  },
+  "tokenizer_errors_by_type": {},
+  "error_examples": [],
+  "translation": "Published database; translation not rerun, language column is null",
+  "snapshot_selection": "all rows present in authors database; repeated snapshots retained",
+  "article_counts": {
+    "commit": 470,
+    "issue": 69,
+    "file": 176
+  }
+}

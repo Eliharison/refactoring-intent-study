@@ -1,0 +1,117 @@
+﻿url,source_types,checked_utc,status,final_url,classification,evidence
+https://chat.openai.com/share/01001b99-5e8e-491d-ab63-fc5c1fdafd7d,file,2026-11-16T19:50:51.384480+00:00,404,https://chatgpt.com/share/01001b99-5e8e-491d-ab63-fc5c1fdafd7d,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/01163fbd-cb50-491d-ae84-7ee81ad9c83a,commit,2026-11-16T19:50:51.384855+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/0123aceb-2a0d-4713-80c0-07d90dcc33c9,commit,2026-11-16T19:50:51.385330+00:00,200,https://chatgpt.com/share/0123aceb-2a0d-4713-80c0-07d90dcc33c9,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/074e0ac4-fdeb-47e6-ba3b-c85756ca8a93,commit,2026-11-16T19:50:51.385565+00:00,200,https://chatgpt.com/share/074e0ac4-fdeb-47e6-ba3b-c85756ca8a93,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/075621a9-3df1-4086-bad3-d563fbd09e02,commit,2026-11-16T19:50:51.385842+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/0bc5c1d5-f736-444a-a1c6-c8560afff010,commit,2026-11-16T19:50:51.386086+00:00,200,https://chatgpt.com/share/0bc5c1d5-f736-444a-a1c6-c8560afff010,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/0c2c1bb8-cb7d-427b-9312-cfadc1d820b2,issue,2026-11-16T19:50:51.852308+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/0ca292c5-6810-4796-9b25-5c0e86e45a4f,commit,2026-11-16T19:50:51.859321+00:00,200,https://chatgpt.com/share/0ca292c5-6810-4796-9b25-5c0e86e45a4f,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/0fd06d4b-deaa-4393-ab7f-7c037aaca477,file,2026-11-16T19:50:52.389309+00:00,200,https://chatgpt.com/share/0fd06d4b-deaa-4393-ab7f-7c037aaca477,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/1078eeab-70a4-45cb-a575-a0d8e2fb5313,"commit,issue",2026-11-16T19:50:52.889173+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/13ce58f0-a37b-47d3-a50f-1b9b16278023,commit,2026-11-16T19:50:52.895339+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/14be6e61-41f4-485f-8db3-98d727d68843,commit,2026-11-16T19:50:52.918319+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/14f454ae-c2f2-44d0-8bff-50b0069c0609,commit,2026-11-16T19:50:53.191042+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/186b240c-7246-4719-975c-75c42e23ca90,commit,2026-11-16T19:50:53.311495+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/19ad33f8-c595-4fd7-8ddf-272e56e1337d,commit,2026-11-16T19:50:53.336142+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/1b4cef3c-30d8-464c-a05d-a23886150dea,commit,2026-11-16T19:50:53.343732+00:00,200,https://chatgpt.com/share/1b4cef3c-30d8-464c-a05d-a23886150dea,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/1fa7f5ad-0d7e-41a0-9855-1733564c793e,commit,2026-11-16T19:50:53.377268+00:00,200,https://chatgpt.com/share/1fa7f5ad-0d7e-41a0-9855-1733564c793e,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/1fa9f3fb-476d-4073-9057-7af7a0c0b2ce,commit,2026-11-16T19:50:53.669525+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/203b193d-d8c1-4d21-a2be-c86935863d31,commit,2026-11-16T19:50:53.765523+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/2277f3c8-47b4-42ea-88f2-1f5714dfcb3b,commit,2026-11-16T19:50:53.797346+00:00,200,https://chatgpt.com/share/2277f3c8-47b4-42ea-88f2-1f5714dfcb3b,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/25174ecc-834f-4c2c-97dd-ccd7e1671a9e,commit,2026-11-16T19:50:53.830248+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/294e63c7-3398-4dc6-a353-6435c23fcd6a,file,2026-11-16T19:50:54.135142+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/2c6fc7ca-e51e-4446-af09-d77e79a7d0c5,commit,2026-11-16T19:50:54.252185+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/2eb4ac41-62ed-41d4-a77b-727a789019ed,file,2026-11-16T19:50:54.306914+00:00,404,https://chatgpt.com/share/2eb4ac41-62ed-41d4-a77b-727a789019ed,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/30732c6e-876b-4771-a7e2-55329d0e595f,commit,2026-11-16T19:50:54.604550+00:00,200,https://chatgpt.com/share/30732c6e-876b-4771-a7e2-55329d0e595f,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/330fa004-d116-44c3-bb42-12b031c783d5,commit,2026-11-16T19:50:54.712354+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/3aa5fd83-f63a-4ca9-9feb-076b415e220b,commit,2026-11-16T19:50:54.744298+00:00,200,https://chatgpt.com/share/3aa5fd83-f63a-4ca9-9feb-076b415e220b,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/3b804a18-c795-41e6-8254-335e340e9347,issue,2026-11-16T19:50:54.969551+00:00,200,https://chatgpt.com/share/3b804a18-c795-41e6-8254-335e340e9347,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/3daea8b1-135d-46c9-bdf9-6bcad74b58f8,commit,2026-11-16T19:50:55.183495+00:00,200,https://chatgpt.com/share/3daea8b1-135d-46c9-bdf9-6bcad74b58f8,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/3f9bf299-3232-481f-a118-cf9b2271ce25,commit,2026-11-16T19:50:55.573086+00:00,200,https://chatgpt.com/share/3f9bf299-3232-481f-a118-cf9b2271ce25,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/431ac391-8a71-49c0-afa1-399f60e02812,file,2026-11-16T19:50:55.942545+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/452d8999-268d-4197-943e-fa6bc90ba26e,commit,2026-11-16T19:50:56.009181+00:00,200,https://chatgpt.com/share/452d8999-268d-4197-943e-fa6bc90ba26e,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/498bc1cf-f0cc-4417-b19c-6405f6a76573,file,2026-11-16T19:50:56.099662+00:00,200,https://chatgpt.com/share/498bc1cf-f0cc-4417-b19c-6405f6a76573,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/4e183b78-ae26-4cdb-ae71-325dcca700f3,commit,2026-11-16T19:50:56.400211+00:00,200,https://chatgpt.com/share/4e183b78-ae26-4cdb-ae71-325dcca700f3,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/4f469772-a11c-48e3-84de-e679670a1055,commit,2026-11-16T19:50:56.629224+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/4ff45953-7871-407e-ac58-989297b3793a,commit,2026-11-16T19:50:56.673475+00:00,200,https://chatgpt.com/share/4ff45953-7871-407e-ac58-989297b3793a,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/524146cc-2dee-4a6b-91d9-a66597c45c1a,commit,2026-11-16T19:50:56.842245+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/52f2a57a-8b63-4033-ad18-d39ac8ef0bca,commit,2026-11-16T19:50:57.127710+00:00,200,https://chatgpt.com/share/52f2a57a-8b63-4033-ad18-d39ac8ef0bca,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/539eeeb1-49f0-4538-bdd2-b264ae4fff3f,commit,2026-11-16T19:50:57.325043+00:00,200,https://chatgpt.com/share/539eeeb1-49f0-4538-bdd2-b264ae4fff3f,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/55c4ff38-c2b5-4c6d-8702-a3c096c1d1dd,commit,2026-11-16T19:50:57.348317+00:00,200,https://chatgpt.com/share/55c4ff38-c2b5-4c6d-8702-a3c096c1d1dd,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/5dd2b21a-f706-49a4-b0aa-e6aa0b342b53,commit,2026-11-16T19:50:57.603559+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/6336615e-5196-4306-ae86-941650681131,commit,2026-11-16T19:50:57.907437+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/683ea2ba-e7ab-4c41-93d9-009be9eea4c8,commit,2026-11-16T19:50:58.091447+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/6a73f8aa-0e9e-4704-a469-a73e4531ef84,commit,2026-11-16T19:50:58.298249+00:00,200,https://chatgpt.com/share/6a73f8aa-0e9e-4704-a469-a73e4531ef84,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/6fb9d957-8b61-487a-a8b4-4e3e45f23ae8,file,2026-11-16T19:50:58.404064+00:00,404,https://chatgpt.com/share/6fb9d957-8b61-487a-a8b4-4e3e45f23ae8,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/6ffd7b9e-c35b-44b5-9a69-8aa99c3b6121,commit,2026-11-16T19:50:58.554282+00:00,200,https://chatgpt.com/share/6ffd7b9e-c35b-44b5-9a69-8aa99c3b6121,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/70abea44-48b8-4310-a4ae-51f6b38acd0a,commit,2026-11-16T19:50:58.636850+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/722a4dd0-6544-41db-aeb4-38b49547f572,commit,2026-11-16T19:50:58.714903+00:00,200,https://chatgpt.com/share/722a4dd0-6544-41db-aeb4-38b49547f572,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/73e56b34-fb0d-4056-bfcc-daf800b5d213,commit,2026-11-16T19:50:58.898466+00:00,200,https://chatgpt.com/share/73e56b34-fb0d-4056-bfcc-daf800b5d213,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/75fe618c-b376-4cc9-bce2-e4c04d575751,commit,2026-11-16T19:50:59.113123+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/763a05ad-df2b-42f8-8b18-e2960dfe94b2,issue,2026-11-16T19:50:59.611157+00:00,404,https://chatgpt.com/share/763a05ad-df2b-42f8-8b18-e2960dfe94b2,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/768723c2-4a3f-42e3-9559-fed47e4e7db3,commit,2026-11-16T19:50:59.825226+00:00,200,https://chatgpt.com/share/768723c2-4a3f-42e3-9559-fed47e4e7db3,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/76b3bd8b-e7d4-43de-8152-21da6b097129,commit,2026-11-16T19:51:00.113789+00:00,200,https://chatgpt.com/share/76b3bd8b-e7d4-43de-8152-21da6b097129,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/770878d5-ad8f-4015-bfe3-c8c756dfec3c,commit,2026-11-16T19:51:00.182803+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/7a685f50-27b3-4d53-8713-c9afca1c4d7c,commit,2026-11-16T19:51:00.350128+00:00,200,https://chatgpt.com/share/7a685f50-27b3-4d53-8713-c9afca1c4d7c,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/7f4e6b21-7c6e-4efe-9a97-615831b3c059,file,2026-11-16T19:51:00.600358+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/83d18525-5a74-4c14-8f4e-8e891588399b,commit,2026-11-16T19:51:00.652849+00:00,200,https://chatgpt.com/share/83d18525-5a74-4c14-8f4e-8e891588399b,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/86534efb-12be-41a5-a32a-e5f9375eee98,file,2026-11-16T19:51:01.092324+00:00,404,https://chatgpt.com/share/86534efb-12be-41a5-a32a-e5f9375eee98,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/8cfc415b-98cb-463f-8cd1-2901ed9f7215,commit,2026-11-16T19:51:01.311862+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/8ecca4a1-a44b-4016-9c8a-14febf30c5d3,commit,2026-11-16T19:51:01.497374+00:00,200,https://chatgpt.com/share/8ecca4a1-a44b-4016-9c8a-14febf30c5d3,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/8fd6624a-c4dc-4d71-898a-e1114fb2406e,commit,2026-11-16T19:51:01.675382+00:00,200,https://chatgpt.com/share/8fd6624a-c4dc-4d71-898a-e1114fb2406e,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/91f563a4-5831-4a25-a478-ef64b588319d,commit,2026-11-16T19:51:01.723398+00:00,200,https://chatgpt.com/share/91f563a4-5831-4a25-a478-ef64b588319d,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/930b0668-0511-409b-92bd-c655cd73e286,file,2026-11-16T19:51:01.786113+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/945e3201-1198-4122-9650-261c9fd5c55b,file,2026-11-16T19:51:01.967666+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/97a2a551-6c99-4807-9b3c-b906fb7d7fd4,commit,2026-11-16T19:51:02.290862+00:00,200,https://chatgpt.com/share/97a2a551-6c99-4807-9b3c-b906fb7d7fd4,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/98858eea-04a9-4f6d-9f47-a9306482da37,issue,2026-11-16T19:51:02.495820+00:00,200,https://chatgpt.com/share/98858eea-04a9-4f6d-9f47-a9306482da37,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/99d2d02f-7e3b-435b-b918-9b73bd9d00c3,commit,2026-11-16T19:51:02.780561+00:00,404,https://chatgpt.com/share/99d2d02f-7e3b-435b-b918-9b73bd9d00c3,http_nao_encontrado,HTTP 404
+https://chat.openai.com/share/9a9edc00-4256-4717-8ed7-a0c69faf8828,file,2026-11-16T19:51:03.059027+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/9f1be574-9ab0-44cb-93e8-8f56342d2b01,file,2026-11-16T19:51:03.111624+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/a11264b1-6d55-4fed-9703-1d181db571dd,file,2026-11-16T19:51:03.137050+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/a396a2a3-ec59-4bda-a94f-bc182ee153c4,file,2026-11-16T19:51:03.551728+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/a4d884a4-1cb5-4914-bdc1-e9a72b2f48b9,file,2026-11-16T19:51:03.590981+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/a5c3e5c5-09c8-4a0e-a908-c86a58813edb,commit,2026-11-16T19:51:03.632151+00:00,200,https://chatgpt.com/share/a5c3e5c5-09c8-4a0e-a908-c86a58813edb,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/a87f8a40-e635-4624-a563-3e00cd1c2d62,commit,2026-11-16T19:51:03.736094+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/abb7766a-f40a-4847-9b0e-968ead4c1da8,issue,2026-11-16T19:51:03.975274+00:00,200,https://chatgpt.com/share/abb7766a-f40a-4847-9b0e-968ead4c1da8,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/abf391bf-876f-48c2-b0f4-dbcb96bd2739,commit,2026-11-16T19:51:04.028269+00:00,200,https://chatgpt.com/share/abf391bf-876f-48c2-b0f4-dbcb96bd2739,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/acfd037f-7d5f-4b95-93e5-795b42b8172b,file,2026-11-16T19:51:04.066509+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/b74da841-0d37-47b1-8ee4-00a38dc0e6ed,file,2026-11-16T19:51:04.192036+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/bb0e173b-4c2c-4889-b0c8-f01d516b88cf,commit,2026-11-16T19:51:04.447637+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/c38f00cd-8a17-49c1-9d85-a6dd63cfeead,commit,2026-11-16T19:51:04.549638+00:00,200,https://chatgpt.com/share/c38f00cd-8a17-49c1-9d85-a6dd63cfeead,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/c4282ca4-503d-4e77-baf5-0ea442b68077,commit,2026-11-16T19:51:04.694724+00:00,200,https://chatgpt.com/share/c4282ca4-503d-4e77-baf5-0ea442b68077,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/c6599edc-b2e6-4c26-a9fd-78e6c78d456c,file,2026-11-16T19:51:04.971844+00:00,200,https://chatgpt.com/share/c6599edc-b2e6-4c26-a9fd-78e6c78d456c,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/c8be7d22-e7e6-48c3-83e4-b4b75e0db58f,commit,2026-11-16T19:51:04.977132+00:00,200,https://chatgpt.com/share/c8be7d22-e7e6-48c3-83e4-b4b75e0db58f,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/cb1912ce-7535-4732-b282-7b1dd8660be6,commit,2026-11-16T19:51:05.380941+00:00,200,https://chatgpt.com/share/cb1912ce-7535-4732-b282-7b1dd8660be6,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/cb8855c9-c902-4b33-a2ce-32f6dfdb2b8c,file,2026-11-16T19:51:05.685780+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/cd675eaa-4608-40e8-a752-5e72383032e5,commit,2026-11-16T19:51:06.084187+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/ce7dd29a-051d-43bf-98e2-f2ec3a65469d,commit,2026-11-16T19:51:06.160757+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/d13410a4-4e0d-470c-93f7-d69aacde16cf,commit,2026-11-16T19:51:06.347865+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/d18913ea-f872-45d8-b74c-600addff6b54,commit,2026-11-16T19:51:06.552006+00:00,200,https://chatgpt.com/share/d18913ea-f872-45d8-b74c-600addff6b54,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/d199e8cc-c8ee-470d-97fa-82b46c26c1dd,commit,2026-11-16T19:51:06.648446+00:00,200,https://chatgpt.com/share/d199e8cc-c8ee-470d-97fa-82b46c26c1dd,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/d1ea3f05-37b8-4a44-ad35-46fb5f81aa68,commit,2026-11-16T19:51:06.665736+00:00,200,https://chatgpt.com/share/d1ea3f05-37b8-4a44-ad35-46fb5f81aa68,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/d25bd7d3-a772-4a5e-8759-414454681037,commit,2026-11-16T19:51:06.669915+00:00,200,https://chatgpt.com/share/d25bd7d3-a772-4a5e-8759-414454681037,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/d343e870-da01-498a-9264-1eed36c24616,commit,2026-11-16T19:51:06.815536+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/d4c57328-b99d-4c8e-83c4-197b92d350f0,commit,2026-11-16T19:51:06.872292+00:00,200,https://chatgpt.com/share/d4c57328-b99d-4c8e-83c4-197b92d350f0,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/dbd163f7-aa90-4351-a9a7-a2deb906120e,commit,2026-11-16T19:51:07.320633+00:00,200,https://chatgpt.com/share/dbd163f7-aa90-4351-a9a7-a2deb906120e,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/dccd5c9a-7898-4cef-8fef-2547d0be84db,file,2026-11-16T19:51:07.874667+00:00,200,https://chatgpt.com/share/dccd5c9a-7898-4cef-8fef-2547d0be84db,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/dce1497a-acdd-421f-8e1c-1737975b2f60,commit,2026-11-16T19:51:07.947187+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/dd3d1664-619a-4288-b858-288001d9d72e,commit,2026-11-16T19:51:08.017475+00:00,200,https://chatgpt.com/share/dd3d1664-619a-4288-b858-288001d9d72e,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/dd89da67-cf6f-4bff-9814-d0296ef1ab37,commit,2026-11-16T19:51:08.192289+00:00,200,https://chatgpt.com/share/dd89da67-cf6f-4bff-9814-d0296ef1ab37,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/dde8c893-2189-4664-b1bf-fcbf0152fadc,commit,2026-11-16T19:51:08.364618+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/e07a08b6-a9fd-40b4-ad29-55e90dbcbe9b,commit,2026-11-16T19:51:08.420015+00:00,200,https://chatgpt.com/share/e07a08b6-a9fd-40b4-ad29-55e90dbcbe9b,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/e1f03f45-7d06-4d61-b32c-53b303831320,commit,2026-11-16T19:51:08.791305+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/e250d511-2739-4533-82aa-141aa01e31ad,commit,2026-11-16T19:51:08.832390+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/e2b8c622-6a3f-417d-9142-fbf60643a965,commit,2026-11-16T19:51:09.242704+00:00,200,https://chatgpt.com/share/e2b8c622-6a3f-417d-9142-fbf60643a965,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/e3b4ae7c-87fe-494f-919c-57b46d9e177c,issue,2026-11-16T19:51:09.312498+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/e46a378b-1664-4765-b419-90d1c35d62dd,commit,2026-11-16T19:51:09.561831+00:00,200,https://chatgpt.com/share/e46a378b-1664-4765-b419-90d1c35d62dd,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/e55d0fc9-fedf-445c-8fae-50d0253f4c5d,commit,2026-11-16T19:51:09.693026+00:00,200,https://chatgpt.com/share/e55d0fc9-fedf-445c-8fae-50d0253f4c5d,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/e59bb15f-006c-4aad-b3fa-b4b986a11e3e,commit,2026-11-16T19:51:09.728824+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/e87e0468-583b-41b7-95eb-3dea5699b917,file,2026-11-16T19:51:09.780415+00:00,200,https://chatgpt.com/share/e87e0468-583b-41b7-95eb-3dea5699b917,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/ec91467c-fb1a-4d9e-a8df-c07510bce29b,commit,2026-11-16T19:51:09.863651+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/f0d01943-de1e-49ba-a830-e2f85ef84817,commit,2026-11-16T19:51:10.228740+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/f30b1cb9-6f7c-4cc0-a514-0bddd28d5eca,commit,2026-11-16T19:51:10.364382+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/f3bf7a4f-e168-44f6-9c2b-b473385d3ab5,file,2026-11-16T19:51:10.735612+00:00,200,https://chatgpt.com/share/f3bf7a4f-e168-44f6-9c2b-b473385d3ab5,inconclusivo,Resposta nao comprova disponibilidade nem invalidade historica
+https://chat.openai.com/share/f41e62a3-9c13-4fca-8749-0b4325731b64,commit,2026-11-16T19:51:10.834062+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/f69d4023-fd39-456f-845e-bb04e3b0b302,file,2026-11-16T19:51:10.856354+00:00,,,inconclusivo,SSLError
+https://chat.openai.com/share/f8029200-a2eb-44f0-b42c-7dd10873855a,commit,2026-11-16T19:51:10.949059+00:00,,,inconclusivo,SSLError

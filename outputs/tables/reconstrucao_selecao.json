@@ -1,0 +1,38 @@
+{
+  "method": "case-insensitive literal substring in original prompts, no translation; repeated snapshots retained",
+  "counts": {
+    "commit": {
+      "source_records": 3245,
+      "turns": 9020,
+      "prompt_observed": 9020,
+      "matched_turns": 519,
+      "unique_artifacts_with_url_or_fallback": 698,
+      "unique_artifacts_matched": 94,
+      "unique_sharings": 672,
+      "unique_sharings_matched": 86,
+      "artifact_snapshot_pairs_matched": 405
+    },
+    "issue": {
+      "source_records": 3081,
+      "turns": 14564,
+      "prompt_observed": 14524,
+      "matched_turns": 75,
+      "unique_artifacts_with_url_or_fallback": 535,
+      "unique_artifacts_matched": 8,
+      "unique_sharings": 554,
+      "unique_sharings_matched": 7,
+      "artifact_snapshot_pairs_matched": 52
+    },
+    "file": {
+      "source_records": 8664,
+      "turns": 110143,
+      "prompt_observed": 110100,
+      "matched_turns": 216,
+      "unique_artifacts_with_url_or_fallback": 4964,
+      "unique_artifacts_matched": 59,
+      "unique_sharings": 2123,
+      "unique_sharings_matched": 24,
+      "artifact_snapshot_pairs_matched": 101
+    }
+  }
+}

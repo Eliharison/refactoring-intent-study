@@ -1,0 +1,34 @@
+measure,label,n,denominator
+Classe cega A,pure,0,18
+Classe cega A,mixed,5,18
+Classe cega A,behavioral,13,18
+Classe cega A,unclear,0,18
+Equivalência local A,equivalent,74,132
+Equivalência local A,different,57,132
+Equivalência local A,unclear,1,132
+I_dev confirmado,mixed,0,18
+I_dev confirmado,explicit,0,18
+I_dev confirmado,implicit,0,18
+I_dev confirmado,no,18,18
+I_dev confirmado,unclear,0,18
+L1 derivado de A,yes,5,18
+L1 derivado de A,no,13,18
+L1 derivado de A,unclear,0,18
+L1 confirmado,yes,4,18
+L1 confirmado,no,14,18
+L1 confirmado,unclear,0,18
+L2 confirmado,yes,0,18
+L2 confirmado,no,17,18
+L2 confirmado,unclear,1,18
+L3 confirmado,yes,1,18
+L3 confirmado,no,17,18
+L3 confirmado,unclear,0,18
+Origem da operação,pedido_dev,0,18
+Origem da operação,somente_S_llm,1,18
+Origem da operação,oportunista_extra_chat,3,18
+Origem da operação,sem_refatoracao_confirmada,14,18
+Origem entre L1=yes,pedido_dev,0,4
+Origem entre L1=yes,somente_S_llm,1,4
+Origem entre L1=yes,oportunista_extra_chat,3,4
+Relação temporal,strict_precedence,2,18
+Relação temporal,same_utc_day,16,18

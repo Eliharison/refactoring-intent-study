@@ -1,0 +1,189 @@
+{
+  "method": "Author DataExtractor per snapshot; original spaCy tokenizer and KeywordFilterComponent.check_for_match applied to candidate prompts",
+  "prefilter": "case-insensitive substring refactor after apostrophe removal; no translation, no exhaustive tokenizer pass",
+  "scope": "Extractor does not include code file; counts retain snapshots; not identical to full author pipeline",
+  "snapshot_runs": 9,
+  "candidates": {
+    "issue": 75,
+    "pr": 36,
+    "commit": 455,
+    "hn": 3
+  },
+  "matched_turns_across_snapshots": {
+    "issue": 75,
+    "pr": 36,
+    "commit": 455,
+    "hn": 3
+  },
+  "unique_sharing_urls_across_snapshots": {
+    "issue": 7,
+    "pr": 2,
+    "commit": 86,
+    "hn": 1
+  },
+  "errors": [],
+  "by_snapshot": {
+    "snapshot_20230727": {
+      "matching_turns": {
+        "issue": 4,
+        "pr": 4,
+        "commit": 21
+      },
+      "matched_sharing_rows": {
+        "issue": 3,
+        "pr": 4,
+        "commit": 21
+      },
+      "matched_artifact_rows": {
+        "issue": 3,
+        "pr": 4,
+        "commit": 21
+      }
+    },
+    "snapshot_20230803": {
+      "matching_turns": {
+        "issue": 4,
+        "pr": 4,
+        "commit": 34
+      },
+      "matched_sharing_rows": {
+        "issue": 3,
+        "pr": 4,
+        "commit": 33
+      },
+      "matched_artifact_rows": {
+        "issue": 3,
+        "pr": 4,
+        "commit": 33
+      }
+    },
+    "snapshot_20230810": {
+      "matching_turns": {
+        "issue": 8,
+        "pr": 4,
+        "commit": 34
+      },
+      "matched_sharing_rows": {
+        "issue": 5,
+        "pr": 4,
+        "commit": 32
+      },
+      "matched_artifact_rows": {
+        "issue": 5,
+        "pr": 4,
+        "commit": 32
+      }
+    },
+    "snapshot_20230817": {
+      "matching_turns": {
+        "issue": 8,
+        "pr": 4,
+        "commit": 29
+      },
+      "matched_sharing_rows": {
+        "issue": 5,
+        "pr": 4,
+        "commit": 29
+      },
+      "matched_artifact_rows": {
+        "issue": 5,
+        "pr": 4,
+        "commit": 29
+      }
+    },
+    "snapshot_20230824": {
+      "matching_turns": {
+        "issue": 10,
+        "pr": 4,
+        "commit": 28
+      },
+      "matched_sharing_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 28
+      },
+      "matched_artifact_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 28
+      }
+    },
+    "snapshot_20230831": {
+      "matching_turns": {
+        "issue": 10,
+        "pr": 4,
+        "commit": 49,
+        "hn": 1
+      },
+      "matched_sharing_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 47,
+        "hn": 1
+      },
+      "matched_artifact_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 47,
+        "hn": 1
+      }
+    },
+    "snapshot_20230907": {
+      "matching_turns": {
+        "issue": 10,
+        "pr": 4,
+        "commit": 57,
+        "hn": 1
+      },
+      "matched_sharing_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 56,
+        "hn": 1
+      },
+      "matched_artifact_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 56,
+        "hn": 1
+      }
+    },
+    "snapshot_20230914": {
+      "matching_turns": {
+        "issue": 10,
+        "pr": 4,
+        "commit": 81,
+        "hn": 1
+      },
+      "matched_sharing_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 65,
+        "hn": 1
+      },
+      "matched_artifact_rows": {
+        "issue": 7,
+        "pr": 4,
+        "commit": 65,
+        "hn": 1
+      }
+    },
+    "snapshot_20231012": {
+      "matching_turns": {
+        "issue": 11,
+        "pr": 4,
+        "commit": 122
+      },
+      "matched_sharing_rows": {
+        "issue": 8,
+        "pr": 4,
+        "commit": 94
+      },
+      "matched_artifact_rows": {
+        "issue": 8,
+        "pr": 4,
+        "commit": 94
+      }
+    }
+  }
+}

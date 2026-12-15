@@ -1,0 +1,6 @@
+level,domain,construct,scope,N,n,tp_n,fp_n,precision,precision_low,precision_high,tp_ht,fp_ht,tp_calibrated,fp_calibrated
+termo,move,structural_operation,ampla,235,17,3,14,0.17647058823529413,0.0425531914893617,0.425531914893617,44.325,206.85,41.47058823529412,193.52941176470588
+termo,split,structural_operation,ampla,178,11,0,11,0.0,0.0,0.2303370786516854,0.0,162.525,0.0,178.0
+termo,decompose,structural_operation,ampla,25,4,0,4,0.0,0.0,0.48,0.0,59.1,0.0,25.0
+termo,rename,structural_operation,ampla,71,6,2,4,0.3333333333333333,0.056338028169014086,0.7605633802816901,29.55,59.1,23.666666666666664,47.333333333333336
+termo,simplify,quality_goal,ampla,48,4,0,4,0.0,0.0,0.5,0.0,59.1,0.0,48.0

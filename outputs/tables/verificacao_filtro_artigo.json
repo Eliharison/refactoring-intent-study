@@ -1,0 +1,81 @@
+{
+  "dataset": "DevGPT v9, DOI 10.5281/zenodo.10086809",
+  "method": "Original spaCy tokenizer and refactor* matcher on all nonblank original prompts. No translation.",
+  "input": "Original JSON from the ZIP. Counts retain occurrences across snapshots.",
+  "counts": {
+    "commit": {
+      "turns": 9020,
+      "prompts": 9020,
+      "matching_turns": 519,
+      "matched_records": 467,
+      "distinct_artifacts": 94,
+      "artifact_snapshot_pairs": 405,
+      "distinct_conversation_urls": 86
+    },
+    "issue": {
+      "turns": 14564,
+      "prompts": 14524,
+      "matching_turns": 75,
+      "matched_records": 52,
+      "distinct_artifacts": 8,
+      "artifact_snapshot_pairs": 52,
+      "distinct_conversation_urls": 7
+    },
+    "file": {
+      "turns": 110143,
+      "prompts": 110100,
+      "matching_turns": 216,
+      "matched_records": 101,
+      "distinct_artifacts": 59,
+      "artifact_snapshot_pairs": 101,
+      "distinct_conversation_urls": 24
+    }
+  },
+  "matching_turns_by_snapshot": {
+    "snapshot_20230727": {
+      "issue": 4,
+      "commit": 21,
+      "file": 15
+    },
+    "snapshot_20230803": {
+      "issue": 4,
+      "commit": 34,
+      "file": 20
+    },
+    "snapshot_20230810": {
+      "issue": 8,
+      "commit": 49,
+      "file": 25
+    },
+    "snapshot_20230817": {
+      "issue": 8,
+      "commit": 29,
+      "file": 20
+    },
+    "snapshot_20230824": {
+      "issue": 10,
+      "commit": 28,
+      "file": 25
+    },
+    "snapshot_20230831": {
+      "issue": 10,
+      "commit": 74,
+      "file": 34
+    },
+    "snapshot_20230907": {
+      "issue": 10,
+      "commit": 57,
+      "file": 17
+    },
+    "snapshot_20230914": {
+      "issue": 10,
+      "commit": 105,
+      "file": 18
+    },
+    "snapshot_20231012": {
+      "commit": 122,
+      "file": 42,
+      "issue": 11
+    }
+  }
+}

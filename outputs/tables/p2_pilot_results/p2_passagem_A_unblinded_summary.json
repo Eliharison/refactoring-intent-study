@@ -1,0 +1,1202 @@
+{
+  "frozen_commit": "4a0a3dc10d64e289a6a2e0b61057482503a58e10",
+  "validated_commits": 18,
+  "validated_hunks": 132,
+  "missing_or_invalid_rows": 0,
+  "commit_distribution": {
+    "pure": 0,
+    "mixed": 5,
+    "behavioral": 13,
+    "unclear": 0
+  },
+  "hunk_distribution": {
+    "equivalent": 74,
+    "different": 57,
+    "unclear": 1
+  },
+  "by_stratum": [
+    {
+      "group": "A",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 0,
+      "unclear": 0,
+      "total": 0
+    },
+    {
+      "group": "B",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 2,
+      "unclear": 0,
+      "total": 3
+    },
+    {
+      "group": "C",
+      "pure": 0,
+      "mixed": 4,
+      "behavioral": 11,
+      "unclear": 0,
+      "total": 15
+    }
+  ],
+  "by_temporal_relation": [
+    {
+      "group": "strict_precedence",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 2
+    },
+    {
+      "group": "same_utc_day",
+      "pure": 0,
+      "mixed": 4,
+      "behavioral": 12,
+      "unclear": 0,
+      "total": 16
+    }
+  ],
+  "by_stratum_and_language": [
+    {
+      "stratum": "B",
+      "repo_language": "CSS",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 0,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "B",
+      "repo_language": "Python",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 2,
+      "unclear": 0,
+      "total": 2
+    },
+    {
+      "stratum": "C",
+      "repo_language": "CSS",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 4,
+      "unclear": 0,
+      "total": 4
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Cython",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Dockerfile",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "C",
+      "repo_language": "HTML",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 2
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Java",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "C",
+      "repo_language": "JavaScript",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 1,
+      "unclear": 0,
+      "total": 2
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Lua",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 0,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Python",
+      "pure": 0,
+      "mixed": 1,
+      "behavioral": 0,
+      "unclear": 0,
+      "total": 1
+    },
+    {
+      "stratum": "C",
+      "repo_language": "Shell",
+      "pure": 0,
+      "mixed": 0,
+      "behavioral": 2,
+      "unclear": 0,
+      "total": 2
+    }
+  ],
+  "status_detector_by_language": [
+    {
+      "language": "C",
+      "commits_as_repo_language": 0,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "C++",
+      "commits_as_repo_language": 0,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "CSS",
+      "commits_as_repo_language": 5,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "Cython",
+      "commits_as_repo_language": 1,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "Dockerfile",
+      "commits_as_repo_language": 1,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "HTML",
+      "commits_as_repo_language": 2,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "Java",
+      "commits_as_repo_language": 1,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "JavaScript",
+      "commits_as_repo_language": 2,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "Kotlin",
+      "commits_as_repo_language": 0,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "Lua",
+      "commits_as_repo_language": 1,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "Python",
+      "commits_as_repo_language": 3,
+      "status_detector": "binary_unavailable"
+    },
+    {
+      "language": "Shell",
+      "commits_as_repo_language": 2,
+      "status_detector": "repository_language_outside_requested_scope"
+    },
+    {
+      "language": "TypeScript",
+      "commits_as_repo_language": 0,
+      "status_detector": "binary_unavailable"
+    }
+  ],
+  "detector_runs": 0,
+  "preliminary_alignment": {
+    "L1": {
+      "yes": 5,
+      "no": 13,
+      "unclear": 0
+    },
+    "L2": {
+      "yes": 1,
+      "no": 15,
+      "unclear": 2
+    },
+    "L3": {
+      "yes": 0,
+      "no": 15,
+      "unclear": 3
+    }
+  },
+  "sources_sha256": {
+    "data/manifests/pilotos/p2/passagem_A/hunks.csv": "760f6fb97adfd5db5edefe10b0b90f7f9010dd3794ef4e15a4619784df049824",
+    "data/manifests/pilotos/p2/passagem_A/stepwise_blind_p2.csv": "5d081affcfb1354ef013c8d9d02e56c11b9f48661a76d4984bf6c7b59e5c82a8",
+    "data/manifests/pilotos/p2/p2_summary.json": "11969464f3b8a885c6d9387327c13bd47ec460c5584f10d16535a3fed695584c",
+    "data/manifests/pilotos/p2/internal/pilot_key.csv": "321dc541cf31b794aa29516c86c270c51ab80e2bea1b2d8f1f31c3bc8f5475f7",
+    "data/manifests/pilotos/p2/internal/eligibility.csv": "6e29523217b06fb4f99fa6d4a3d5916847d02ea885ff9426c90270722e100f15",
+    "data/manifests/pilotos/p2/internal/github.json": "6f4c44925f35d18faaee636823f8d45fc86e66e03f5e068a95a4b1e875ff1b9b",
+    "data/manifests/pilotos/p2/internal/passagem_B.csv": "64c8ad18f3a917539ac42133ac52bf27bab35140aa979c0bafcb6f85a0b2d58c",
+    "data/derived/p2_commit_pairs.csv": "d783dc49e2c9e080124de2fc26bc1d3799c19b5c2e1ca429594e27137d1c9024",
+    "data/derived/population_paper_scope.csv": "ee25e90fe0a053eb5bf5f4edac414ad7bcde63c69ce70b753ffb085779c4f040",
+    "data/derived/conversations.jsonl": "3f786a91ce454c4ec1c74210b3597fc3707e54b7c5e89164d7523c1b076c0088"
+  },
+  "legacy_transport_adjustments": [
+    {
+      "case_id": "C005",
+      "field": "developer_prompts_text",
+      "offset": 32000,
+      "detail": "Apóstrofo extra no CSV interno."
+    }
+  ],
+  "original_pairs_sha256": "d783dc49e2c9e080124de2fc26bc1d3799c19b5c2e1ca429594e27137d1c9024",
+  "diff_sha256": {
+    "C001": "8726ff0b8e2034081220a9f407e8ecbf758a9b12f6e598b8c9aae9ee65e62c3a",
+    "C002": "80a3355f3af7b179aeb5e0177261f6955e75f05d033727373656278f69e6edc3",
+    "C003": "55065797dd67ff77622ca0bc6cd7b555643a4fecf7b3d2e793dc4efa5182fc78",
+    "C004": "9545a1e25d7ed330468885faa65f651350bc20ecdb7f627bbe37471013461cdf",
+    "C005": "9a42aa7f6c2ee428e11945269d3b1f7e26001d0508ad03702ff664f4e38738a6",
+    "C006": "d292f357ff39b0dd6ae6ab09e55e85aa60beb26628c6ac09d7d793c0920855ff",
+    "C007": "023c0246fedde5a422e2c78275dcd8a53d338424312176e9b68ed6d977df07d6",
+    "C008": "6605493943165d888e264ef673af1795ca38afd44f154a78cc35d0ed0afa12f5",
+    "C009": "3476b91f0e45061b3adc0c9e2f6c3075f7bd060a3c60d5fa0ed5670d158fbccf",
+    "C010": "635f753ce891d160414a84114d0252c27ef4fac2338096bb7567eae6a5656e38",
+    "C011": "7db6f29bbf883bd57a91037a2fc06d307a0d6352539d81962a99706690c30d69",
+    "C012": "1a0e6664f1a7770a943133b40727f807b619332218b029fda00bd511f2f0a635",
+    "C013": "a4d0a5d018eaaa147f8140f660d0a4124e1882531547ef2572b4abc58d3609f5",
+    "C014": "a186600f552ee56951825d7b90972b7fdf1307ad045928470a3656ce9bcc00f8",
+    "C015": "0790d14104cfc3cd2feae9f0f07502712a09fac9b9fa4ab4cac05e80e17e16b0",
+    "C016": "9604430b0de692f1d4668a6d64b6a22dc35f69133a7e72c86fc684f2f99c5297",
+    "C017": "5b77a20a64dce5423601f08db9168561e3bf63fa875f377a3bb053aeedf6d353",
+    "C018": "f4bebbf3bad801010f935226e524cb5290ecf41f1a6659956f066d3c13f1dedc"
+  },
+  "review_status": "pending",
+  "cases": [
+    {
+      "blind_commit_id": "C001",
+      "link_id": "L001",
+      "pair_id": "a73f24cc34bc7ad6bb95",
+      "conversation_id": "devgpt_39fb281e-44dd-4e59-993c-b77227ae9e37",
+      "repo_name": "mgalgs/conf-files",
+      "commit_sha": "d12c2e3b1081be86528bb1af6ad7df7f8a0c012c",
+      "parent_sha": "d318affac20e5431c22c5187cb0ee1d44512ade0",
+      "repo_language": "Lua",
+      "commit_message": "zalgz: Initial\n\nhttps://chat.openai.com/share/39fb281e-44dd-4e59-993c-b77227ae9e37",
+      "commit_at": "2023-08-23T17:59:55.000-07:00",
+      "artifact_url": "https://github.com/mgalgs/conf-files/commit/d12c2e3b1081be86528bb1af6ad7df7f8a0c012c",
+      "conversation_url": "https://chat.openai.com/share/39fb281e-44dd-4e59-993c-b77227ae9e37",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-08-23",
+      "commit_day_utc": "2023-08-24",
+      "temporal_relation": "strict_precedence",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "create",
+          "update"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "create",
+        "update"
+      ],
+      "lexical_terms": [
+        "add",
+        "create",
+        "update"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Projetar configuração extensível de zsh e substituir o framework por implementação própria.",
+      "S_llm": "Propõe separar .zshrc do gerenciador zalgz, com subcomandos, plugins e completude.",
+      "intent_preliminary": "mixed",
+      "l1_preliminary": "yes",
+      "l2_preliminary": "yes",
+      "l3_preliminary": "unclear",
+      "alignment_evidence": "P1 e F01-H001/F01-H002. A separação da configuração e da implementação foi pedida. A extração do helper source_if_exists requer avaliação específica de L3.",
+      "review_status": "pending",
+      "contract_before": "Inicializa zsh via oh-my-zsh com RVM/conda, helpers selfmail/manopt, SAVEHIST=50000 e no_share_history.",
+      "contract_after": "Inicializa zsh modularizado com helper source_if_exists e zalgz, SAVEHIST=10000, share_history e sem oh-my-zsh/RVM/conda.",
+      "functional_equivalence": "different",
+      "commit_class": "mixed",
+      "evidence_hunks": "F01-H001, F01-H002, F01-H003, F01-H004",
+      "uncertainty": "Confiança: média.\n• Tangled commit em dotfiles zsh: embora 0 hunks sejam isoladamente equivalentes, F01-H001/H002/H004 acoplam refatoracao estrutural intra-hunk (extracao de source_if_exists e reorganizacao modular) a alteracoes comportamentais de ambiente. A incerteza de F02-H001 nao altera a classe agregada mixed."
+    },
+    {
+      "blind_commit_id": "C002",
+      "link_id": "L002",
+      "pair_id": "b830100b437654cd60df",
+      "conversation_id": "devgpt_7e23cfa9-7ae9-4d83-bf46-f4ee1f25465f",
+      "repo_name": "poki/netlib",
+      "commit_sha": "0872187475b268afde13b08f692117d1d8d52536",
+      "parent_sha": "5ec1b047729d2733e857f37b8348a19f776159a4",
+      "repo_language": "Dockerfile",
+      "commit_message": "Postgress doesn't support LIMIT in DELETE (#50)\n\nUse a slightly different query to work around this.\r\n\r\nSee: https://chat.openai.com/share/7e23cfa9-7ae9-4d83-bf46-f4ee1f25465f",
+      "commit_at": "2023-08-21T15:30:47.000+02:00",
+      "artifact_url": "https://github.com/poki/netlib/commit/0872187475b268afde13b08f692117d1d8d52536",
+      "conversation_url": "https://chat.openai.com/share/7e23cfa9-7ae9-4d83-bf46-f4ee1f25465f",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-08-21",
+      "commit_day_utc": "2023-08-21",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "fix"
+        ]
+      },
+      "generic_contrast_matches": [
+        "fix"
+      ],
+      "lexical_terms": [
+        "fix"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Corrigir DELETE PostgreSQL limitado a uma linha.",
+      "S_llm": "Propõe CTE com SELECT LIMIT 1 e DELETE USING pela chave do registro.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1/A1 e F01-H001 mostram correspondência funcional da correção SQL.",
+      "review_status": "pending",
+      "contract_before": "Executa DELETE com LIMIT 1 direto via pgx, falhando por sintaxe SQL invalida no PostgreSQL.",
+      "contract_after": "Executa remocao valida no PostgreSQL via CTE (SELECT LIMIT 1 + DELETE USING por peer e game).",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C003",
+      "link_id": "L003",
+      "pair_id": "ee1e17ed21dfb8a82489",
+      "conversation_id": "devgpt_23441e4c-ea18-4d08-864a-2ed19a3f8a32",
+      "repo_name": "eodinzov94/IsraFit",
+      "commit_sha": "ecf317837969cf830c58f3ec340cf45ec494787c",
+      "parent_sha": "0bf4fdfa68dbdc1b4ffc27a728be44c0a0d8aa28",
+      "repo_language": "HTML",
+      "commit_message": "Missed some changes in routes.ts\nFinished goalsetpage design, tested formulas with chatgpt\nhttps://chat.openai.com/share/23441e4c-ea18-4d08-864a-2ed19a3f8a32\nadded steppper between goal set and calorie counter\nTODO: Connect with DB, to take values, and re-test page, add calories to DB",
+      "commit_at": "2023-07-14T18:52:11.000+03:00",
+      "artifact_url": "https://github.com/eodinzov94/IsraFit/commit/ecf317837969cf830c58f3ec340cf45ec494787c",
+      "conversation_url": "https://chat.openai.com/share/23441e4c-ea18-4d08-864a-2ed19a3f8a32",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-07-14",
+      "commit_day_utc": "2023-07-14",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "change",
+          "update"
+        ]
+      },
+      "generic_contrast_matches": [
+        "change",
+        "update"
+      ],
+      "lexical_terms": [
+        "change",
+        "update"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Revisar cálculos de meta de peso, faixas e exemplos de TDEE.",
+      "S_llm": "Revisa validação e déficit de calorias, discute valores de teste e ajustes nas fórmulas.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1 e F01-H001/F02-H001. O diff altera fluxo de interface e cálculos.",
+      "review_status": "pending",
+      "contract_before": "GoalSetPage busca user via useAuthMeQuery, bloqueia submit com alertMessage, renderiza apenas form; RouteNames expoe INITIAL_DETAILS.",
+      "contract_after": "• \n\n\t• \nUsa user hardcoded, calcula estado calories, alterna UI form/resultado com Stepper e navegacao /food-table; remove RouteNames.INITIAL_DETAILS.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001, F02-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C004",
+      "link_id": "L004",
+      "pair_id": "2619a47fa10eead2fb87",
+      "conversation_id": "devgpt_3eb83f31-1b88-45ce-b951-dcaf0c7c6693",
+      "repo_name": "elliotrichh/github1",
+      "commit_sha": "76d4c7c01c06c59b681c1b62026299213d75d82a",
+      "parent_sha": "eee22a38dd5b83f574a8175806ef0d274e0c5fe9",
+      "repo_language": "Python",
+      "commit_message": "    GUI Tic Tac Toe project\n\n   -SOURCES-\n   https://docs.python.org/3/library/tkinter.messagebox.html\nhttps://pythonbasics.org/tkinter-button/\nhttps://www.w3schools.com/python/python_variables_global.asp\nhttps://www.w3schools.com/python/python_lambda.asp\nhttps://docs.python.org/3/library/tkinter.html\nhttps://chat.openai.com/share/3eb83f31-1b88-45ce-b951-dcaf0c7c6693\n-I had a total of 7 errors when I finished ,they were all variable errors to do with misusing them, eliminated and totally disintergrated the errors\n-thankfully working, youtube videos were very helpful but i watched them on my phone so i cannot retrace them and link it to my sources.\n-created a new file to commit it (finally remembered how to)",
+      "commit_at": "2023-08-27T20:41:08.000+01:00",
+      "artifact_url": "https://github.com/elliotrichh/github1/commit/76d4c7c01c06c59b681c1b62026299213d75d82a",
+      "conversation_url": "https://chat.openai.com/share/3eb83f31-1b88-45ce-b951-dcaf0c7c6693",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-08-27",
+      "commit_day_utc": "2023-08-27",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {},
+      "generic_contrast_matches": [],
+      "lexical_terms": [],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Pedir referências de Python/Tkinter para um jogo da velha.",
+      "S_llm": "Lista widgets, eventos, estruturas de jogo e referências de documentação.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "yes",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P2 e F01-H001. Os renomes e o desacoplamento anotados em A não foram pedidos na consulta por fontes.",
+      "review_status": "pending",
+      "contract_before": "Jogo da velha em CLI (input/print em while loop), checkWin imprime/retorna True e checkTie inativo comentado.",
+      "contract_after": "Jogo em GUI tkinter (Button/messagebox/mainloop), ativa checkTie, renomeia helpers (checkHorisontal/checkColums) e desacopla print de checkWin.",
+      "functional_equivalence": "different",
+      "commit_class": "mixed",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: média."
+    },
+    {
+      "blind_commit_id": "C005",
+      "link_id": "L005",
+      "pair_id": "38e532c29d21666c0e0d",
+      "conversation_id": "devgpt_8ce87c69-a8f4-4200-8e13-ebfa45719c67",
+      "repo_name": "multi-imcookie/cookies",
+      "commit_sha": "9bd6e6e3a63692d924f6044fba8345b4bf332f21",
+      "parent_sha": "110430dbb960858652197aeffef9363d58114c4b",
+      "repo_language": "CSS",
+      "commit_message": "[add] 요상한 나라 신비한 나라\n\n- 감사합니다.\n- https://chat.openai.com/share/8ce87c69-a8f4-4200-8e13-ebfa45719c67",
+      "commit_at": "2023-09-02T01:48:21.000+09:00",
+      "artifact_url": "https://github.com/multi-imcookie/cookies/commit/9bd6e6e3a63692d924f6044fba8345b4bf332f21",
+      "conversation_url": "https://chat.openai.com/share/8ce87c69-a8f4-4200-8e13-ebfa45719c67",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-09-01",
+      "commit_day_utc": "2023-09-01",
+      "temporal_relation": "same_utc_day",
+      "stratum": "B",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "operations": [
+          "split"
+        ]
+      },
+      "generic_contrast_matches": [],
+      "lexical_terms": [
+        "split"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Implementar seleção e filtragem por alergênicos em um fluxo Spring/MyBatis.",
+      "S_llm": "Sugere checkboxes com nome comum, submissão ao controlador, filtragem e mapeamento de termos em Java.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "yes",
+      "l2_preliminary": "unclear",
+      "l3_preliminary": "unclear",
+      "alignment_evidence": "P2–P7/P32/P37–P42 e F02-H001/F08-H001. O objetivo funcional é rastreável. A correspondência estrutural da migração DAO→serviço exige confirmação.",
+      "review_status": "pending",
+      "contract_before": "Busca de snacks: snackSearch(kw,size,page,cat,sortName); DAO ordena por sortName (10 ramos); paginação sobre searchResults; modelo expõe category/sortName; página tem validateForm(); sem modal de alergia; sem parâmetro HTTP selectedAllergies.",
+      "contract_after": "Busca com selectedAllergies (novo request param); sort migrado do DAO para SnackServiceImpl; filtro por convertAllergy(...) gera allergyConvertedResult (paginação sobre ela); regressão potencial: selectedAllergies == null → resultado vazio; loop de filtro sem break duplica DTOs; modelo sem category/sortName; página com modal de alergia (20 checkboxes), botão checkingAllergies, handlers jQuery; validateForm renomeada e chama form.submit() antes de validar categoria (dupla-submissão/bypass do alert); CSS novo (.allergy-modal-box, .allergy-check-box, .allergy-check-btn).",
+      "functional_equivalence": "different",
+      "commit_class": "mixed",
+      "evidence_hunks": "F02-H001, F02-H002, F08-H001, F10-H004, F05-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C006",
+      "link_id": "L006",
+      "pair_id": "4d65a7f9469ac20e553e",
+      "conversation_id": "devgpt_b44935b7-e419-4dc1-b036-3b23abbbc399",
+      "repo_name": "kevinveenbirkenbach/cli-gnome-extension-manager",
+      "commit_sha": "7857bb099bea47fe1244cd95ed2cdbdc7ffe4755",
+      "parent_sha": "46e8a481cacfd6601546e14afb8c9f996518bc5c",
+      "repo_language": "Shell",
+      "commit_message": "Optimized with https://chat.openai.com/share/b44935b7-e419-4dc1-b036-3b23abbbc399",
+      "commit_at": "2023-06-20T20:33:03.000+02:00",
+      "artifact_url": "https://github.com/kevinveenbirkenbach/cli-gnome-extension-manager/commit/7857bb099bea47fe1244cd95ed2cdbdc7ffe4755",
+      "conversation_url": "https://chat.openai.com/share/b44935b7-e419-4dc1-b036-3b23abbbc399",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-06-20",
+      "commit_day_utc": "2023-06-20",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "change",
+          "update"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "change",
+        "update"
+      ],
+      "lexical_terms": [
+        "add",
+        "change",
+        "update"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Melhorar as mensagens de execução do gerenciador de extensões GNOME.",
+      "S_llm": "Adiciona mensagens e títulos de seção e ajusta formatação e erros de escrita.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1/A1 e F01-H001. O veredito cego registra efeitos observáveis em stdout e no fluxo.",
+      "review_status": "pending",
+      "contract_before": "gnome-extensions enable preso dentro de if -z path; concatena \"$extension_folder\"\"Makefile\" sem barra; sem banner/echo final.",
+      "contract_after": "Executa gnome-extensions enable fora do if -z; corrige barra em \"$extension_folder/Makefile\"; altera mensagens stdout e reformata estilo.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C007",
+      "link_id": "L007",
+      "pair_id": "aa378b0be165048ed552",
+      "conversation_id": "devgpt_3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+      "repo_name": "scottatron/scottatron.com",
+      "commit_sha": "bad52048da3ffe7b7f9ab64573491da1743b1738",
+      "parent_sha": "4ba7f6f51ec1b49a622bab9742cab1700ded7355",
+      "repo_language": "CSS",
+      "commit_message": "Make latest PDF available at /CV.pdf\n\nThanks Chet: https://chat.openai.com/share/3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+      "commit_at": "2023-07-12T12:05:44.000Z",
+      "artifact_url": "https://github.com/scottatron/scottatron.com/commit/bad52048da3ffe7b7f9ab64573491da1743b1738",
+      "conversation_url": "https://chat.openai.com/share/3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-07-12",
+      "commit_day_utc": "2023-07-12",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {},
+      "generic_contrast_matches": [],
+      "lexical_terms": [],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Servir a versão mais recente do PDF pelo endereço /CV.pdf.",
+      "S_llm": "Sugere JSON com URL do release, GitHub Actions, função Netlify e redirect.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1/A1 e F01-H001/F02-H001/F03-H001 mostram correspondência funcional.",
+      "review_status": "pending",
+      "contract_before": "Sem workflow de release para PDF, sem funcao serverless Netlify redirect e sem regra de redirecionamento /CV.pdf.",
+      "contract_after": "Adiciona workflow GitHub Actions gravando URL da release em pdf-url.json, handler Netlify 302 e redirect /CV.pdf em netlify.toml.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001, F02-H001, F03-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C008",
+      "link_id": "L008",
+      "pair_id": "7932bdf7343bea5ff949",
+      "conversation_id": "devgpt_eb107b81-4e26-48fc-a4fb-d2c1e315bae1",
+      "repo_name": "hoshotakamoto/banzukesurfing",
+      "commit_sha": "05063a936341a3c3de35d2e53dbe8bd2827b5f6d",
+      "parent_sha": "0d61a28c97dc8fe17d758871f8c7d92ccf637909",
+      "repo_language": "HTML",
+      "commit_message": "Unit Test Setup: jest (#3)\n\nhttps://chat.openai.com/share/eb107b81-4e26-48fc-a4fb-d2c1e315bae1\r\n\r\nI have these files (below) but I can't run the unit test. Set up the\r\nfiles I need to run the unit test.\r\n\r\n```\r\nindex.html\r\n<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <title>Banzuke Surfing Game</title>\r\n    <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js\"></script>\r\n    <!-- Link to the external CSS file -->\r\n    <!-- Uncomment this if you have styles to include -->\r\n    <!-- <link rel=\"stylesheet\" href=\"styles.css\"> -->\r\n</head>\r\n<body>\r\n    <h1>Welcome to Banzuke Surfing Game!</h1>\r\n    <p>Select your Rikishi and start playing!</p>\r\n    <select id=\"rikishi\">\r\n        <option value=\"1\">Rikishi 1</option>\r\n        <option value=\"2\">Rikishi 2</option>\r\n        <!-- more options here -->\r\n    </select>\r\n    <button onclick=\"startPlaying()\">Start Playing</button>\r\n    <!-- Link to the external JavaScript file -->\r\n    <script src=\"game.js\"></script>\r\n</body>\r\n</html>\r\n\r\ngame.js\r\nfunction startPlaying() {\r\n    var rikishi = $('#rikishi').val();\r\n    // This is where you'd connect to your game logic\r\n    // For example:\r\n    // sendRikishiToServer(rikishi);\r\n    alert(\"You selected: \" + rikishi);\r\n}\r\n\r\ngame.test.js\r\nconst { startPlaying } = require('./game');\r\n\r\ntest('check if startPlaying is defined', () => {\r\n  expect(startPlaying).toBeDefined();\r\n});\r\n```\r\n\r\nChatGPT\r\nTo run unit tests, you can use a testing library like Jest, a JavaScript\r\nTesting Framework. It allows you to create, run and structure tests.\r\n\r\nHere are the steps to set up Jest:\r\n\r\nFirstly, initialize a Node.js project by creating a package.json. You\r\ncan do this by running the command npm init -y in your project root\r\ndirectory. This will automatically create a package.json file with\r\ndefault values.\r\n\r\nThen, you need to install Jest. You can install it using the npm package\r\nmanager with the following command: npm install --save-dev jest.\r\n\r\nYour package.json should then look like this:\r\n\r\n```json\r\n{\r\n  \"name\": \"banzuke-surfing-game\",\r\n  \"version\": \"1.0.0\",\r\n  \"description\": \"\",\r\n  \"main\": \"index.js\",\r\n  \"scripts\": {\r\n    \"test\": \"jest\"\r\n  },\r\n  \"keywords\": [],\r\n  \"author\": \"\",\r\n  \"license\": \"ISC\",\r\n  \"devDependencies\": {\r\n    \"jest\": \"^27.0.6\"\r\n  }\r\n}\r\n```\r\n\r\nNext, update your game.js file to make it module-friendly (so that it\r\ncan be imported in other js files). You can do this by modifying it as\r\nshown below:\r\n\r\n```javascript\r\nfunction startPlaying() {\r\n    var rikishi = $('#rikishi').val();\r\n    alert(\"You selected: \" + rikishi);\r\n}\r\n\r\n// Add this line to make this function accessible in other js files\r\nmodule.exports = { startPlaying };\r\n```\r\n\r\nYour game.test.js file seems fine, it will import the startPlaying\r\nfunction and checks if it's defined.\r\n\r\nFinally, run the test by using the following command: npm run test.\r\n\r\nHowever, since you're using jQuery in the code, you might face issues\r\nwith the Jest environment because it doesn't have access to the DOM. In\r\nthat case, you would need to use something like jsdom (a JavaScript\r\nbased headless browser that can create a realistic testing environment)\r\nand mock the jQuery syntax.\r\n\r\nHere is a simple example of how you could test your startPlaying\r\nfunction:\r\n\r\n```javascript\r\nglobal.$ = jest.fn(() => ({\r\n    val: jest.fn(() => '1')\r\n}));\r\n\r\nconst { startPlaying } = require('./game');\r\n\r\ntest('check if startPlaying is defined and returns expected value', () => {\r\n    const result = startPlaying();\r\n    expect(result).toBe(\"You selected: 1\");\r\n});\r\n```\r\n\r\nThis code creates a mock for jQuery and then calls startPlaying. It then\r\nchecks if the function is working as expected and returns the correct\r\nresult.\r\n\r\nRemember to install jest and jsdom in your project using npm:\r\n\r\n```shell\r\nnpm install --save-dev jest jsdom\r\n```\r\n\r\nPlease note that running a front-end unit test without a browser context\r\ncan be tricky, and the given mock example is a simplification of the\r\nreality. In a more complex scenario, you would probably use tools such\r\nas Jest with additional libraries (like Enzyme or Testing Library) that\r\nhelp handle React components, virtual DOM and many other things to\r\nprovide a more complete testing environment.\r\n\r\n\r\n```\r\nnpm test\r\n\r\n> banzukesurfing@1.0.0 test\r\n> jest\r\n\r\n FAIL  ./game.test.js\r\n  ✕ check if startPlaying is defined and returns expected value\r\n\r\n  ● check if startPlaying is defined and returns expected value\r\n\r\n    ReferenceError: alert is not defined\r\n\r\n      4 |     // For example:\r\n      5 |     // sendRikishiToServer(rikishi);\r\n    > 6 |     alert(\"You selected: \" + rikishi);\r\n        |     ^\r\n      7 | }\r\n      8 |\r\n      9 | module.exports = { startPlaying };\r\n\r\n      at alert (game.js:6:5)\r\n      at Object.startPlaying (game.test.js:8:20)\r\n\r\nTest Suites: 1 failed, 1 total\r\nTests:       1 failed, 1 total\r\nSnapshots:   0 total\r\nTime:        0.189 s\r\nRan all test suites.\r\n\r\n```\r\nChatGPT\r\nThe error \"ReferenceError: alert is not defined\" happens because the\r\nalert function is part of the window object in a browser environment.\r\nWhen running Jest, it uses a Node.js environment, which does not have a\r\nwindow object or any of its methods (like alert).\r\n\r\nIn a test environment, it's best to avoid using these kinds of functions\r\nthat rely on the browser. But if you absolutely need to use something\r\nlike alert, you can mock it out for testing. However, a better approach\r\nmight be to refactor your code to not rely on such methods.\r\n\r\nLet's refactor your code to return the string message instead of\r\nalerting it, which will allow us to test the result.\r\n\r\nHere's your updated game.js:\r\n\r\n```javascript\r\nfunction startPlaying() {\r\n    var rikishi = $('#rikishi').val();\r\n    var message = \"You selected: \" + rikishi;\r\n    return message;\r\n}\r\n\r\nmodule.exports = { startPlaying };\r\n```\r\n\r\nAnd the test file game.test.js would look like this:\r\n\r\n```javascript\r\nglobal.$ = jest.fn(() => ({\r\n    val: jest.fn(() => '1')\r\n}));\r\n\r\nconst { startPlaying } = require('./game');\r\n\r\ntest('check if startPlaying is defined and returns expected value', () => {\r\n    const result = startPlaying();\r\n    expect(result).toBe(\"You selected: 1\");\r\n});\r\n```\r\n\r\nNow when you run npm run test, Jest will call the function startPlaying\r\nand compare the return value with the expected string \"You selected: 1\".\r\n\r\nPlease note that such kind of changes where we change our original code\r\nto accommodate testing are not always the best solution. In real\r\nprojects, you would want to structure your code in a way that makes it\r\neasy to test and avoid functions that are difficult to test like alert.",
+      "commit_at": "2023-07-02T23:47:03.000-07:00",
+      "artifact_url": "https://github.com/hoshotakamoto/banzukesurfing/commit/05063a936341a3c3de35d2e53dbe8bd2827b5f6d",
+      "conversation_url": "https://chat.openai.com/share/eb107b81-4e26-48fc-a4fb-d2c1e315bae1",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-07-03",
+      "commit_day_utc": "2023-07-03",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {},
+      "generic_contrast_matches": [],
+      "lexical_terms": [],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Configurar teste do jogo em Jest e resolver o erro de alert no teste.",
+      "S_llm": "Sugere configuração Jest, export de startPlaying e formas de lidar com alert e DOM no teste.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "yes",
+      "l2_preliminary": "unclear",
+      "l3_preliminary": "unclear",
+      "alignment_evidence": "P1–P2/A1–A2 e F01-H001/F02-H001. A escolha estrutural para tornar startPlaying testável é sugerida nas respostas.",
+      "review_status": "pending",
+      "contract_before": "startPlaying() dispara alert() bloqueante e retorna undefined sem export CommonJS; teste sem mock/retorno e sem package.json.",
+      "contract_after": "Desacopla alert() retornando string e exporta startPlaying para testabilidade; adiciona mock/assercao Jest e package.json.",
+      "functional_equivalence": "different",
+      "commit_class": "mixed",
+      "evidence_hunks": "F01-H001, F02-H001, F03-H001",
+      "uncertainty": "Confiança: média."
+    },
+    {
+      "blind_commit_id": "C009",
+      "link_id": "L009",
+      "pair_id": "cd4cfeaf9fe7465d04be",
+      "conversation_id": "devgpt_f082ae67-9f57-4ae9-a5fc-8352462064ee",
+      "repo_name": "bulatkhu/programmierung-und-programmiersprachen",
+      "commit_sha": "d29fe195b73b947dfad6a8fb18e19e00e40ffe9d",
+      "parent_sha": "61327d7a9ea2d6be4cd31e4bc1109c2d5540c718",
+      "repo_language": "Java",
+      "commit_message": "added a custom task for Composite-Pattern:  MenuStructure https://chat.openai.com/share/f082ae67-9f57-4ae9-a5fc-8352462064ee",
+      "commit_at": "2023-09-18T13:23:30.000+02:00",
+      "artifact_url": "https://github.com/bulatkhu/programmierung-und-programmiersprachen/commit/d29fe195b73b947dfad6a8fb18e19e00e40ffe9d",
+      "conversation_url": "https://chat.openai.com/share/f082ae67-9f57-4ae9-a5fc-8352462064ee",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-09-18",
+      "commit_day_utc": "2023-09-18",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "remove"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "remove"
+      ],
+      "lexical_terms": [
+        "add",
+        "remove"
+      ],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Revisar solução Composite e pedir um novo exercício.",
+      "S_llm": "Valida a solução de árvore de arquivos e propõe um exercício de menu composto.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P2/A1–A2 e F01-H001. O commit cria uma implementação MenuStructure.",
+      "review_status": "pending",
+      "contract_before": "Pacote übung10 sem MenuStructure.java; ausência total de MenuPoint/MenuItem/Menu; nenhuma execução de print de menus.",
+      "contract_after": "Novo arquivo MenuStructure.java com interface MenuPoint, MenuItem (nome, preço, print com formato \" MenuItem: <name> | price: <price>$\"), Menu (composite: add/remove, print recursivo indentado, getPrice soma recursiva). main instancia Menu1 com item1=10, item2=12, item3=14 e Submenu1 com item4=16, e chama menu.print(). Sem validação contra null/preço negativo/ciclo (composite recursivo exposto a StackOverflowError/NullPointerException).",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C010",
+      "link_id": "L010",
+      "pair_id": "19ecdbd2c5486fc81645",
+      "conversation_id": "devgpt_d8e1b2a0-8413-4635-83e3-8ef3f7b65432",
+      "repo_name": "davbaster/python",
+      "commit_sha": "9a6234da8538674c8c3452fa8dbd291653614c2c",
+      "parent_sha": "24a1a774cb12582be351a1927d7394eff64bbac2",
+      "repo_language": "Python",
+      "commit_message": "reunificador trabajos cotidianos maribel\n\nreunificador trabajos cotidianos maribel\r\nhttps://chat.openai.com/share/d8e1b2a0-8413-4635-83e3-8ef3f7b65432",
+      "commit_at": "2023-07-01T16:14:36.000-06:00",
+      "artifact_url": "https://github.com/davbaster/python/commit/9a6234da8538674c8c3452fa8dbd291653614c2c",
+      "conversation_url": "https://chat.openai.com/share/d8e1b2a0-8413-4635-83e3-8ef3f7b65432",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-07-01",
+      "commit_day_utc": "2023-07-01",
+      "temporal_relation": "same_utc_day",
+      "stratum": "B",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "operations": [
+          "extract",
+          "move",
+          "rename"
+        ],
+        "generic_contrast": [
+          "add",
+          "change",
+          "create",
+          "modify"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "change",
+        "create",
+        "modify"
+      ],
+      "lexical_terms": [
+        "extract",
+        "move",
+        "rename",
+        "add",
+        "change",
+        "create",
+        "modify"
+      ],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Criar consolidação Excel em Python, incluindo totais e dados das abas Dashboard.",
+      "S_llm": "Propõe leitura de XLSM via pandas/openpyxl, extração de intervalos e geração de uma planilha consolidada com totais.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1 e turnos seguintes, F01-H001. A implementação é funcional. O termo lexical não determina intenção estrutural.",
+      "review_status": "pending",
+      "contract_before": "Repositório sem script de consolidação; nenhum trabajo_cotidiano_semestral.xlsx produzido; comandos virtualenv/pip install apenas em comentários.",
+      "contract_after": "Script top-level Python (deps: pandas, openpyxl, numpy): percorre *.xlsm no cwd, soma C3 de cada sheet cujo nome contenha dashboard (total_puntos), extrai iloc[7:37, 2] por arquivo em colunas do DataFrame, insere 'Total'=sum(axis=1), adiciona 'Estudiantes' de iloc[7:37, 1] do arquivo mais recente, grava trabajo_cotidiano_semestral.xlsx, multiplica total_puntos×3, escreve C35=\"Total Puntos:\" e D35=total_puntos, reabre e adiciona 'Nota'=Total*(100/total_puntos), 'Porcentaje'=Nota*0.6, arredonda Nota (floor se %1<0.5, senão ceil, depois round(_,2)), renomeia Total→Puntos Obtenidos. Fragilidades: ZeroDivisionError quando total_puntos=0; KeyError/DF vazio sem .xlsm; Estudiantes desalinhado se o arquivo mais recente divergir em contagem de linhas; duas sheets dashboard no mesmo arquivo sobrescrevem a coluna file; execução no import (sem main).",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C011",
+      "link_id": "L011",
+      "pair_id": "4ad7906f848b5440fec6",
+      "conversation_id": "devgpt_76af53fb-7cc5-4f5c-acd5-7fd1c2ad26cf",
+      "repo_name": "dantebarbieri/pi-picture-frame",
+      "commit_sha": "76c47680ab30cea7b3192dfe9bd416c8fcd4b537",
+      "parent_sha": "234112a38dbd004a63eb902f6d67e4da9ec9367c",
+      "repo_language": "Shell",
+      "commit_message": "Add code from ChatGPT\n\nhttps://chat.openai.com/share/76af53fb-7cc5-4f5c-acd5-7fd1c2ad26cf",
+      "commit_at": "2023-07-10T21:56:33.000-05:00",
+      "artifact_url": "https://github.com/dantebarbieri/pi-picture-frame/commit/76c47680ab30cea7b3192dfe9bd416c8fcd4b537",
+      "conversation_url": "https://chat.openai.com/share/76af53fb-7cc5-4f5c-acd5-7fd1c2ad26cf",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-07-11",
+      "commit_day_utc": "2023-07-11",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "change",
+          "create",
+          "improve",
+          "update",
+          "remove",
+          "replace"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "change",
+        "create",
+        "improve",
+        "update",
+        "remove",
+        "replace"
+      ],
+      "lexical_terms": [
+        "add",
+        "change",
+        "create",
+        "improve",
+        "update",
+        "remove",
+        "replace"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Construir slideshow feh com ordenação por captura, recarga, tags e recuperação.",
+      "S_llm": "Sugere feh, leitura de EXIF, symlinks e serviço systemd para reiniciar o slideshow.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1 e turnos seguintes, F02-H001/F03-H001/F05-H001. L1 segue a classificação cega do conjunto.",
+      "review_status": "pending",
+      "contract_before": "download-images.sh recebe ALBUM_ID/NAME posicionais; run.sh apenas lista albuns e retorna; sem slideshow feh, filtro EXIF ou servico systemd.",
+      "contract_after": "Adiciona display-images.sh (feh), slideshow.service e filtro EXIF/symlinks; reestrutura download-images/setup via source e SCRIPT_DIR; run.sh faz exec continuo.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F02-H001, F03-H001, F03-H003, F05-H001, F07-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C012",
+      "link_id": "L012",
+      "pair_id": "9cc66782092fa3481738",
+      "conversation_id": "devgpt_3339cc3b-7975-478e-a469-db7d3b2eb4e1",
+      "repo_name": "ymerkos/awtsfaria",
+      "commit_sha": "d5b67701461c9c31c09913dcba34067d969b709b",
+      "parent_sha": "641b496fef4540317ba9e4ccf8102642234f9df1",
+      "repo_language": "CSS",
+      "commit_message": "BH tried more trial and error to get the mouth object to be parented to the reference plane, still no success but will try more soon iyh. ChatGPT link that helped me with it so far https://chat.openai.com/share/3339cc3b-7975-478e-a469-db7d3b2eb4e1",
+      "commit_at": "2023-09-12T01:15:51.000-04:00",
+      "artifact_url": "https://github.com/ymerkos/awtsfaria/commit/d5b67701461c9c31c09913dcba34067d969b709b",
+      "conversation_url": "https://chat.openai.com/share/3339cc3b-7975-478e-a469-db7d3b2eb4e1",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-09-12",
+      "commit_day_utc": "2023-09-12",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "create",
+          "update",
+          "remove"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "create",
+        "update",
+        "remove"
+      ],
+      "lexical_terms": [
+        "add",
+        "create",
+        "update",
+        "remove"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Corrigir posicionamento e parentesco de um objeto da boca em Three.js.",
+      "S_llm": "Explica posições locais e globais, transformações de coordenadas e hierarquia Object3D.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1/A1 e F01-H001/F01-H002. A questão trata de comportamento da cena.",
+      "review_status": "pending",
+      "contract_before": "initializeMouth(refPlane) construía THREE.Path + THREE.Line (material vermelho) chamado mouth, posicionava em world position de refPlane, adicionava a refPlane.parent, guardava this.mouth e retornava mouth. updateMouth(mouth, refPlane) sincronizava transform do mouth com refPlane.",
+      "contract_after": "initializeMouth(refPlane) comenta o ramo antigo (path/Line) e cria mouth como THREE.Mesh(BoxGeometry(1,1,1), MeshBasicMaterial yellow) em (0,0,0) filho de refPlane; chama refPlane.removeFromParent() (sem re-add efetivo — originalParent.add(referencePlane) comentado); guarda this.mouth, retorna mouth. updateMouth tem return; inicial → no-op. Bloco grande de experimentos mortos (worldScale, BoxHelper, console.log) permanece como comentário.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001, F01-H002",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C013",
+      "link_id": "L013",
+      "pair_id": "2190e1607986c204b104",
+      "conversation_id": "devgpt_69616b53-6a75-478f-8985-09ea3fec73b0",
+      "repo_name": "SupraSensum/TOP-project-etch-a-sketch",
+      "commit_sha": "b07d341d598e763357a965c4c579894665855267",
+      "parent_sha": "bd8b0893605440544c06ca1023c5c80968c9063a",
+      "repo_language": "CSS",
+      "commit_message": "Improve flexBasis calculation\n- Thanks to almighty chatGPT's recommendation:\n   https://chat.openai.com/share/69616b53-6a75-478f-8985-09ea3fec73b0",
+      "commit_at": "2023-08-20T19:21:15.000Z",
+      "artifact_url": "https://github.com/SupraSensum/TOP-project-etch-a-sketch/commit/b07d341d598e763357a965c4c579894665855267",
+      "conversation_url": "https://chat.openai.com/share/69616b53-6a75-478f-8985-09ea3fec73b0",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-08-20",
+      "commit_day_utc": "2023-08-20",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "change",
+          "create"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "change",
+        "create"
+      ],
+      "lexical_terms": [
+        "add",
+        "change",
+        "create"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Corrigir quebra de linha da grade flex no Etch-a-Sketch.",
+      "S_llm": "Propõe calcular flexBasis com calc(100% / squareSideSize) em drawGrid.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1/A1 e F01-H001 mostram correspondência funcional de fórmula e alvo.",
+      "review_status": "pending",
+      "contract_before": "Cada single-square-div recebia flexBasis = ((theGridItself.clientWidth - 1) / squareSideSize) + 'px'. Layout em pixels congelados no momento da criação; leitura de clientWidth (reflow síncrono) por célula; -1px compensava arredondamento/borda.",
+      "contract_after": "Cada single-square-div recebe flexBasis = calc(100% / squareSideSize). Layout percentual relativo ao flex container, reavaliado automaticamente em resize; não lê clientWidth; sem o ajuste -1px; em container oculto (clientWidth=0) evita flexBasis negativo.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C014",
+      "link_id": "L014",
+      "pair_id": "2d4db9332668226a81a4",
+      "conversation_id": "devgpt_e236eff3-204d-40de-aa05-0e3612781ca8",
+      "repo_name": "Atulaya123/reddit-next13-prisma-sql",
+      "commit_sha": "78c5256c170e22394f28c3425e6ff7c6cc0c81aa",
+      "parent_sha": "fcfdeea253dbefed17b931aac9ea69055a3b034f",
+      "repo_language": "CSS",
+      "commit_message": "Update layout.tsx\n\nhttps://chat.openai.com/share/e236eff3-204d-40de-aa05-0e3612781ca8\n\nupdated fonts\nadded some styling to children and body tag\nused cn utility function which is smart enough to help combine tailwind together\ne.g.  if we pass my-2 mx-2 ->it combines them into m-2",
+      "commit_at": "2023-06-16T12:37:04.000+05:30",
+      "artifact_url": "https://github.com/Atulaya123/reddit-next13-prisma-sql/commit/78c5256c170e22394f28c3425e6ff7c6cc0c81aa",
+      "conversation_url": "https://chat.openai.com/share/e236eff3-204d-40de-aa05-0e3612781ca8",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-06-16",
+      "commit_day_utc": "2023-06-16",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {},
+      "generic_contrast_matches": [],
+      "lexical_terms": [],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Entender cn do Tailwind e sua aplicação no layout Next.js.",
+      "S_llm": "Explica composição condicional de classes e seu uso com estilos globais e fonte Inter.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P2/A1–A2 e F01-H001. O diff muda a apresentação.",
+      "review_status": "pending",
+      "contract_before": "RootLayout renderizava <html lang='en'> sem className, <body> sem className e {children} como filho direto do body. Sem Inter/cn; sem wrapper div; sem Navbar.",
+      "contract_after": "html ganha className = cn('bg-white text-slate-900 antialiased light', inter.className) (fundo/texto/antialias + fonte Inter); body ganha min-h-screen pt-2 bg-slate-50 antialiased; {children} é envolvido em <div className='container' ...>; {/* <Navbar/> */} comentado.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C015",
+      "link_id": "L015",
+      "pair_id": "40c6a4100a9a2a723ae7",
+      "conversation_id": "devgpt_e42b5476-6ec0-4ac8-8738-263858150ec4",
+      "repo_name": "lightward/mechanic-tasks",
+      "commit_sha": "8ebb8ade904fd47adf432cecfd9f0055593c5468",
+      "parent_sha": "f5f8346d10d656929f69c7424005f0449c05d3e1",
+      "repo_language": "JavaScript",
+      "commit_message": " new task based on task request (#282)\n\nhttps://mechanic.canny.io/task-requests/p/make-the-incoming-orders-automaticly-ready-for-pick-up\r\n\r\nThis task was written with the assistance of ChatGPT check out the conversation here - https://chat.openai.com/share/e42b5476-6ec0-4ac8-8738-263858150ec4",
+      "commit_at": "2023-09-25T21:46:24.000-05:00",
+      "artifact_url": "https://github.com/lightward/mechanic-tasks/commit/8ebb8ade904fd47adf432cecfd9f0055593c5468",
+      "conversation_url": "https://chat.openai.com/share/e42b5476-6ec0-4ac8-8738-263858150ec4",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-09-26",
+      "commit_day_utc": "2023-09-26",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "change",
+          "create",
+          "modify"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "change",
+        "create",
+        "modify"
+      ],
+      "lexical_terms": [
+        "add",
+        "change",
+        "create",
+        "modify"
+      ],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Criar task Shopify para tornar pedidos aptos à retirada, reaproveitando lógica das tasks existentes.",
+      "S_llm": "Sugere task Mechanic com mutation de retirada, tratamento de múltiplas ordens e export Liquid/JSON com opções e preview.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "yes",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P5 e F03-H001/F04-H001. Reaproveitar código para uma funcionalidade nova não especifica mudança estrutural de código existente. L1 conserva mixed.",
+      "review_status": "pending",
+      "contract_before": "Task automatically-mark-new-orders-as-ready-for-pickup inexistente; nenhuma subscription shopify/orders/create ou mutation GraphQL registrada.",
+      "contract_after": "Adiciona task Liquid/JSON que escuta shopify/orders/create, filtra pickup_locations e dispara mutation fulfillmentOrderLineItemsPreparedForPickup + README.",
+      "functional_equivalence": "different",
+      "commit_class": "mixed",
+      "evidence_hunks": "F03-H001, F04-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C016",
+      "link_id": "L016",
+      "pair_id": "527f4acaa892cd489817",
+      "conversation_id": "devgpt_60d42ff4-c1ac-4232-893a-415c2b6d7320",
+      "repo_name": "zzzeek/sqlalchemy",
+      "commit_sha": "0df9759b73cb20818a35bd182697fac36dda3484",
+      "parent_sha": "5b60145d31f3332fc843698461e058ebbafab38c",
+      "repo_language": "Cython",
+      "commit_message": "Revise / rewrite sentences that use the phrase \"referred towards\"\n\nComments by Mike <mike_mp@zzzcomputing.com>:\n\n\"Referred towards\" is not correct English and can be replaced directly\nwith \"referred to\".  However, this then introduces a dangling\npreposition to sentences which I don't think is appropriate for this\nstyle of writing.  So instead, use phrases like \"known as\",\n\"references\", \"to which X refers\".\n\nTo help me identify dangling prepositions I made use of ChatGPT,\nhere's the log of how that transpired:\nhttps://chat.openai.com/share/60d42ff4-c1ac-4232-893a-415c2b6d7320\n\nCo-authored-by: Mike Bayer <mike_mp@zzzcomputing.com>\nCloses: #10210\nPull-request: https://github.com/sqlalchemy/sqlalchemy/pull/10210\nPull-request-sha: 5d30e79c14fe78996d332fefd4bae36d76626ff4\n\nChange-Id: Ib6a98e5be441f5b25d3929a2efb7d873bcfef98e",
+      "commit_at": "2023-09-20T18:18:29.000-04:00",
+      "artifact_url": "https://github.com/zzzeek/sqlalchemy/commit/0df9759b73cb20818a35bd182697fac36dda3484",
+      "conversation_url": "https://chat.openai.com/share/60d42ff4-c1ac-4232-893a-415c2b6d7320",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-09-20",
+      "commit_day_utc": "2023-09-20",
+      "temporal_relation": "same_utc_day",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "fix",
+          "improve",
+          "remove",
+          "replace"
+        ]
+      },
+      "generic_contrast_matches": [
+        "fix",
+        "improve",
+        "remove",
+        "replace"
+      ],
+      "lexical_terms": [
+        "fix",
+        "improve",
+        "remove",
+        "replace"
+      ],
+      "status_detector": "repository_language_outside_requested_scope",
+      "I_dev_summary": "Corrigir redação de ocorrências de referred towards no SQLAlchemy.",
+      "S_llm": "Sugere patch e substituições contextuais por referred to ou referenced.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P5 e F32-H002/F01-H001. Há alteração observável no texto do warning do runtime.",
+      "review_status": "pending",
+      "contract_before": "Docs/docstrings e template de warning runtime (F32-H002) usam a expressao \"referred towards\".",
+      "contract_after": "Substitui \"referred towards\" por \"referred to\"/\"referenced\" em 58 hunks de docs e na mensagem do warning emitido em runtime (F32-H002).",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F32-H002, F01-H001, F06-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C017",
+      "link_id": "L017",
+      "pair_id": "c43199c1041d49e8fc3c",
+      "conversation_id": "devgpt_3c1a2dc4-3a2c-4714-ac0d-06f293ca1eba",
+      "repo_name": "VoxturTijmen/Experimental",
+      "commit_sha": "fe3695b802f6864eb881a80bd0d2c441e03e03c2",
+      "parent_sha": "f33036f4f0d7b411cf33f45909aed6cf909f2a00",
+      "repo_language": "Python",
+      "commit_message": "testing multiple consumers op zelfde topic\n\nno success D:\ncode van https://chat.openai.com/share/3c1a2dc4-3a2c-4714-ac0d-06f293ca1eba",
+      "commit_at": "2023-10-07T00:39:50.000+02:00",
+      "artifact_url": "https://github.com/VoxturTijmen/Experimental/commit/fe3695b802f6864eb881a80bd0d2c441e03e03c2",
+      "conversation_url": "https://chat.openai.com/share/3c1a2dc4-3a2c-4714-ac0d-06f293ca1eba",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-10-06",
+      "commit_day_utc": "2023-10-06",
+      "temporal_relation": "same_utc_day",
+      "stratum": "B",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "operations": [
+          "extract"
+        ],
+        "generic_contrast": [
+          "create",
+          "update"
+        ]
+      },
+      "generic_contrast_matches": [
+        "create",
+        "update"
+      ],
+      "lexical_terms": [
+        "extract",
+        "create",
+        "update"
+      ],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Distribuir mensagens entre consumidores Kafka e diagnosticar concentração da carga.",
+      "S_llm": "Sugere group.id, argumento --group-id e diagnóstico de partições e do endereço do broker.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P6 e F01-H002/F01-H003. A opção é observável no diff. O sucesso do balanceamento fica aberto.",
+      "review_status": "pending",
+      "contract_before": "Consumer Kafka unico sem flag --group-id e sem delay de iteracao; ausencia de producer e consumer dedicados a purchases_copy.",
+      "contract_after": "Adiciona --group-id e time.sleep(0.5) ao consumer original; cria novos scripts consumer e producer publicando/lendo em purchases_copy.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H002, F01-H003, F02-H001, F03-H001",
+      "uncertainty": "Confiança: alta."
+    },
+    {
+      "blind_commit_id": "C018",
+      "link_id": "L018",
+      "pair_id": "ee60e276103fb1f03886",
+      "conversation_id": "devgpt_4fe883a7-5b0f-46a5-a168-3e21a61e6521",
+      "repo_name": "saimonmoore/jira-tools",
+      "commit_sha": "ffec0407958db40eb6eb013b0864d783406da7ba",
+      "parent_sha": "3ebdc6f5b17f40a4c2faf56c9386f4e690d0d394",
+      "repo_language": "JavaScript",
+      "commit_message": "Adding script that generate the code for me\n\nhttps://chat.openai.com/share/4fe883a7-5b0f-46a5-a168-3e21a61e6521",
+      "commit_at": "2023-06-20T17:29:44.000+02:00",
+      "artifact_url": "https://github.com/saimonmoore/jira-tools/commit/ffec0407958db40eb6eb013b0864d783406da7ba",
+      "conversation_url": "https://chat.openai.com/share/4fe883a7-5b0f-46a5-a168-3e21a61e6521",
+      "linkage_type": "explicit_artifact_reference_in_dataset",
+      "linkage_evidence": "DevGPT ChatgptSharing nested in GitHub Commit source record",
+      "conversation_day_utc": "2023-06-16",
+      "commit_day_utc": "2023-06-20",
+      "temporal_relation": "strict_precedence",
+      "stratum": "C",
+      "baseline_matches": [],
+      "candidate_family_matches": {
+        "generic_contrast": [
+          "add",
+          "create",
+          "update"
+        ]
+      },
+      "generic_contrast_matches": [
+        "add",
+        "create",
+        "update"
+      ],
+      "lexical_terms": [
+        "add",
+        "create",
+        "update"
+      ],
+      "status_detector": "binary_unavailable",
+      "I_dev_summary": "Gerar pacote Node.js em arquitetura limpa via script Bash para criar issues Jira a partir de CSV.",
+      "S_llm": "Propõe camadas de gateway, caso de uso e interface, com CSV, configuração e campos da API Jira.",
+      "intent_preliminary": "no",
+      "l1_preliminary": "no",
+      "l2_preliminary": "no",
+      "l3_preliminary": "no",
+      "alignment_evidence": "P1–P7 e F01-H001. O alvo é código novo, apesar da organização em camadas.",
+      "review_status": "pending",
+      "contract_before": "Script gerador inexistente no repositório.",
+      "contract_after": "Adiciona script Bash que provisiona projeto Node.js em camadas (gateway/usecase/controller) para criar issues no Jira via CSV.",
+      "functional_equivalence": "different",
+      "commit_class": "behavioral",
+      "evidence_hunks": "F01-H001",
+      "uncertainty": "Confiança: alta."
+    }
+  ]
+}
