@@ -1,97 +1,181 @@
 from __future__ import annotations
 
 import json
+import re
+from collections import Counter
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from .io_utils import read_csv, write_csv, write_json
+from .io_utils import read_csv, sha256_file, write_csv, write_json
+from .stepwise import REPO, draw, export_passages, parse_hunks, repository_order, valid_sha
+
+MONTHS = "january february march april may june july august september october november december".split()
 
 
-def prepare_p2(project_root: Path) -> dict[str, Any]:
-    pairs_path = project_root / "data" / "derived" / "p2_commit_pairs.csv"
-    if not pairs_path.exists():
-        raise FileNotFoundError("Execute build-population antes de prepare-p2.")
-    pairs = read_csv(pairs_path)
-    # Passagem A é verdadeiramente cega: não inclui prompt, resposta, mensagem do commit,
-    # URL, SHA ou nome do repositório. O coordenador prepara pacotes de código com case_id.
-    blind_fields = [
-        "case_id", "code_bundle_id", "local_case_path",
-        "Spec_before_L0", "Spec_before_L1", "Spec_before_L2", "Spec_before_L3",
-        "Spec_after_L0", "Spec_after_L1", "Spec_after_L2", "Spec_after_L3",
-        "responsibility_changes", "structural_events", "test_status", "uncertainty",
-        "evidence_refs", "assessor_notes"
-    ]
-    compare_fields = [
-        "case_id", "conversation_id", "repo_name", "repo_language", "commit_sha", "parent_sha",
-        "commit_at", "artifact_url", "commit_message", "date_of_conversation", "linkage_evidence",
-        "linkage_type", "temporal_order_valid", "temporal_order_unknown", "developer_prompts_text",
-        "assistant_answers_text", "D_goal", "D_operation", "D_target", "D_constraints",
-        "S_operation", "S_target", "S_rationale", "D_to_S", "S_to_C", "D_to_C",
-        "additional_change_class", "adjudication_status", "Spec_before_L0", "Spec_before_L1",
-        "Spec_before_L2", "Spec_before_L3", "Spec_after_L0", "Spec_after_L1", "Spec_after_L2",
-        "Spec_after_L3", "responsibility_changes", "structural_events", "test_status",
-        "uncertainty", "evidence_refs", "assessor_notes"
-    ]
-    blind_rows = []
-    compare_rows = []
-    unblinding_rows = []
-    for idx, row in enumerate(pairs, 1):
-        conv_date = row.get("date_of_conversation", "")
-        commit_date = row.get("commit_at", "")
-        temporal_valid = bool(conv_date and commit_date and conv_date <= commit_date)
-        temporal_unknown = not (conv_date and commit_date)
-        case_id = f"CASE_{idx:05d}"
-        blind_rows.append({"case_id": case_id, "code_bundle_id": case_id, "local_case_path": ""})
-        base = {
-            "case_id": case_id,
-            "conversation_id": row.get("conversation_id", ""),
-            "repo_name": row.get("repo_name", ""),
-            "repo_language": row.get("repo_language", ""),
-            "commit_sha": row.get("commit_sha", ""),
-            "parent_sha": "",
-            "commit_at": commit_date,
-            "artifact_url": row.get("artifact_url", ""),
-            "commit_message": row.get("commit_message", ""),
-            "date_of_conversation": conv_date,
-            "linkage_evidence": row.get("linkage_evidence", ""),
-            "linkage_type": row.get("linkage_type", ""),
-            "temporal_order_valid": temporal_valid,
-            "temporal_order_unknown": temporal_unknown,
-            "developer_prompts_text": row.get("developer_prompts_text", ""),
-            "assistant_answers_text": row.get("assistant_answers_text", ""),
-        }
-        compare_rows.append(base)
-        unblinding_rows.append({
-            "case_id": case_id,
-            "conversation_id": row.get("conversation_id", ""),
-            "repo_name": row.get("repo_name", ""),
-            "repo_language": row.get("repo_language", ""),
-            "commit_sha": row.get("commit_sha", ""),
-            "parent_sha": "",
-            "commit_at": commit_date,
-            "artifact_url": row.get("artifact_url", ""),
-            "commit_message": row.get("commit_message", ""),
-            "date_of_conversation": conv_date,
-            "linkage_evidence": row.get("linkage_evidence", ""),
-            "temporal_order_valid": temporal_valid,
-            "temporal_order_unknown": temporal_unknown,
-        })
-    out = project_root / "data" / "annotations"
-    out.mkdir(parents=True, exist_ok=True)
-    write_csv(out / "stepwise_blind_p2.csv", blind_rows, blind_fields)
-    write_csv(out / "stepwise_compare_p2.csv", compare_rows, compare_fields)
-    write_csv(out / "p2_unblinding_key.csv", unblinding_rows)
-    summary = {
-        "pairs": len(pairs),
-        "temporal_order_valid": sum(1 for r in compare_rows if r["temporal_order_valid"]),
-        "temporal_order_unknown": sum(1 for r in compare_rows if r["temporal_order_unknown"]),
-        "temporal_order_invalid": sum(1 for r in compare_rows if not r["temporal_order_valid"] and not r["temporal_order_unknown"]),
-        "note": "P2 pairs are extracted from explicit DevGPT commit source records; documentary linkage is not proof of causal use. P2 is not filtered by the lexical baseline.",
-        "blinding": "stepwise_blind_p2.csv omits conversation and commit metadata; keep p2_unblinding_key.csv and stepwise_compare_p2.csv under coordinator control until Pass A is frozen.",
+def utc_day(value: str | None) -> date | None:
+    """English date-only labels are calendar days by convention, never instants.
+    DevGPT sometimes prefixes the date with a display name and a bullet.
+    """
+    value = (value or "").rsplit("•", 1)[-1].strip()
+    match = re.fullmatch(r"([a-zA-Z]+)\s+(\d{1,2}),\s*(\d{4})", value)
+    try:
+        if match:
+            month, day, year = match.groups()
+            return date(int(year), MONTHS.index(month.lower()) + 1, int(day))
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+            return date.fromisoformat(value)
+        stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return stamp.astimezone(timezone.utc).date() if stamp.tzinfo else None
+    except (ValueError, OverflowError):
+        return None
+
+
+def timing(row):
+    conv = utc_day(row.get("date_of_conversation") or row.get("DateOfConversation"))
+    commit = utc_day(row.get("commit_at") or row.get("CommitAt"))
+    source = "commit_at"
+    if not commit:
+        commit = utc_day(row.get("author_at") or row.get("AuthorAt"))
+        source = "author_at"
+    known = bool(conv and commit)
+    return {
+        "conversation_day_utc": str(conv) if conv else "",
+        "commit_day_utc": str(commit) if commit else "",
+        "date_source": source if commit else "unknown",
+        "temporal_order_valid": known and conv <= commit,
+        "same_utc_day": known and conv == commit,
+        "temporal_order_unknown": not known,
+        "temporal_order_invalid": known and conv > commit,
     }
-    write_json(project_root / "data" / "derived" / "p2_summary.json", summary)
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
-    print("Fichas exportadas. A Passagem A não contém conversa nem mensagem de commit; o coordenador deve preparar pacotes de código pseudonimizados.")
+
+
+def _lineage(row, parents):
+    sha = row.get("commit_sha", "").lower()
+    row["commit_sha"] = sha
+    supplied = (row.get("parent_sha") or "").lower()
+    lineage = parents.get(sha, [supplied] if supplied else None)
+    if not valid_sha(sha):
+        return "invalid_sha"
+    if lineage is None:
+        return "unverified"
+    if not lineage:
+        return "root"
+    if len(lineage) != 1:
+        return "merge"
+    parent = lineage[0].lower()
+    if not valid_sha(parent) or parent == sha or (supplied and supplied != parent):
+        return "invalid_parent"
+    row["parent_sha"] = parent
+    return "single_parent"
+
+
+def _counts(rows):
+    unique = {}
+    for r in rows:
+        if valid_sha(r["commit_sha"]):
+            unique.setdefault(r["commit_sha"], r)
+    single = [r for r in unique.values() if r["parent_status"] == "single_parent"]
+    return {
+        "pairs": len(rows), "unique_conversations": len({r["conversation_id"] for r in rows}),
+        "repositories": len({r["repo_name"].casefold() for r in rows}),
+        "unique_valid_sha": len(unique), "unique_valid_sha_parent": len(single),
+        "parent_status_by_sha": dict(Counter(r["parent_status"] for r in unique.values())),
+        "pair_languages": dict(Counter(r.get("repo_language") or "unknown" for r in rows)),
+        "single_parent_commit_languages": dict(Counter(r.get("repo_language") or "unknown" for r in single)),
+        **{k: sum(r[k] for r in rows) for k in ("temporal_order_valid", "same_utc_day",
+                                                "temporal_order_unknown", "temporal_order_invalid")},
+    }
+
+
+def prepare_p2(project_root: Path, *, evidence_path: Path | None = None,
+               out_dir: Path | None = None, target: int = 18, seed: int = 20261110) -> dict[str, Any]:
+    """No lexical gate. Same-day links are compatible but cannot establish precedence.
+    Parent and patch coverage are distinct. Never impute unavailable Git objects.
+    """
+    path = project_root / "data/derived/p2_commit_pairs.csv"
+    pairs = read_csv(path)
+    if not pairs:
+        raise ValueError("Nenhum par P2.")
+    source = json.loads(evidence_path.read_text("utf-8")) if evidence_path else {}
+    parents = source.get("parents", {})
+    for i, row in enumerate(pairs, 1):
+        row["case_id"] = f"CASE_{i:05d}"
+        row.update(timing(row))
+        row["parent_status"] = _lineage(row, parents)
+        row.setdefault("parent_sha", "")
+    volume = Counter(r["repo_name"].casefold() for r in pairs)
+    top, n = volume.most_common(1)[0]
+    dominant = top if n > len(pairs) / 2 else None
+    compatible = [r for r in pairs if r["temporal_order_valid"] and r.get("developer_prompts_text", "").strip()
+                  and REPO.fullmatch(r["repo_name"]) and valid_sha(r["commit_sha"])]
+    candidates = [r for r in compatible if r["parent_status"] == "single_parent"]
+    available = {}
+    for row in candidates:
+        repo, sha = row["repo_name"], row["commit_sha"]
+        record = source.get("evidence", {}).get(sha)
+        if record and repo.casefold() == record["repo"].casefold():
+            hunks = parse_hunks(row, record)
+            if hunks:
+                available[repo, sha] = hunks
+    ready = [r for r in candidates if (r["repo_name"], r["commit_sha"]) in available]
+
+    def funnel(group):
+        return {stage: _counts([r for r in subset if (r["repo_name"].casefold() == dominant) == group])
+                for stage, subset in [("all", pairs), ("dated_prompt_sha", compatible),
+                                      ("single_parent", candidates), ("complete_code_patch", ready)]}
+
+    summary = {
+        **_counts(pairs), "pairs_sha256": sha256_file(path),
+        "evidence_sha256": sha256_file(evidence_path) if evidence_path else None,
+        "dominant_repository": next((r["repo_name"] for r in pairs if r["repo_name"].casefold() == dominant), None),
+        "dominant_share": n / len(pairs) if dominant else None,
+        "groups": {"dominant": funnel(True), "others": funnel(False)},
+        "criteria": [
+            "Dominant = strict majority of all pairs. Repository names are clusters, not proof of independence.",
+            "Count SHA once across forks. Language = RepoLanguage, first observation per SHA, not hunk language.",
+            "Require observable prompt, valid repo and SHA, conversation day <= commit day UTC. Same day unresolved.",
+            "Require one distinct 40-hex parent. No missing, root or merge cases in the pilot.",
+            "Patch coverage is partial. Require full textual diff, source code and 1–500 changed lines for manual review.",
+            "Shuffle repositories then SHAs with seed, one per round, skip unavailable cases, cap two per repo.",
+            "No lexical filter. Links do not establish causality. Do not infer prevalence from this pilot.",
+        ],
+        "strictly_earlier_single_parent": _counts([r for r in candidates if not r["same_utc_day"]]),
+    }
+    if not out_dir and not evidence_path:
+        # Historical checkout index. No paths to identifiable worktrees in blind forms.
+        out = project_root / "data/annotations"
+        fields = ["case_id", "conversation_id", "repo_name", "repo_language", "commit_sha", "parent_sha",
+                  "parent_status", "artifact_url", "commit_message", "date_of_conversation", "commit_at",
+                  "author_at", "linkage_evidence", "linkage_type", *timing({})]
+        write_csv(out / "p2_unblinding_key.csv", pairs, fields)
+        write_csv(out / "stepwise_compare_p2.csv", pairs, fields + [
+            "developer_prompts_text", "assistant_answers_text", "I_dev", "S_llm", "L1_goal", "L2_operation", "L3_target"])
+        if not (out / "stepwise_blind_p2.csv").exists():
+            write_csv(out / "stepwise_blind_p2.csv", [], ["case_id", "functional_equivalence", "commit_class"])
+    dest = out_dir or project_root / ("data/manifests/pilotos/p2" if evidence_path else "data/derived")
+    if evidence_path:
+        ranks = {k: i for i, k in enumerate(repository_order(compatible, seed), 1)}
+        audit = []
+        for r in pairs:
+            sha = r["commit_sha"]
+            k = r["repo_name"], sha
+            audit.append({**{f: r.get(f, "") for f in (
+                "pair_id", "conversation_id", "repo_name", "repo_language", "commit_sha", "parent_sha",
+                "parent_status", "conversation_day_utc", "commit_day_utc", "same_utc_day",
+                "temporal_order_valid", "temporal_order_unknown", "temporal_order_invalid")},
+                "draw_rank": ranks.get(k, ""), "usable_code_diff": k in available,
+                "patch_status": source.get("log", {}).get(sha, "not_collected")})
+        if (dest / "passagem_A").exists():
+            raise FileExistsError("Passagem A já existe. Escolha outro destino.")
+        write_csv(dest / "internal/eligibility.csv", audit)
+        write_json(dest / "p2_summary.json", summary)
+        selected = draw(compatible, available, seed, target)
+        summary["pilot"] = {"seed": seed, "target": target,
+                            **export_passages(dest, selected, available, candidates)}
+        summary["pilot"]["by_repository"] = dict(Counter(repo for repo, _ in selected))
+    write_json(dest / "p2_summary.json", summary)
+    print(f"P2: {len(pairs)} pares. Funil em {dest / 'p2_summary.json'}")
     return summary
 
 
@@ -188,13 +272,6 @@ def checkout_p2_case(project_root: Path, case_id: str, clone_root: Path | None =
             if compare_row.get("case_id") == case_id:
                 compare_row["parent_sha"] = parent_sha
         write_csv(compare_path, compare_rows)
-    blind_path = project_root / "data" / "annotations" / "stepwise_blind_p2.csv"
-    if blind_path.exists():
-        blind_rows = read_csv(blind_path)
-        for blind_row in blind_rows:
-            if blind_row.get("case_id") == case_id:
-                blind_row["local_case_path"] = str(case_dir)
-        write_csv(blind_path, blind_rows)
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     return manifest
 

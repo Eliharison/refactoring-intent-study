@@ -6,7 +6,7 @@ pilot:
   B: 40
   C: 30
 labels:
-  refactoring_intent: [explicit, implicit, mixed, no, unclear]
+  refactoring_intent: [explicit, implicit, mixed, "no", unclear]
   intent_specificity: [operation_and_target, operation_only, goal_only, generic_refactor, unspecified]
   intent_author: [developer, assistant, both, none]
   operation_family: [extract, inline, move, rename, split, merge, simplify, restructure, other, unspecified]

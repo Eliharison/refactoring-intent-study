@@ -7,6 +7,7 @@ baseline:
 # Verbos genéricos (fix/change/improve) não entram isoladamente na união principal.
 candidate_families:
   operations:
+    construct: structural_operation
     description: "Operações estruturais nomeadas ou quase nomeadas."
     patterns:
       extract: "\\bextract(?:ing|ed)?\\b"
@@ -18,6 +19,7 @@ candidate_families:
       encapsulate: "\\bencapsulat(?:e|ing|ed|ion)\\b"
       modularize: "\\bmodulariz(?:e|ing|ed|ation)\\b"
   restructuring:
+    construct: structural_operation
     description: "Expressões de reestruturação, decomposição e separação de responsabilidades."
     patterns:
       restructure: "\\brestructur(?:e|ing|ed)\\b"
@@ -27,6 +29,7 @@ candidate_families:
       factor_out: "\\bfactor(?:ing)?\\s+out\\b"
       decouple: "\\bdecoupl(?:e|ing|ed)\\b"
   cleanup_simplification:
+    construct: quality_goal
     description: "Limpeza, simplificação e remoção de duplicação/complexidade."
     patterns:
       cleanup: "\\bclean[ -]?up\\b|\\bcleanup\\b"
@@ -36,6 +39,7 @@ candidate_families:
       improve_readability: "\\bimprov(?:e|ing|ed)\\s+(?:the\\s+)?readabilit\\w*\\b"
       improve_maintainability: "\\bimprov(?:e|ing|ed)\\s+(?:the\\s+)?maintainabilit\\w*\\b"
   generic_contrast:
+    construct: control
     description: "Verbos genéricos. Avaliar como controle de ruído, não incluir no candidato principal."
     include_in_union: false
     patterns:

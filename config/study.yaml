@@ -1,6 +1,6 @@
 project_name: "Do Dito ao Feito"
-protocol_version: "0.1.0"
-codebook_version: "0.1.0"
+protocol_version: "0.2.0"
+codebook_version: "0.2.0"
 conversation_role_for_p1: "Prompt"
 p2_source_type_contains: "commit"
 p2_use_lexical_filter: false

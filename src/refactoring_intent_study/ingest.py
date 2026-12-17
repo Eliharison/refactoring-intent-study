@@ -55,12 +55,32 @@ def _artifact_fields(record: dict[str, Any], source_type: str) -> dict[str, str]
         "repo_language": first_nonempty(record, "RepoLanguage", "Language", "repo_language"),
         "commit_sha": first_nonempty(record, "Sha", "CommitSha", "ObjectSha", "sha"),
         "commit_message": first_nonempty(record, "Message", "CommitMessage", "message"),
-        "commit_at": first_nonempty(record, "CommitAt", "AuthorAt", "CreatedAt", "commit_at"),
+        "commit_at": first_nonempty(record, "CommitAt", "commit_at"),
+        "author_at": first_nonempty(record, "AuthorAt", "author_at"),
+        "parent_sha": first_nonempty(record, "ParentSha", "ParentSHA", "parent_sha"),
         "author": first_nonempty(record, "Author", "author"),
     }
 
 
 def build_population(extracted_dir: Path, project_root: Path, lexicon_path: Path) -> dict[str, Any]:
+    """Unidade P1 no v9 (9 snapshots × 6 JSON), antes de qualquer sorteio.
+
+    Percorrer caminhos ordenados e registros na ordem original. Ignorar URL
+    vazia. Colapsar globalmente por token /share/ (caixa preservada, >=12
+    caracteres alfanuméricos ou hífen), senão pelo prefixo de 24 hex do
+    SHA-256 da URL sem espaços externos nem barras finais. Não deduplicar
+    por texto. Unir proveniências e escolher UMA versão, mesmo se oriunda
+    de outra fonte, pelo máximo lexicográfico de (nº de turnos, caracteres
+    de Prompt + Answer, comprimento do JSON do compartilhamento). Empate
+    mantém a primeira. Answer pode afetar a escolha, nunca o filtro.
+
+    Só então reter no recorte do artigo IDs com alguma fonte commit, issue
+    ou arquivo e Prompt observável. Juntar prompts não vazios em ordem do
+    array, separados por duas quebras de linha. A precede B, C é residual.
+    A ordem de primeira ocorrência alimenta o sorteio. Não se reproduzem
+    aqui as contagens de artefatos 470/69/176 nem exclusões não identificadas.
+    P2 preserva cada tripla (ID, repositório, SHA) explícita, sem filtro P1.
+    """
     with lexicon_path.open("r", encoding="utf-8") as f:
         lexicon = yaml.safe_load(f)
     baseline_re = re.compile(lexicon["baseline"]["pattern"], re.IGNORECASE)
@@ -144,6 +164,10 @@ def build_population(extracted_dir: Path, project_root: Path, lexicon_path: Path
                             "p1_baseline_match": False,
                         }
                         artifact_relations[key] = rel
+                    else:
+                        for field in ("commit_at", "author_at", "parent_sha", "repo_language"):
+                            rel[field] = rel[field] or artifact[field]
+                        rel["date_of_conversation"] = rel["date_of_conversation"] or first_nonempty(sharing, "DateOfConversation")
 
     # Lexical classification at the conversation level, using developer prompts only.
     population_rows = []
@@ -181,6 +205,8 @@ def build_population(extracted_dir: Path, project_root: Path, lexicon_path: Path
             "baseline_matches": baseline_matches,
             "candidate_matches": candidate_matches,
             "candidate_family_matches": dict(family_matches),
+            "candidate_constructs": sorted({lexicon["candidate_families"][f].get("construct", f)
+                                            for f in family_matches if f in include_families}),
             "generic_contrast_matches": generic_matches,
             "baseline_match": baseline,
             "candidate_union_match": candidate_union,

@@ -190,3 +190,9 @@ def first_nonempty(obj: dict[str, Any], *keys: str) -> str:
         if value not in (None, "", [], {}):
             return text_value(value)
     return ""
+
+def frozen_blob(path: Path) -> str:
+    """Recreate the Git object ID of an LF-normalized annotation without a checkout."""
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    header = f"blob {len(data)}\0".encode("ascii")
+    return hashlib.sha1(header + data, usedforsecurity=False).hexdigest()
