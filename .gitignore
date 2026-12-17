@@ -30,11 +30,13 @@ data/raw/
 *.db
 
 # Derivados pesados (reconstruíveis via `refstudy`, exceto manifestos leves)
+data/derived/
 data/derived/*.jsonl
 data/derived/*.csv
 !data/manifests/*.json
 
 # SEGURANÇA METODOLÓGICA: Chave de descegamento e rascunhos privados
+data/annotations/
 data/annotations/p2_unblinding_key.csv
 data/annotations/*_key.csv
 data/annotations/*_gabarito*.csv
@@ -56,3 +58,26 @@ Desktop.ini
 .idea/
 *.swp
 *~
+
+# Arquivo local e execuções independentes
+/Separar/
+/input/
+/runs/
+/outputs/reproducao-*/
+.env
+/.codexignore
+/arvore-limpa*.txt
+# Auxiliares locais e saídas regeneráveis
+/AGENTS.md
+/Makefile
+/data/manifests/pilotos/p1/*.html
+/data/manifests/pilotos/p2/p2_summary.json
+/data/manifests/pilotos/p2/internal/eligibility.csv
+/data/manifests/pilotos/p2/internal/passagem_B.csv
+/data/manifests/pilotos/p2/internal/pilot_key.csv
+/data/manifests/pilotos/p2/passagem_A/*.html
+/data/manifests/pilotos/p2/passagem_A/C*.diff
+/data/manifests/pilotos/p2/passagem_B/*.html
+/paper/figures/fig*.pdf
+/paper/figures/fig*.png
+/paper/suplementar_estratoA/.gitattributes

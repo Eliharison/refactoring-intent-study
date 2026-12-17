@@ -1,0 +1,10 @@
+config/lexicon.yaml text eol=lf
+data/manifests/dataset_download.json text eol=lf
+data/manifests/pilotos/p1/*.csv text eol=lf
+data/manifests/pilotos/p1/sample_p1.csv -text
+data/manifests/pilotos/p1/sampling_design.json text eol=lf
+data/manifests/pilotos/p2/passagem_A/*.csv text eol=lf
+data/manifests/pilotos/p2/passagem_B/consensus_p2.csv text eol=lf
+data/manifests/pilotos/p2/passagem_B/unblinded_pairs_p2.csv -text
+data/manifests/pilotos/p2/internal/github.json -text
+paper/suplementar_estratoA/diffs/*.diff -text -whitespace
