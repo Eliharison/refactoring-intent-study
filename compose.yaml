@@ -1,0 +1,7 @@
+services:
+  reproduce:
+    build: .
+    volumes:
+      - ./runs:/runs
+      - ./input:/input:ro
+    command: ["--runs", "/runs", "--input", "/input", "--motor", "matplotlib"]
