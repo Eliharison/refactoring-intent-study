@@ -1,0 +1,13 @@
+{
+  "dataset": "DevGPT",
+  "version": "v9",
+  "zenodo_record": "10086809",
+  "doi": "10.5281/zenodo.10086809",
+  "file_name": "DevGPT.zip",
+  "size_bytes": 681551967,
+  "md5": "8aef14da58427ddc990d05450d98e4a2",
+  "sha256": "df66fc4859bd8350a2ac5bf5439c01f150ddb05d019f62886f090a0d55d5c0a5",
+  "downloaded_at_utc": null,
+  "source_url": "https://zenodo.org/records/10086809/files/DevGPT.zip?download=1",
+  "verification": "passed_existing_file"
+}

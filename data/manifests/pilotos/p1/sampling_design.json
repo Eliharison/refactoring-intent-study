@@ -1,0 +1,29 @@
+{
+  "seed": 20261110,
+  "population_file": "population_paper_scope.csv",
+  "population_sha256": "ee25e90fe0a053eb5bf5f4edac414ad7bcde63c69ce70b753ffb085779c4f040",
+  "key_sha256": "3e5ad0f4a5a3cb16d1aafcd6a04106bd2c17e4dc1c77486a1de3fa493012e29c",
+  "lexicon_sha256": "89fffcac9b5d1c9b43fce7d1926522969bfdc920e546b9e7a7c4dcb729ba9b67",
+  "verified_against_sha256": "7414af7058021a79ebf4b375b324fa1af705b078d9c7e082fa3a514dec84ae48",
+  "strata": {
+    "A": {
+      "N_h": 116,
+      "n_h": 30
+    },
+    "B": {
+      "N_h": 591,
+      "n_h": 40
+    },
+    "C": {
+      "N_h": 2467,
+      "n_h": 30
+    }
+  },
+  "requested_sample_sizes": {
+    "A": 30,
+    "B": 40,
+    "C": 30
+  },
+  "actual_sample_size": 100,
+  "note": "Pilot SRSWOR. Preserve key separately. Prompt columns concatenate in order."
+}
