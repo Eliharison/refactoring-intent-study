@@ -1,0 +1,144 @@
+diff --git a/game.js b/game.js
+index 528fc9b..1d4796c 100644
+--- a/game.js
++++ b/game.js
+@@ -1,76 +1,23 @@
++import User from './user.js';
++
+ export default class Game {
+     constructor() {
+-        this.user = this.getUser();
++        this.user = new User();
+     }
+ 
+     startPlaying() {
+         const rikishi = document.querySelector('#rikishi').value;
+-        const picks = this.getPicks();
++        const picks = this.user.getPicks();
+         const message = "You selected: " + rikishi + "\nPrevious Picks: " + JSON.stringify(picks);
+-        this.updatePicks(rikishi); // Update the picks with the new selection
++        this.user.updatePicks(rikishi); // Update the picks with the new selection
+         return message;
+     }
+ 
+-    getUser() {
+-        // get user from local storage
+-        let user = localStorage.getItem('user');
+-        if (!user) {
+-            user = 'admin';
+-            localStorage.setItem('user', user);
+-        }
+-        return user;
+-    }
+-
+-    getPicks() {
+-        const picks = JSON.parse(localStorage.getItem(this.user));
+-        if (!picks) {
+-            return {};
+-        }
+-        return picks;
+-    }
+-
+-    updatePicks(rikishi) {
+-        const picks = this.getPicks();
+-        const currentContest = new Date().getMonth();
+-        if ([0, 2, 4, 6, 8, 10].includes(currentContest)) {
+-            const contestName = new Date().toLocaleString('default', { month: 'long' }) + ' ' + new Date().getFullYear();
+-            picks[contestName] = rikishi;
+-            localStorage.setItem(this.user, JSON.stringify(picks));
+-        }
+-    }
+-
+-    switchUser() {
+-        const newUser = document.querySelector('#userSwitch').value;
+-        localStorage.setItem('user', newUser);
+-        document.querySelector('#user').textContent = 'Current user: ' + newUser;
+-        this.user = newUser;
+-    }
+-
+     backfillResults() {
+         const contestName = document.querySelector('#backfillContest').value;
+         const rikishi = document.querySelector('#backfillRikishi').value;
+-        const picks = this.getPicks();
+-        picks[contestName] = rikishi;
+-        localStorage.setItem(this.user, JSON.stringify(picks));
+-        this.provideFeedback('Backfilled results for ' + contestName + ' with ' + rikishi); // Provide feedback
+-        this.displayBackfilledResults(); // Display the updated results
+-    }
+-
+-    displayBackfilledResults() {
+-        const picks = this.getPicks();
+-        const resultsElement = document.querySelector('#backfilledResults');
+-
+-        // Clear previous results
+-        resultsElement.textContent = '';
+-
+-        // Display each contest result
+-        for (const contest in picks) {
+-            const rikishi = picks[contest];
+-            const resultText = document.createTextNode(contest + ': ' + rikishi);
+-            const resultDiv = document.createElement('div');
+-            resultDiv.appendChild(resultText);
+-            resultsElement.appendChild(resultDiv);
+-        }
++        this.user.backfillResults(contestName, rikishi);
++        this.user.displayBackfilledResults(); // Display the updated results
+     }
+ 
+     provideFeedback(message) {
+@@ -78,15 +25,10 @@ export default class Game {
+     }
+ 
+     initialize() {
+-        const userElement = document.querySelector('#user');
+-        if (userElement) {
+-            userElement.textContent = 'Current user: ' + this.user;
+-        }
+-        this.displayBackfilledResults(); // Display the initial results
++        this.user.initialize();
+ 
+         // Add event listeners
+         document.querySelector("#startPlayingButton").addEventListener('click', () => this.startPlaying());
+-        document.querySelector("#switchUserButton").addEventListener('click', () => this.switchUser());
+         document.querySelector("#backfillResultsButton").addEventListener('click', () => this.backfillResults());
+     }
+ }
+diff --git a/game.test.js b/game.test.js
+index b8854ba..5816f5e 100644
+--- a/game.test.js
++++ b/game.test.js
+@@ -33,12 +33,6 @@ test('check if startPlaying is defined and returns expected value', () => {
+     expect(result).toBe("You selected: 1\nPrevious Picks: {\"July 2023\":\"1\"}");
+ });
+ 
+-test('check if switchUser updates the user in UI', () => {
+-    document.querySelector('#userSwitch').value = 'newUser';
+-    game.switchUser();
+-    expect(document.querySelector('#user').textContent).toBe('Current user: newUser');
+-});
+-
+ test('check if backfillResults updates the results in UI', () => {
+     document.querySelector('#backfillContest').value = 'May 2023';
+     document.querySelector('#backfillRikishi').value = '2';
+@@ -46,3 +40,8 @@ test('check if backfillResults updates the results in UI', () => {
+     let resultsElement = document.querySelector('#backfilledResults');
+     expect(resultsElement.textContent).toContain('May 2023: 2');
+ });
++
++test('check if provideFeedback updates the feedback in UI', () => {
++    game.provideFeedback('Test feedback message');
++    expect(document.querySelector('#feedback').textContent).toBe('Test feedback message');
++});
+diff --git a/index.html b/index.html
+index ae01e89..8b3a540 100644
+--- a/index.html
++++ b/index.html
+@@ -31,7 +31,7 @@ <h2>Admin Panel</h2>
+     <p id="feedback"></p>
+     <!-- Link to the external JavaScript file -->
+     <script type="module">
+-        import { Game } from './game.js';
++        import Game from './game.js';
+         window.game = new Game();
+         window.game.initialize();
+     </script>

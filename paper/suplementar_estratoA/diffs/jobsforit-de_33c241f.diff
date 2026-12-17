@@ -1,0 +1,776 @@
+diff --git a/src/common/Button/Button.js b/src/common/Button/Button.js
+index 3373261..5217c99 100644
+--- a/src/common/Button/Button.js
++++ b/src/common/Button/Button.js
+@@ -1,18 +1,14 @@
+-import React from 'react';
+-import {Link} from "react-router-dom";
+-import {ThemeContext} from "../../themeContext";
+-
+-
++import React, { useState, useContext, useEffect } from 'react';
++import { Link } from "react-router-dom";
++import { ThemeContext } from "../../themeContext";
+ import style from './style.module.scss';
+ 
+-class Button extends React.Component {
+-
+-    state = {
+-        clickCount: 0,
+-        spanStyles: {}
+-    }
++const Button = ({ classes: propClasses, variant = '', disabled, clicked, href, children }) => {
++    const [clickCount, setClickCount] = useState(0);
++    const [spanStyles, setSpanStyles] = useState({});
++    const themeContext = useContext(ThemeContext);
+ 
+-    showRipple = (e) => {
++    const showRipple = (e) => {
+         const rippleContainer = e.currentTarget;
+         const size = rippleContainer.offsetWidth;
+         const pos = rippleContainer.getBoundingClientRect();
+@@ -20,107 +16,69 @@ class Button extends React.Component {
+         const event_offsetY = e.pageY - window.pageYOffset - pos.top;
+         const x = event_offsetX - (size / 2);
+         const y = event_offsetY - (size / 2);
+-        const spanStyles = {top: y + 'px', left: x + 'px', height: size + 'px', width: size + 'px'};
+-        const count = this.state.clickCount + 1;
+-        this.setState({
+-            spanStyles: {...this.state.spanStyles, [count]: spanStyles},
+-            clickCount: count
+-        });
++        const newSpanStyles = {top: y + 'px', left: x + 'px', height: size + 'px', width: size + 'px'};
++        setClickCount(prevCount => prevCount + 1);
++        setSpanStyles(prevStyles => ({...prevStyles, [clickCount]: newSpanStyles}));
+     }
+ 
+-    renderRippleSpan = () => {
+-        const {showRipple = false, spanStyles = {}} = this.state;
+-        const spanArray = Object.keys(spanStyles);
+-        if (spanArray && spanArray.length > 0) {
+-            return (
+-                spanArray.map((key, index) => {
+-                    return <span key={'spanCount_' + index} className="" style={{...spanStyles[key]}}></span>
+-                })
+-            )
+-        } else {
+-            return null;
+-        }
+-    }
++    useEffect(() => {
++        const timer = setTimeout(() => {
++            setClickCount(0);
++            setSpanStyles({});
++        }, 2000);
+ 
+-    cleanUp = () => {
+-        const initialState = {
+-            clickCount: 0,
+-            spanStyles: {}
+-        };
+-        this.setState({...initialState});
+-    }
++        return () => clearTimeout(timer);
++    }, [clickCount, spanStyles]);
+ 
+-    callCleanUp = (cleanup, delay) => {
+-        return () => {
+-            clearTimeout(this.bounce);
+-            this.bounce = setTimeout(() => {
+-                cleanup();
+-            }, delay);
+-        }
++    const renderRippleSpan = () => {
++        return Object.keys(spanStyles).map((key, index) => (
++          <span key={'spanCount_' + index} className="" style={spanStyles[key]}></span>
++        ));
+     }
+ 
+-    render() {
+-        const themeContext = this.context;
+-
+-        const classes = this.props.classes ? [...this.props.classes] : [];
+-        classes.push(style.Button);
+-
+-        const variant = this.props.variant ?? '';
+-        if (variant.includes('secondary')) {
+-            classes.push(style.Button_secondary);
++    const baseClasses = [style.Button];
++    if (propClasses) {
++        baseClasses.push(...propClasses);
++    }
+ 
+-            if(themeContext.theme === 'dark') {
+-                classes.push(style.Button_secondary_dark);
+-            } else {
+-                classes.push(style.Button_secondary_light);
+-            }
+-        }
+-        if (variant.includes('primary')) {
+-            classes.push(style.Button_primary);
++    if (variant.includes('secondary')) {
++        baseClasses.push(style.Button_secondary);
++        baseClasses.push(themeContext.theme === 'dark' ? style.Button_secondary_dark : style.Button_secondary_light);
++    }
+ 
+-            if(themeContext.theme === 'dark') {
+-                classes.push(style.Button_primary_dark);
+-            } else {
+-                classes.push(style.Button_primary_light);
+-            }
+-        }
+-        if (variant.includes('mid')) {
+-            classes.push(style.Button_mid)
+-        }
+-        if (variant.includes('long')) {
+-            classes.push(style.Button_long)
+-        }
+-        let tag = (
+-            <button
+-                disabled={this.props.disabled}
+-                className={classes.join(' ')}
+-                onClick={this.props.clicked}>
+-                {this.props.children}
+-                <div className={style.Button_rippleContainer} onMouseDown={this.showRipple}
+-                     onMouseUp={this.callCleanUp(this.cleanUp, 2000)}>
+-                    {this.renderRippleSpan()}
+-                </div>
+-            </button>
+-        );
++    if (variant.includes('primary')) {
++        baseClasses.push(style.Button_primary);
++        baseClasses.push(themeContext.theme === 'dark' ? style.Button_primary_dark : style.Button_primary_light);
++    }
+ 
+-        if (this.props.href) {
+-            tag = (
+-                <Link
+-                    to={this.props.href}
+-                    className={classes.join(' ')}>
+-                    {this.props.children}
+-                    <div className={style.Button_rippleContainer} onMouseDown={this.showRipple}
+-                         onMouseUp={this.callCleanUp(this.cleanUp, 2000)}>
+-                        {this.renderRippleSpan()}
+-                    </div>
+-                </Link>
+-            );
+-        }
++    if (variant.includes('mid')) {
++        baseClasses.push(style.Button_mid);
++    }
+ 
+-        return tag;
++    if (variant.includes('long')) {
++        baseClasses.push(style.Button_long);
+     }
+-}
+ 
+-Button.contextType = ThemeContext;
++    const combinedClasses = baseClasses.join(' ');
++
++    const content = (
++      <>
++          {children}
++          <div className={style.Button_rippleContainer} onMouseDown={showRipple}>
++              {renderRippleSpan()}
++          </div>
++      </>
++    );
++
++    return href ? (
++      <Link to={href} className={combinedClasses}>
++          {content}
++      </Link>
++    ) : (
++      <button disabled={disabled} className={combinedClasses} onClick={clicked}>
++          {content}
++      </button>
++    );
++}
+ 
+-export default Button;
+\ No newline at end of file
++export default Button;
+diff --git a/src/common/Container/Container.js b/src/common/Container/Container.js
+index 0658c02..1abb9d6 100644
+--- a/src/common/Container/Container.js
++++ b/src/common/Container/Container.js
+@@ -1,15 +1,10 @@
+ import React from 'react';
+-
+ import style from './style.module.scss';
+ 
+-class Container extends React.Component {
+-    render() {
+-        return(
+-            <div className={this.props.className ? [this.props.className, style.Container].join(' ') : style.Container}>
+-                {this.props.children}
+-            </div>
+-        )
+-    }
++const Container = ({ className, children }) => {
++    const combinedClass = className ? `${className} ${style.Container}` : style.Container;
++
++    return <div className={combinedClass}>{children}</div>;
+ }
+ 
+-export default Container;
+\ No newline at end of file
++export default Container;
+diff --git a/src/common/GallerySlider/GallerySlider.js b/src/common/GallerySlider/GallerySlider.js
+index dd276dd..555d87c 100644
+--- a/src/common/GallerySlider/GallerySlider.js
++++ b/src/common/GallerySlider/GallerySlider.js
+@@ -1,49 +1,48 @@
+-import React, {useState} from 'react';
+-import {Swiper, SwiperSlide} from 'swiper/react';
++import React, { useState } from 'react';
++import { Swiper, SwiperSlide } from 'swiper/react';
+ import 'swiper/swiper.scss';
+ import style from "./style.module.scss";
+ import PhotoSwipeWrapper from "../PhotoSwipeWrapper/PhotoSwipeWrapper";
+ 
+-function GallerySlider(props) {
+-    const [isOpen, setIsOpen] = useState(false);
+-    const [index, setIndex] = useState(0);
++function GallerySlider({ items }) {
++  const [isOpen, setIsOpen] = useState(false);
++  const [index, setIndex] = useState(0);
+ 
+-    const handleOpen = index => {
+-        setIsOpen(true);
+-        setIndex(index);
+-    };
++  const handleOpen = index => {
++    setIsOpen(true);
++    setIndex(index);
++  };
+ 
+-    const handleClose = () => {
+-        setIsOpen(false);
+-    };
++  const handleClose = () => {
++    setIsOpen(false);
++  };
+ 
+-    return(
+-        <div className={style.GallerySlider}>
+-            <Swiper
+-                spaceBetween={8}
+-                slidesPerView={1.5}
+-                centeredSlides={true}
+-            >
+-                {props.items.map((item, i) => (
+-                    <SwiperSlide
+-                        className={style.GallerySlider__slide}
+-                        key={i}
+-                        onClick={() => {
+-                            handleOpen(i);
+-                        }}
+-                    >
+-                        <div className={style.GallerySlider__slideInner}>
+-                            <img
+-                            src={item.src}
+-                            className={style.GallerySlider__img}
+-                            />
+-                        </div>
+-                    </SwiperSlide>
+-                ))}
+-            </Swiper>
+-            <PhotoSwipeWrapper isOpen={isOpen} index={index} items={props.items} onClose={handleClose} />
+-        </div>
+-    )
++  return (
++    <div className={style.GallerySlider}>
++      <Swiper
++        spaceBetween={8}
++        slidesPerView={1.5}
++        centeredSlides={true}
++      >
++        {items.map((item, i) => (
++          <SwiperSlide
++            className={style.GallerySlider__slide}
++            key={item.id || i} // Use item.id if available, else fall back to index.
++            onClick={() => handleOpen(i)}
++          >
++            <div className={style.GallerySlider__slideInner}>
++              <img
++                src={item.src}
++                alt={item.description || 'Gallery Image'} // Use item.description if available.
++                className={style.GallerySlider__img}
++              />
++            </div>
++          </SwiperSlide>
++        ))}
++      </Swiper>
++      <PhotoSwipeWrapper isOpen={isOpen} index={index} items={items} onClose={handleClose} />
++    </div>
++  );
+ }
+ 
+-export default GallerySlider;
+\ No newline at end of file
++export default GallerySlider;
+diff --git a/src/common/Hamburger/Hamburger.js b/src/common/Hamburger/Hamburger.js
+index 2edf7c9..f42f086 100644
+--- a/src/common/Hamburger/Hamburger.js
++++ b/src/common/Hamburger/Hamburger.js
+@@ -1,29 +1,23 @@
+-import React from 'react';
+-
++import React, { useContext } from 'react';
+ import style from './style.module.scss';
+-import {ThemeContext} from "../../themeContext";
+-
+-class Hamburger extends React.Component {
+-    render() {
+-        const themeContext = this.context;
++import { ThemeContext } from "../../themeContext";
+ 
+-        const classes = [style.Hamburger];
++const Hamburger = ({ onClick }) => {
++    const themeContext = useContext(ThemeContext);
+ 
+-        if(themeContext.theme === 'dark') {
+-            classes.push(style.Hamburger_dark);
+-        } else {
+-            classes.push(style.Hamburger_light);
+-        }
++    const classes = [style.Hamburger];
+ 
+-        return(
+-            <button
+-            className={classes.join(' ')}
+-            onClick={this.props.onClick}
+-            ><span></span></button>
+-        );
++    if(themeContext.theme === 'dark') {
++        classes.push(style.Hamburger_dark);
++    } else {
++        classes.push(style.Hamburger_light);
+     }
+-}
+ 
+-Hamburger.contextType = ThemeContext;
++    return (
++      <button className={classes.join(' ')} onClick={onClick}>
++          <span></span>
++      </button>
++    );
++}
+ 
+-export default Hamburger;
+\ No newline at end of file
++export default Hamburger;
+diff --git a/src/common/Map/Map.js b/src/common/Map/Map.js
+index 4885a74..aa9811e 100644
+--- a/src/common/Map/Map.js
++++ b/src/common/Map/Map.js
+@@ -4,37 +4,33 @@ import 'leaflet/dist/leaflet.css';
+ import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
+ import locationIconDark from "../../assets/img/icons-new-design/location.svg";
+ 
+-const Map = (props) => {
+-    const mapIcon = L.icon({
+-        iconUrl: locationIconDark,
+-        iconSize:     [21, 28], // size of the icon
+-        shadowSize:   [50, 64], // size of the shadow
+-        iconAnchor:   [10, 18], // point of the icon which will correspond to marker's location
+-        shadowAnchor: [4, 62],  // the same for the shadow
+-        popupAnchor:  [0, -18]
+-    });
+-    return(
+-        <MapContainer
+-            center={props.position}
+-            zoom={props.zoom}
+-            scrollWheelZoom={false}
+-            style={{height: '100%'}}>
+-            <TileLayer
+-                attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+-                url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+-            />
+-            <Marker
+-                position={props.position}
+-                icon={mapIcon}
+-            >
+-                {props.popup &&
+-                    <Popup>
+-                        {props.popup}
+-                    </Popup>
+-                }
+-            </Marker>
+-        </MapContainer>
+-    );
++// Create the map icon outside the component
++const mapIcon = L.icon({
++  iconUrl: locationIconDark,
++  iconSize: [21, 28],      // size of the icon
++  shadowSize: [50, 64],    // size of the shadow
++  iconAnchor: [10, 18],    // point of the icon which will correspond to marker's location
++  shadowAnchor: [4, 62],   // the same for the shadow
++  popupAnchor: [0, -18]
++});
++
++const Map = ({ position, zoom, popup }) => {
++  return (
++    <MapContainer
++      center={position}
++      zoom={zoom}
++      scrollWheelZoom={false}
++      style={{ height: '100%' }}
++    >
++      <TileLayer
++        attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
++        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
++      />
++      <Marker position={position} icon={mapIcon}>
++        {popup && <Popup>{popup}</Popup>}
++      </Marker>
++    </MapContainer>
++  );
+ }
+ 
+-export default Map;
+\ No newline at end of file
++export default Map;
+diff --git a/src/common/SalaryRange/SalaryRange.js b/src/common/SalaryRange/SalaryRange.js
+index 3ed4c7d..36e6f8e 100644
+--- a/src/common/SalaryRange/SalaryRange.js
++++ b/src/common/SalaryRange/SalaryRange.js
+@@ -1,67 +1,75 @@
+-import React, {Component} from "react";
++import React, { useContext } from "react";
+ import NumberFormat from "react-number-format";
+ import PropTypes from "prop-types";
+-import {ThemeContext} from "../../themeContext";
++import { ThemeContext } from "../../themeContext";
+ 
+ import style from './style.module.scss';
+ 
+-class SalaryRange extends Component {
+-
+-  getSalaryValue(value, short) {
+-    if(short) {
+-      return value > 1000 ? value.toString().slice(0, -3) : value;
+-    }
+-
+-    return value;
+-  }
+-
+-  getSalarySuffix(value) {
+-    return value > 1000 ? 'k' : '';
++const getSalaryValue = (value, short) => {
++  if (short) {
++    return value > 1000 ? value.toString().slice(0, -3) : value;
+   }
++  return value;
++}
+ 
+-  render() {
+-    const { job, short } = this.props;
+-    const displayBottom = job.fields.localCurrency ? job.fields.salaryBottomLocal : job.fields.salaryBottom;
+-    const displayTop = job.fields.localCurrency ? job.fields.salaryTopLocal : job.fields.salaryTop;
+-    const displayCurrency = job.fields.localCurrency || "€";
++const getSalarySuffix = (value) => {
++  return value > 1000 ? 'k' : '';
++}
+ 
+-    const classes = [style.SalaryRange];
+-    const themeContext = this.context;
++const SalaryRange = ({ job, short, className }) => {
++  const displayBottom = job.fields.localCurrency ? job.fields.salaryBottomLocal : job.fields.salaryBottom;
++  const displayTop = job.fields.localCurrency ? job.fields.salaryTopLocal : job.fields.salaryTop;
++  const displayCurrency = job.fields.localCurrency || "€";
+ 
+-    if(this.props.className) {
+-      classes.push(this.props.className);
+-    }
++  const themeContext = useContext(ThemeContext);
+ 
+-    if (themeContext.theme === 'dark') {
+-      classes.push(style.SalaryRange_dark);
+-    } else {
+-      classes.push(style.SalaryRange_light);
+-    }
+-    return <strong>
+-      <span className={classes.join(' ')}>
+-        <NumberFormat
+-          value={this.getSalaryValue(displayBottom, short)}
+-          displayType={"text"}
+-          thousandSeparator={"."}
+-          decimalSeparator={","}
+-          prefix={displayCurrency}
+-          suffix={short ? this.getSalarySuffix(displayBottom) : ''}
+-        />
+-        {" - "}
+-        <NumberFormat
+-          value={this.getSalaryValue(displayTop, short)}
+-          displayType={"text"}
+-          thousandSeparator={"."}
+-          decimalSeparator={","}
+-          prefix={displayCurrency}
+-          suffix={short ? this.getSalarySuffix(displayTop) : ''}
+-        />
+-      </span>
+-    </strong>;
++  const classes = [style.SalaryRange];
++  if (className) {
++    classes.push(className);
+   }
++  if (themeContext.theme === 'dark') {
++    classes.push(style.SalaryRange_dark);
++  } else {
++    classes.push(style.SalaryRange_light);
++  }
++
++  return (
++    <strong>
++            <span className={classes.join(' ')}>
++                <NumberFormat
++                  value={getSalaryValue(displayBottom, short)}
++                  displayType={"text"}
++                  thousandSeparator={"."}
++                  decimalSeparator={","}
++                  prefix={displayCurrency}
++                  suffix={short ? getSalarySuffix(displayBottom) : ''}
++                />
++              {" - "}
++              <NumberFormat
++                value={getSalaryValue(displayTop, short)}
++                displayType={"text"}
++                thousandSeparator={"."}
++                decimalSeparator={","}
++                prefix={displayCurrency}
++                suffix={short ? getSalarySuffix(displayTop) : ''}
++              />
++            </span>
++    </strong>
++  );
+ }
+ 
+-SalaryRange.contextType = ThemeContext;
+-SalaryRange.propTypes = {job: PropTypes.any};
++SalaryRange.propTypes = {
++  job: PropTypes.shape({
++    fields: PropTypes.shape({
++      localCurrency: PropTypes.string,
++      salaryBottomLocal: PropTypes.number,
++      salaryBottom: PropTypes.number,
++      salaryTopLocal: PropTypes.number,
++      salaryTop: PropTypes.number
++    })
++  }).isRequired,
++  short: PropTypes.bool,
++  className: PropTypes.string
++};
+ 
+ export default SalaryRange;
+diff --git a/src/common/SearchStatistics/SearchStatistics.js b/src/common/SearchStatistics/SearchStatistics.js
+index 1b50dd4..60b8a36 100644
+--- a/src/common/SearchStatistics/SearchStatistics.js
++++ b/src/common/SearchStatistics/SearchStatistics.js
+@@ -1,40 +1,36 @@
+-import React from 'react';
++import React, { useContext } from 'react';
+ 
+ import style from './style.module.scss';
+-import {ThemeContext} from "../../themeContext";
++import { ThemeContext } from "../../themeContext";
+ 
+-class SearchStatistics extends React.Component {
+-    render() {
+-        const themeContext = this.context;
++const SearchStatistics = ({ items }) => {
++    const themeContext = useContext(ThemeContext);
+ 
+-        const classes = [style.SearchStatistics];
++    const classes = [style.SearchStatistics];
+ 
+-        if(themeContext.theme === 'dark') {
+-            classes.push(style.SearchStatistics_dark);
+-        } else {
+-            classes.push(style.SearchStatistics_light);
+-        }
+-
+-        return(
+-            <ul className={[classes.join(' ')]}>
+-                {this.props.items.map(item => (
+-                    <li
+-                    key={item.label}
+-                    className={style.SearchStatistics__item}
+-                    >
+-                        <span className={style.SearchStatistics__itemValue}>
+-                            {item.value}
+-                        </span>
+-                        <span className={style.SearchStatistics__itemLabel}>
+-                            {item.label}
+-                        </span>
+-                    </li>
+-                ))}
+-            </ul>
+-        );
++    if (themeContext.theme === 'dark') {
++        classes.push(style.SearchStatistics_dark);
++    } else {
++        classes.push(style.SearchStatistics_light);
+     }
+-}
+ 
+-SearchStatistics.contextType = ThemeContext;
++    return (
++      <ul className={classes.join(' ')}>
++          {items.map(item => (
++            <li
++              key={item.label}
++              className={style.SearchStatistics__item}
++            >
++                    <span className={style.SearchStatistics__itemValue}>
++                        {item.value}
++                    </span>
++                <span className={style.SearchStatistics__itemLabel}>
++                        {item.label}
++                    </span>
++            </li>
++          ))}
++      </ul>
++    );
++}
+ 
+-export default SearchStatistics;
+\ No newline at end of file
++export default SearchStatistics;
+diff --git a/src/common/TechnologySlider/TechnologySlider.js b/src/common/TechnologySlider/TechnologySlider.js
+index 347d3c6..b616545 100644
+--- a/src/common/TechnologySlider/TechnologySlider.js
++++ b/src/common/TechnologySlider/TechnologySlider.js
+@@ -136,4 +136,4 @@ class TechnologySlider extends React.Component {
+ 
+ TechnologySlider.contextType = ThemeContext;
+ 
+-export default TechnologySlider;
+\ No newline at end of file
++export default TechnologySlider;
+diff --git a/src/common/TopNav/style.module.scss b/src/common/TopNav/style.module.scss
+index 2392d38..a090f8b 100644
+--- a/src/common/TopNav/style.module.scss
++++ b/src/common/TopNav/style.module.scss
+@@ -1,7 +1,7 @@
+ @import '../../styles/variables';
+ 
+ .topNav {
+-    top: 0px;
++    top: 0;
+     width: 100%;
+     position: sticky;
+     padding: 0 16px;
+@@ -14,43 +14,10 @@
+ 
+     &_light {
+         background-color: #fff;
+-
+-        .topNav {
+-            &_menu_item {
+-                color: $dark-gray;
+-            }
+-
+-            &_button {
+-                color: $dark-400;
+-            }
+-        }
+     }
+ 
+     &_dark {
+         background: $dark-300;
+-
+-        .topNav {
+-            &_logo {
+-                color: #fff;
+-
+-                :global(#AnimalBody),
+-                :global(#AnimalHands),
+-                :global(#laptopLogo) {
+-                    path {
+-                        fill: $dark-300 !important;
+-                    }
+-                }
+-
+-            }
+-
+-            &_menu_item {
+-                color: $grey-300;
+-            }
+-
+-            &_button {
+-                color: $dark-400;
+-            }
+-        }
+     }
+ 
+     &_wrapper {
+@@ -89,7 +56,7 @@
+ 
+         a {
+             transition: all 0.2s ease-in-out;
+-        
++
+             &:hover {
+                 color: $primary;
+             }
+@@ -97,14 +64,48 @@
+     }
+ 
+     &_button {
+-        vertical-align:top;
++        vertical-align: top;
+         font-weight: 500;
+         color: #fff;
+         box-shadow: 0px 4px 8px rgba(185, 52, 125, 0.25);
+         background: linear-gradient(90.19deg, #CD5C9C 0.19%, #DC6747 118.99%);
+     }
++}
++
++.topNav_light {
++    .topNav_menu_item {
++        color: $dark-gray;
++    }
++
++    .topNav_button {
++        color: $dark-400;
++    }
++}
++
++.topNav_dark {
++    .topNav_logo {
++        color: #fff;
++
++        :global(#AnimalBody),
++        :global(#AnimalHands),
++        :global(#laptopLogo) {
++            path {
++                fill: $dark-300 !important;
++            }
++        }
++    }
++
++    .topNav_menu_item {
++        color: $grey-300;
++    }
++
++    .topNav_button {
++        color: $dark-400;
++    }
++}
+ 
+-    @media screen and (min-width: $breakpoint-md) {
++@media screen and (min-width: $breakpoint-md) {
++    .topNav {
+         padding-left: 32px;
+         padding-right: 32px;
+ 
+@@ -117,4 +118,4 @@
+             display: flex;
+         }
+     }
+-}
+\ No newline at end of file
++}

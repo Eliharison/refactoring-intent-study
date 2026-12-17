@@ -1,0 +1,41 @@
+diff --git a/user.js b/user.js
+index 21ced07..cd5bbfe 100644
+--- a/user.js
++++ b/user.js
+@@ -54,4 +54,16 @@ export default class User {
+             resultsElement.appendChild(resultDiv);
+         }
+     }
++
++    initialize() {
++        this.displayBackfilledResults();
++        document.querySelector("#user").textContent = 'Current user: ' + this.name;
++
++        // Setup event listener for switching users
++        document.querySelector("#switchUserButton").addEventListener('click', () => {
++            const newUser = document.querySelector('#userSwitch').value;
++            this.switchUser(newUser);
++            document.querySelector("#user").textContent = 'Current user: ' + newUser;
++        });
++    }
+ }
+diff --git a/user.test.js b/user.test.js
+index 86c9a4d..26e300e 100644
+--- a/user.test.js
++++ b/user.test.js
+@@ -42,3 +42,15 @@ test('check if backfillResults updates the results correctly', () => {
+     let picks = user.getPicks();
+     expect(picks['May 2023']).toBe('2');
+ });
++
++test('check if initialize updates the user in UI and sets event listener', () => {
++    user.initialize();
++    expect(document.querySelector('#user').textContent).toBe('Current user: testUser');
++
++    // Test switchUser event listener
++    document.querySelector('#userSwitch').value = 'newUser';
++    document.querySelector("#switchUserButton").click();
++    expect(localStorage.getItem('user')).toBe('newUser');
++    expect(document.querySelector('#user').textContent).toBe('Current user: newUser');
++});
++

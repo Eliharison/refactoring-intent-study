@@ -1,0 +1,204 @@
+{
+  "api": {
+    "558c7cb1b891c964cf78fbd6aa026f40f4e72754": {
+      "files": [
+        {
+          "additions": 48,
+          "deletions": 57,
+          "filename": "src/common/SliderInput.js",
+          "status": "modified"
+        }
+      ],
+      "parents": [
+        "5f9836bf81cd7062d6ddef43d06469b3f57b94c4"
+      ],
+      "stats": {
+        "additions": 48,
+        "deletions": 57,
+        "total": 105
+      }
+    },
+    "608b38415f0f1e8fcc2c9c9e54b00349b6393d56": {
+      "message": "API rate limit exceeded",
+      "status": null
+    },
+    "c02f0ffc5fcb621accd0afc8a1a2da97ac8d0e16": {
+      "files": [
+        {
+          "additions": 70,
+          "deletions": 82,
+          "filename": "src/common/FilterButton/FilterButton.js",
+          "status": "modified"
+        },
+        {
+          "additions": 13,
+          "deletions": 15,
+          "filename": "src/common/ThemeSwitcher.js",
+          "status": "modified"
+        }
+      ],
+      "parents": [
+        "608b38415f0f1e8fcc2c9c9e54b00349b6393d56"
+      ],
+      "stats": {
+        "additions": 83,
+        "deletions": 97,
+        "total": 180
+      }
+    },
+    "cda0c320071a976cbb2de470cd9f9980e818a2c4": {
+      "files": [
+        {
+          "additions": 1,
+          "deletions": 0,
+          "filename": "server/package.json",
+          "status": "modified"
+        },
+        {
+          "additions": 49,
+          "deletions": 41,
+          "filename": "server/server.js",
+          "status": "modified"
+        },
+        {
+          "additions": 5,
+          "deletions": 0,
+          "filename": "server/yarn.lock",
+          "status": "modified"
+        }
+      ],
+      "parents": [
+        "c02f0ffc5fcb621accd0afc8a1a2da97ac8d0e16"
+      ],
+      "stats": {
+        "additions": 55,
+        "deletions": 41,
+        "total": 96
+      }
+    },
+    "cfb4dc480558f97f890159271237cec86874678f": {
+      "files": [
+        {
+          "additions": 38,
+          "deletions": 9,
+          "filename": "README.md",
+          "status": "modified"
+        }
+      ],
+      "parents": [
+        "ef8b74738ff2923dd69f218222492d64cca579a8"
+      ],
+      "stats": {
+        "additions": 38,
+        "deletions": 9,
+        "total": 47
+      }
+    },
+    "e4fd1a4d88cee75de06d5a563fdd12415185afea": {
+      "files": [
+        {
+          "additions": 13,
+          "deletions": 13,
+          "filename": "src/sitemap.js",
+          "status": "modified"
+        }
+      ],
+      "parents": [
+        "cda0c320071a976cbb2de470cd9f9980e818a2c4"
+      ],
+      "stats": {
+        "additions": 13,
+        "deletions": 13,
+        "total": 26
+      }
+    },
+    "f34f3965095ce9b3b9303e95bbb10bbe241c2ca3": {
+      "message": "API rate limit exceeded",
+      "status": null
+    }
+  },
+  "data": "2026-12-17",
+  "diffs": {
+    "102ad8b645a373e84443b2f4b3613fc1264712a4": {
+      "sha256": "6cb6cebec2edd919609dbd433f916e71bb82098d9aa2445b4856b5ef3f1d60b4",
+      "url": "https://github.com/hoshotakamoto/banzukesurfing/commit/102ad8b645a373e84443b2f4b3613fc1264712a4.diff"
+    },
+    "2cd7782aa9712681f3b17a31f97a3ef5d0dff971": {
+      "sha256": "ab2ea9ab3466b8def107170882b468d78f08530910e5c7a0e651a5fc4ecf1198",
+      "url": "https://github.com/hoshotakamoto/banzukesurfing/commit/2cd7782aa9712681f3b17a31f97a3ef5d0dff971.diff"
+    },
+    "33c241f0f85d5a83a9b9f05a75054a96ce4e1e1e": {
+      "sha256": "2a76a3ec2315b31a1c5e199b7686bbf415f7749f59299954d17d01950f4f48b9",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/33c241f0f85d5a83a9b9f05a75054a96ce4e1e1e.diff"
+    },
+    "43567a7a474928efd26c3bc9647087a7bba0e3f2": {
+      "sha256": "baf8e8e862078fa7a3f121016a80716e30244f6b504e0648fa936d7fc538bc28",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/43567a7a474928efd26c3bc9647087a7bba0e3f2.diff"
+    },
+    "558c7cb1b891c964cf78fbd6aa026f40f4e72754": {
+      "sha256": "453c83726a8db66883fd686559212477e04c3c8af2eb7494a863fd8fe28a5e27",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/558c7cb1b891c964cf78fbd6aa026f40f4e72754.diff"
+    },
+    "5f9836bf81cd7062d6ddef43d06469b3f57b94c4": {
+      "sha256": "a22a5dbd1b46a2c8722fbc8f3d341a9cb6ed4949421fcf6160155df839ea5f9a",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/5f9836bf81cd7062d6ddef43d06469b3f57b94c4.diff"
+    },
+    "608b38415f0f1e8fcc2c9c9e54b00349b6393d56": {
+      "sha256": "acbe4d1069b7c5138ee2a70a95722754780095506da6c44330f75793e59ae229",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/608b38415f0f1e8fcc2c9c9e54b00349b6393d56.diff"
+    },
+    "8cfe6bda11dbfcf68b63f0f8fecd69b5c50c71d7": {
+      "sha256": "a8f6816e1e7c72852e1992d1f522e80bc366c8233a9dc928734db3e3eb144ca5",
+      "url": "https://github.com/hoshotakamoto/banzukesurfing/commit/8cfe6bda11dbfcf68b63f0f8fecd69b5c50c71d7.diff"
+    },
+    "9f062666b6f44dcb4d9835ad74808625c2a65237": {
+      "sha256": "f2670f140fcc8c32b8f8337af5a6026accbe6d8799e305a6dc3bb97528c67dbd",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/9f062666b6f44dcb4d9835ad74808625c2a65237.diff"
+    },
+    "b1549c6602abe76fdcc18bf47ed81bd446ebcf1e": {
+      "sha256": "410cee26a498b24843400f5959dd61299bc4d0df906406810ea1e2a69e16c713",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/b1549c6602abe76fdcc18bf47ed81bd446ebcf1e.diff"
+    },
+    "c02f0ffc5fcb621accd0afc8a1a2da97ac8d0e16": {
+      "sha256": "9dd2af2485cbbff010eec3b59d42650e3ff86bdc4503ed67e8fab35f9a876442",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/c02f0ffc5fcb621accd0afc8a1a2da97ac8d0e16.diff"
+    },
+    "cda0c320071a976cbb2de470cd9f9980e818a2c4": {
+      "sha256": "0897515566aa62fee155780f8a6b46557155ccbc91cfeea6159adc64a8acb94e",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/cda0c320071a976cbb2de470cd9f9980e818a2c4.diff"
+    },
+    "cfb4dc480558f97f890159271237cec86874678f": {
+      "sha256": "149c64f939043a431c09fe804465b8de6e0b73efa6dae5c2253c55537c57c3d8",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/cfb4dc480558f97f890159271237cec86874678f.diff"
+    },
+    "e4fd1a4d88cee75de06d5a563fdd12415185afea": {
+      "sha256": "02f4cbbfeb043992f9ba233e5cc530ad9f9ef90f1c6c7fb5c822aa1f8fc08171",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/e4fd1a4d88cee75de06d5a563fdd12415185afea.diff"
+    },
+    "f34f3965095ce9b3b9303e95bbb10bbe241c2ca3": {
+      "sha256": "44dd47b7e446168fcc2ea4489f9a886c0a368cccda060a8536f108d912a9f5c9",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/f34f3965095ce9b3b9303e95bbb10bbe241c2ca3.diff"
+    },
+    "ff2c296cbceaed9b085acf8efa3233f700003f38": {
+      "sha256": "87024aff1bc836d0041c94bd90d20cf0f1f4a7900ade1e1a0baeffde5f421a50",
+      "url": "https://github.com/pbrudny/jobsforit-de/commit/ff2c296cbceaed9b085acf8efa3233f700003f38.diff"
+    }
+  },
+  "metodo": "GitHub .diff público via navegador, texto UTF-8 com LF. O SHA-256 identifica o arquivo salvo.",
+  "nota_api": "Conferência auxiliar via /repos/{repo}/commits/{sha}. Os dois avisos de limite nessa conferência não exibiram código HTTP no corpo consultado. Nenhum deles ocorreu no download .diff.",
+  "textbox": {
+    "commit": {
+      "documentation_url": "https://docs.github.com/rest/commits/commits#get-a-commit",
+      "message": "Not Found",
+      "status": "404",
+      "url": "https://api.github.com/repos/grnpin/textbox/commits/811d09acdca361c81281c7d71587ebdbd8437453"
+    },
+    "repo": {
+      "documentation_url": "https://docs.github.com/rest/repos/repos#get-a-repository",
+      "message": "Not Found",
+      "status": "404",
+      "url": "https://api.github.com/repos/grnpin/textbox"
+    }
+  },
+  "transporte_python": "DNS 11001 (getaddrinfo failed), sem resposta HTTP. Coleta concluída no navegador."
+}

@@ -1,0 +1,497 @@
+diff --git a/src/common/AddMoreButton/AddMoreButton.js b/src/common/AddMoreButton/AddMoreButton.js
+index b1e234e..e237225 100644
+--- a/src/common/AddMoreButton/AddMoreButton.js
++++ b/src/common/AddMoreButton/AddMoreButton.js
+@@ -1,23 +1,24 @@
+ import React from 'react';
+-
+ import style from './style.module.scss';
+ 
+ class AddMoreButton extends React.Component {
+     render() {
+         const classes = [style.AddMoreButton];
+-        if(this.props.className) {
++
++        if (this.props.className) {
+             classes.push(this.props.className);
+         }
+-        return(
+-            <button 
++
++        return (
++          <button
+             className={classes.join(' ')}
+-            onClick={this.props.onClick} 
++            onClick={this.props.onClick}
+             {...this.props.additionalProps}
+-            >
+-            {this.props.children}
+-            </button>
++          >
++              {this.props.children}
++          </button>
+         );
+     }
+ }
+ 
+-export default AddMoreButton;
+\ No newline at end of file
++export default AddMoreButton;
+diff --git a/src/common/TechnologySlider/TechnologySlider.js b/src/common/TechnologySlider/TechnologySlider.js
+index b616545..22f1cac 100644
+--- a/src/common/TechnologySlider/TechnologySlider.js
++++ b/src/common/TechnologySlider/TechnologySlider.js
+@@ -1,8 +1,10 @@
+-import React from 'react';
+-import SwiperCore, {Navigation} from "swiper";
+-import {Swiper, SwiperSlide} from 'swiper/react';
++import React, { useRef, useContext } from 'react';
++import SwiperCore, { Navigation } from "swiper";
++import { Swiper, SwiperSlide } from 'swiper/react';
+ import 'swiper/swiper.scss';
+ 
++// ... [all your SVG imports] ...
++
+ import {ReactComponent as AngularIcon} from 'assets/img/icons-new-design/technology-icons/angular.svg';
+ import {ReactComponent as BlockChainIcon} from 'assets/img/icons-new-design/technology-icons/blockchain.svg';
+ import {ReactComponent as CLangIcon} from 'assets/img/icons-new-design/technology-icons/c.svg';
+@@ -28,112 +30,107 @@ import {ReactComponent as TestingIcon} from 'assets/img/icons-new-design/technol
+ import {ReactComponent as UXIcon} from 'assets/img/icons-new-design/technology-icons/ux.svg';
+ import {ReactComponent as VueIcon} from 'assets/img/icons-new-design/technology-icons/vue.svg';
+ 
+-
+ import style from './style.module.scss';
+-import {ThemeContext} from "../../themeContext";
+-
+-class TechnologySlider extends React.Component {
+-
+-    prevButton = React.createRef();
+-    nextButton = React.createRef();
+-
+-    technologyIcons = {
+-        'JS': <JavaScriptIcon />,
+-        'Angular': <AngularIcon />,
+-        'Vue': <VueIcon />,
+-        'React': <ReactIcon />,
+-        'Node': <NodeIcon />,
+-        'HTML': <HTMLIcon />,
+-        'PHP': <PHPIcon />,
+-        'Java': <JavaIcon />,
+-        'Ruby': <RubyIcon />,
+-        'Python': <PythonIcon />,
+-        'C': <CLangIcon />,
+-        '.Net': <DotNetIcon />,
+-        'Scala': <ScalaIcon />,
+-        'GO': <GoLangIcon />,
+-        'Mobile': <MobileIcon />,
+-        'Testing': <TestingIcon />,
+-        'UX': <UXIcon />,
+-        'DevOps': <DevOpsIcon />,
+-        'Cloud': <CloudIcon />,
+-        'Data': <DataIcon />,
+-        'Game': <GameDevIcon />,
+-        'PM/BA': <ProjectManagementIcon />,
+-        'B-chain': <BlockChainIcon />,
+-        'Other': <OtherIcon />
+-    };
+-
+-    render() {
+-
+-        const themeContext = this.context;
+-
+-        SwiperCore.use([Navigation])
+-
+-        const technologies = this.props.technologies;
+-
+-        const classes = [style.TechnologySlider];
+-
+-        if(themeContext.theme === 'dark') {
+-            classes.push(style.TechnologySlider_dark);
+-        } else {
+-            classes.push(style.TechnologySlider_light)
+-        }
++import { ThemeContext } from "../../themeContext";
++
++const TechnologySlider = (props) => {
++
++    const prevButton = useRef(null);
++    const nextButton = useRef(null);
++
++  const technologyIcons = {
++    'JS': <JavaScriptIcon />,
++    'Angular': <AngularIcon />,
++    'Vue': <VueIcon />,
++    'React': <ReactIcon />,
++    'Node': <NodeIcon />,
++    'HTML': <HTMLIcon />,
++    'PHP': <PHPIcon />,
++    'Java': <JavaIcon />,
++    'Ruby': <RubyIcon />,
++    'Python': <PythonIcon />,
++    'C': <CLangIcon />,
++    '.Net': <DotNetIcon />,
++    'Scala': <ScalaIcon />,
++    'GO': <GoLangIcon />,
++    'Mobile': <MobileIcon />,
++    'Testing': <TestingIcon />,
++    'UX': <UXIcon />,
++    'DevOps': <DevOpsIcon />,
++    'Cloud': <CloudIcon />,
++    'Data': <DataIcon />,
++    'Game': <GameDevIcon />,
++    'PM/BA': <ProjectManagementIcon />,
++    'B-chain': <BlockChainIcon />,
++    'Other': <OtherIcon />
++  };
++
++
++  const themeContext = useContext(ThemeContext);
++
++    SwiperCore.use([Navigation]);
++
++    const technologies = props.technologies;
++
++    const classes = [style.TechnologySlider];
++
++    if (themeContext.theme === 'dark') {
++        classes.push(style.TechnologySlider_dark);
++    } else {
++        classes.push(style.TechnologySlider_light);
++    }
+ 
+-        if(this.props.fullwidth) {
+-            classes.push(style.TechnologySlider_fullwidth)
+-        }
++    if (props.fullwidth) {
++        classes.push(style.TechnologySlider_fullwidth);
++    }
+ 
+-        return (
+-            <div className={classes.join(' ')}>
+-                <Swiper
+-                    spaceBetween={16}
+-                    slidesPerView={'auto'}
+-                    preventClicks
+-                    allowTouchMove={false}
+-                    navigation={{
+-                        prevEl: this.prevButton.current,
+-                        nextEl: this.nextButton.current
+-                    }}
++    return (
++      <div className={classes.join(' ')}>
++          <Swiper
++            spaceBetween={16}
++            slidesPerView={'auto'}
++            preventClicks
++            allowTouchMove={false}
++            navigation={{
++                prevEl: prevButton.current,
++                nextEl: nextButton.current
++            }}
++          >
++              {technologies.map(technology => (
++                <SwiperSlide
++                  className={style.TechnologySlider__slide}
++                  key={technology.name}
+                 >
+-                    {technologies.map(technology => (
+-                        <SwiperSlide
+-                            className={style.TechnologySlider__slide}
+-                            key={technology.name}
+-                        >
+-                            <button
+-                                className={style.TechnologySlider__slideButton}
+-                                onClick={this.props.onClick}
+-                                value={technology.name}
+-                            >
+-                                <div className={style.TechnologySlider__slideIconWrapper}
+-                                     style={technology.buttonPressed ? {background: technology.background} : {}}>
+-                                    <span className={[style.TechnologySlider__slideIcon].join(' ')}
+-                                          style={technology.buttonPressed ? {color: 'white'} : {color: 'lightgray'}}>
+-                                        {this.technologyIcons[technology.name]}
+-                                    </span>
+-                                </div>
+-                                <span
+-                                    className={technology.buttonPressed ? [style.TechnologySlider__slideName, style.TechnologySlider__slideName_active].join(' ') : style.TechnologySlider__slideName}>
+-                                {technology.name}
+-                            </span>
+-                            </button>
+-                        </SwiperSlide>
+-                    ))}
+-                </Swiper>
+-                <button
+-                    className={[style.TechnologySlider__button, style.TechnologySlider__button_prev].join(' ')}
+-                    ref={this.prevButton}
+-                />
+-                <button
+-                    className={[style.TechnologySlider__button, style.TechnologySlider__button_next].join(' ')}
+-                    ref={this.nextButton}
+-                />
+-            </div>
+-        )
+-    }
++                    <button
++                      className={style.TechnologySlider__slideButton}
++                      onClick={props.onClick}
++                      value={technology.name}
++                    >
++                        <div className={style.TechnologySlider__slideIconWrapper}
++                             style={technology.buttonPressed ? {background: technology.background} : {}}>
++                                <span className={[style.TechnologySlider__slideIcon].join(' ')}
++                                      style={technology.buttonPressed ? {color: 'white'} : {color: 'lightgray'}}>
++                                    {technologyIcons[technology.name]}
++                                </span>
++                        </div>
++                        <span
++                          className={technology.buttonPressed ? [style.TechnologySlider__slideName, style.TechnologySlider__slideName_active].join(' ') : style.TechnologySlider__slideName}>
++                            {technology.name}
++                        </span>
++                    </button>
++                </SwiperSlide>
++              ))}
++          </Swiper>
++          <button
++            className={[style.TechnologySlider__button, style.TechnologySlider__button_prev].join(' ')}
++            ref={prevButton}
++          />
++          <button
++            className={[style.TechnologySlider__button, style.TechnologySlider__button_next].join(' ')}
++            ref={nextButton}
++          />
++      </div>
++    )
+ }
+ 
+-TechnologySlider.contextType = ThemeContext;
+-
+ export default TechnologySlider;
+diff --git a/src/jobs/JobHeader/JobHeader.js b/src/jobs/JobHeader/JobHeader.js
+index 1ef5b63..b20900a 100644
+--- a/src/jobs/JobHeader/JobHeader.js
++++ b/src/jobs/JobHeader/JobHeader.js
+@@ -2,79 +2,83 @@ import React from "react";
+ import style from "./style.module.scss";
+ import SalaryRange from "../../common/SalaryRange/SalaryRange";
+ 
+-import {ReactComponent as BuildingIcon} from '../../assets/img/icons-new-design/building.svg';
+-import {ReactComponent as PeopleIcon} from '../../assets/img/icons-new-design/people.svg';
+-import {ReactComponent as SchoolOutlineIcon} from '../../assets/img/icons-new-design/school-outline.svg';
+-import {ReactComponent as FileIcon} from '../../assets/img/icons-new-design/file.svg';
++import { ReactComponent as BuildingIcon } from '../../assets/img/icons-new-design/building.svg';
++import { ReactComponent as PeopleIcon } from '../../assets/img/icons-new-design/people.svg';
++import { ReactComponent as SchoolOutlineIcon } from '../../assets/img/icons-new-design/school-outline.svg';
++import { ReactComponent as FileIcon } from '../../assets/img/icons-new-design/file.svg';
+ 
+-function JobHeader(props) {
++function JobHeader({
++                       theme,
++                       logo,
++                       name,
++                       companyWebsite,
++                       companyName,
++                       location,
++                       job,
++                       industry,
++                       companySize,
++                       experience,
++                       agreementType
++                   }) {
+     const classes = [style.JobHeader];
+ 
+-    if(props.theme === 'dark') {
++    if (theme === 'dark') {
+         classes.push(style.JobHeader_dark);
+     } else {
+         classes.push(style.JobHeader_light);
+     }
+ 
+     return (
+-        <div className={classes.join(' ')}>
+-            <div className={style.JobHeader__top}>
+-                <div
+-                    className={style.JobHeader__imgWrapper}
+-                >
+-                    <img
+-                        className={style.JobHeader__img}
+-                        src={props.logo}
+-                        alt="logo"
+-                    />
+-                </div>
+-                <div
+-                    className={style.JobHeader__content}
+-                >
+-                    <div>
+-                        <h1 className={style.JobHeader__heading}>{props.name}</h1>
+-                        <p className={style.JobHeader__detail}>
+-                            <a href={props.companyWebsite} target='_blank'>
+-                                {props.companyName}
+-                            </a>
+-                        </p>
+-                        <p className={style.JobHeader__detail}>
+-                            {props.location}
+-                        </p>
+-                        <p className={style.JobHeader__salary}>
+-                            <SalaryRange className={style.JobHeader__salaryRange} job={props.job}/>
+-                        </p>
+-                    </div>
+-                </div>
+-            </div>
+-            <ul className={style.JobHeader__list}>
+-                <li className={style.JobHeader__listItem}>
+-                    <div className={style.JobHeader__listItemIcon}>
+-                        <BuildingIcon />
+-                    </div>
+-                    <p className={style.JobHeader__listItemName}>{props.industry}</p>
+-                </li>
+-                <li className={style.JobHeader__listItem}>
+-                    <div className={style.JobHeader__listItemIcon}>
+-                        <PeopleIcon />
+-                    </div>
+-                    <p className={style.JobHeader__listItemName}>{props.companySize}</p>
+-                </li>
+-                <li className={style.JobHeader__listItem}>
+-                    <div className={style.JobHeader__listItemIcon}>
+-                        <SchoolOutlineIcon />
+-                    </div>
+-                    <p className={style.JobHeader__listItemName}>{props.experience}</p>
+-                </li>
+-                <li className={style.JobHeader__listItem}>
+-                    <div className={style.JobHeader__listItemIcon}>
+-                        <FileIcon />
+-                    </div>
+-                    <p className={style.JobHeader__listItemName}>{props.agreementType}</p>
+-                </li>
+-            </ul>
+-        </div>
++      <div className={classes.join(' ')}>
++          <div className={style.JobHeader__top}>
++              <div className={style.JobHeader__imgWrapper}>
++                  <img className={style.JobHeader__img} src={logo} alt="logo" />
++              </div>
++              <div className={style.JobHeader__content}>
++                  <div>
++                      <h1 className={style.JobHeader__heading}>{name}</h1>
++                      <p className={style.JobHeader__detail}>
++                          <a href={companyWebsite} target='_blank' rel="noopener noreferrer">
++                              {companyName}
++                          </a>
++                      </p>
++                      <p className={style.JobHeader__detail}>
++                          {location}
++                      </p>
++                      <p className={style.JobHeader__salary}>
++                          <SalaryRange className={style.JobHeader__salaryRange} job={job} />
++                      </p>
++                  </div>
++              </div>
++          </div>
++          <ul className={style.JobHeader__list}>
++              <li className={style.JobHeader__listItem}>
++                  <div className={style.JobHeader__listItemIcon}>
++                      <BuildingIcon />
++                  </div>
++                  <p className={style.JobHeader__listItemName}>{industry}</p>
++              </li>
++              <li className={style.JobHeader__listItem}>
++                  <div className={style.JobHeader__listItemIcon}>
++                      <PeopleIcon />
++                  </div>
++                  <p className={style.JobHeader__listItemName}>{companySize}</p>
++              </li>
++              <li className={style.JobHeader__listItem}>
++                  <div className={style.JobHeader__listItemIcon}>
++                      <SchoolOutlineIcon />
++                  </div>
++                  <p className={style.JobHeader__listItemName}>{experience}</p>
++              </li>
++              <li className={style.JobHeader__listItem}>
++                  <div className={style.JobHeader__listItemIcon}>
++                      <FileIcon />
++                  </div>
++                  <p className={style.JobHeader__listItemName}>{agreementType}</p>
++              </li>
++          </ul>
++      </div>
+     );
+ }
+ 
+-export default JobHeader;
+\ No newline at end of file
++export default JobHeader;
+diff --git a/src/jobs/ZeroJobs/ZeroJobs.js b/src/jobs/ZeroJobs/ZeroJobs.js
+index 9a8192e..5896094 100644
+--- a/src/jobs/ZeroJobs/ZeroJobs.js
++++ b/src/jobs/ZeroJobs/ZeroJobs.js
+@@ -1,4 +1,4 @@
+-import React, {Component} from "react";
++import React from "react";
+ import PropTypes from 'prop-types';
+ 
+ import Paper from "@material-ui/core/Paper/Paper";
+@@ -17,51 +17,34 @@ const styles = theme => (
+   }
+ );
+ 
+-class ZeroJobs extends Component {
+-  resetAllFilters() {
++const ZeroJobs = (props) => {
++  const resetAllFilters = () => {
+     store.resetAllFilters();
+   }
+ 
+-  render() {
+-    const {classes} = this.props;
+-    return <Paper style={{
+-      paddingBottom: "50%",
+-    }}>
++  const {classes} = props;
++
++  return (
++    <Paper style={{paddingBottom: "50%"}}>
+       <Row>
+         <Col span={10}>
+-          <h1
+-            style={{
+-              paddingBottom: "30px",
+-              paddingTop: "2rem",
+-              textAlign: "center"
+-            }}
+-          >
++          <h1 style={{paddingBottom: "30px", paddingTop: "2rem", textAlign: "center"}}>
+             <span>Zero jobs like this 🙁</span>
+           </h1>
+         </Col>
+-        <Col span={3}>
+-        </Col>
++        <Col span={3}></Col>
+       </Row>
+       <Row>
+-        <Col span={10} >
+-          <h3
+-            style={{
+-              paddingBottom: "30px",
+-              paddingTop: "2rem",
+-              textAlign: "center"
+-            }}
+-          >
+-          <Button
+-            variant="primary long"
+-            clicked={this.resetAllFilters}
+-          >
+-            Reset filters
+-          </Button>
++        <Col span={10}>
++          <h3 style={{paddingBottom: "30px", paddingTop: "2rem", textAlign: "center"}}>
++            <Button variant="primary long" clicked={resetAllFilters}>
++              Reset filters
++            </Button>
+           </h3>
+         </Col>
+       </Row>
+-    </Paper>;
+-  }
++    </Paper>
++  );
+ }
+ 
+ ZeroJobs.propTypes = {
