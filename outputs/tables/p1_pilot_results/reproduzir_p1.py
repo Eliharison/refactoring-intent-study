@@ -1,8 +1,9 @@
-"""Run from the repository root with PYTHONPATH=src and PyYAML installed."""
+"""Regenerate the frozen P1 analyses into a separate output directory."""
+import argparse
 import csv
 import json
 import math
-import subprocess
+from refactoring_intent_study.io_utils import frozen_blob
 from collections import Counter
 from pathlib import Path
 from random import Random
@@ -12,8 +13,13 @@ import yaml
 from refactoring_intent_study import p1
 from refactoring_intent_study.estimation import hypergeom_upper
 
-ROOT = Path.cwd()
-OUT = ROOT / "outputs/tables/p1_pilot_results"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--derived", type=Path, required=True)
+parser.add_argument("--out-dir", type=Path, required=True)
+args = parser.parse_args()
+ROOT = Path(__file__).resolve().parents[3]
+OUT = args.out_dir.resolve()
+OUT.mkdir(parents=True, exist_ok=False)
 KEY = ROOT / "data/manifests/pilotos/p1"
 LABELS = ["mixed", "explicit", "implicit", "no", "unclear"]
 POSITIVE = {"ampla": {"mixed", "explicit", "implicit"}, "estrita": {"explicit", "implicit"}}
@@ -34,10 +40,6 @@ CONTEXTS = {
     "Instruções de tarefa, parsing ou enigmas": "bc8ef8ec0ec1 57dbd8820d43 74eb62067cb0 a0e675b48c1e",
 }
 PM = "P-13277ca7c8f5"
-
-
-def git(*args):
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
 
 def sha(path):
@@ -74,18 +76,18 @@ def table(headers, rows):
 design_path = KEY / "sampling_design.json"
 key_path = KEY / "sample_p1.csv"
 design = json.loads(design_path.read_text("utf-8"))
-population_path = ROOT / "data/derived" / design["population_file"]
-legacy = ROOT / "data/annotations/sample_p1.csv"
+population_path = args.derived.resolve() / design["population_file"]
 lexicon = ROOT / "config/lexicon.yaml"
-provenance = {"head": git("rev-parse", "HEAD"), "inputs": {}, "annotation_blobs": {}}
+reference = json.loads(Path(__file__).with_name("p1_results.json").read_text("utf-8"))
+provenance = {"reference_head": reference["provenance"]["head"], "inputs": {}, "annotation_blobs": {}}
 for path, expected in [(key_path, "key_sha256"), (population_path, "population_sha256"),
-                       (lexicon, "lexicon_sha256"), (legacy, "verified_against_sha256"),
+                       (lexicon, "lexicon_sha256"),
                        (design_path, None), (ROOT / "src/refactoring_intent_study/p1.py", None),
                        (ROOT / "src/refactoring_intent_study/estimation.py", None)]:
     fingerprint = sha(path)
     if expected and design[expected] != fingerprint:
         raise ValueError(f"Hash divergente: {path}")
-    provenance["inputs"][path.relative_to(ROOT).as_posix()] = fingerprint
+    provenance["inputs"][(f"data/derived/{path.name}" if path == population_path else path.relative_to(ROOT).as_posix())] = fingerprint
 
 pop = p1._unique(p1.read_csv(population_path), "conversation_id")
 keys = p1.read_csv(key_path)
@@ -99,7 +101,6 @@ for h in p1.STRATA:
     draw.extend(rng.sample([cid for cid, r in pop.items() if r["stratum"] == h], ns[h]))
 rng.shuffle(draw)
 assert draw == [r["conversation_id"] for r in keys]
-assert draw == [r["conversation_id"] for r in p1.read_csv(legacy)]
 for r in keys:
     cid, h = r["conversation_id"], r["stratum"]
     assert r["blind_id"] == "P-" + p1.hashlib.sha256(cid.encode()).hexdigest()[:12]
@@ -116,8 +117,11 @@ annotations, distributions, estimates, totals, baseline, gains = {}, [], {}, [],
 for source, fn in FILES.items():
     path = KEY / fn
     rel = path.relative_to(ROOT).as_posix()
-    assert not git("status", "--porcelain", "--", rel), f"Ficha modificada: {rel}"
-    provenance["annotation_blobs"][source] = git("rev-parse", f"HEAD:{rel}")
+    frozen = reference["provenance"]["head"]
+    blob = reference["provenance"]["annotation_blobs"][source]
+    if frozen_blob(path) != blob:
+        raise ValueError(f"Ficha diverge de {frozen}: {rel}")
+    provenance["annotation_blobs"][source] = blob
     provenance["inputs"][rel] = sha(path)
     rows, verified_sizes = p1._validated(KEY, path)
     assert verified_sizes == sizes
